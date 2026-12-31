@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-28d2c118c466",
+  "buildId": "v5-ff547004658e",
   "id": "asia/china/chongqing/chongqing/yuzhong",
   "adcode": "500103",
   "name": "重庆市渝中区（朝天门 · 洪崖洞 · 两江交汇）",
@@ -106,22 +106,23 @@
   },
   "stats": {
     "buildingsCount": 285,
-    "buildingsMidCount": 274,
-    "landmarkCutouts": 11,
+    "buildingsMidCount": 273,
+    "landmarkCutouts": 12,
     "landmarksCount": 3,
     "heightSources": {
-      "osm": 68,
+      "osm": 66,
       "dsm": 102,
-      "typology": 115
+      "typology": 115,
+      "reference": 2
     },
     "buildingArchetypes": {
       "modern_curtain_tower": 70,
       "commercial_mall": 6,
       "academic_campus": 27,
       "residential_balcony_tower": 156,
-      "civic_arena_hub": 2,
       "industrial_depot": 2,
-      "jiangnan_heritage": 11
+      "jiangnan_heritage": 11,
+      "civic_arena_hub": 1
     },
     "maxBuildingHeightM": 350.0,
     "elevationRangeM": [
@@ -134,7 +135,7 @@
       "water": 8924,
       "roads": 565088,
       "buildingsLow": 572604,
-      "buildingsMid": 1465336
+      "buildingsMid": 28111504
     },
     "triangles": {
       "terrainLow": 5660,
@@ -142,8 +143,10 @@
       "water": 170,
       "roads": 5618,
       "buildingsLow": 6204,
-      "buildingsMid": 19635
-    }
+      "buildingsMid": 285359
+    },
+    "refinedHighRiseCount": 18,
+    "unmodeledOver100mCount": 0
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [

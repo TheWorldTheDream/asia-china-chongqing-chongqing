@@ -4,7 +4,7 @@
   "adcode": "500108",
   "name": "重庆市南岸区（南滨路 · 龙门浩）",
   "nameEn": "Nan'an District, Chongqing (Nanbin Road · Longmenhao)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2026-12-31T16:54:51Z",
   "summary": {
     "heroLandmarksCount": 3,
     "batchBuildingsCount": 86
@@ -42,8 +42,8 @@
       "lat": 29.5638781,
       "heightM": 45,
       "triangles": 36604,
-      "bytes": 2231440,
-      "sha256": "122409bb8dd178ff8794a2918881ccf86e626e05b6aa3d24f3802a4bce5e8355",
+      "bytes": 2231432,
+      "sha256": "809a6c307a8551265398ee1838bf75262da0518b46901744932fab6c82c76195",
       "nightModes": [
         "daily",
         "asian_games",

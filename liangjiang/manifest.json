@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-79459b9ae927",
+  "buildId": "v5-edb8e63aad4e",
   "id": "asia/china/chongqing/chongqing/liangjiang",
   "adcode": "500157",
   "name": "重庆市两江新区（江北嘴 · 两江交汇）",
@@ -135,7 +135,7 @@
       "water": 10732,
       "roads": 710092,
       "buildingsLow": 249904,
-      "buildingsMid": 589520
+      "buildingsMid": 8072508
     },
     "triangles": {
       "terrainLow": 6652,
@@ -143,8 +143,10 @@
       "water": 208,
       "roads": 7068,
       "buildingsLow": 2725,
-      "buildingsMid": 7689
-    }
+      "buildingsMid": 82238
+    },
+    "refinedHighRiseCount": 9,
+    "unmodeledOver100mCount": 0
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [

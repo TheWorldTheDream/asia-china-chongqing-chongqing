@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.metro/v1",
-  "buildId": "metro-d0b297838895",
+  "buildId": "metro-f6aadedb9992",
   "id": "asia/china/chongqing/chongqing",
   "name": "重庆中心城区 · 两江四岸",
   "nameEn": "Chongqing Urban Core",
@@ -117,6 +117,10 @@
       "buildings": {
         "mid": "../metro/districts/yuzhong-mid.glb",
         "low": "../metro/districts/yuzhong-low.glb"
+      },
+      "stats": {
+        "buildingsMidCount": 263,
+        "landmarkCutouts": 11
       }
     }
   },
@@ -935,7 +939,7 @@
         "roads": "metro/r4c2/roads/roads.glb",
         "buildings": {
           "low": "metro/r4c2/buildings/low.glb",
-          "mid": "metro/r4c2/buildings/low.glb"
+          "mid": "metro/r4c2/buildings/mid.glb"
         },
         "water": "metro/r4c2/water/water.glb"
       },
@@ -952,10 +956,11 @@
         "maxBuildingHeightM": 200.0,
         "triangles": {
           "low": 4444,
-          "mid": 4444,
+          "mid": 42177,
           "roads": 52548,
           "water": 452
-        }
+        },
+        "refinedHighRiseCount": 4
       }
     },
     {
@@ -1068,7 +1073,7 @@
         "roads": "metro/r5c1/roads/roads.glb",
         "buildings": {
           "low": "metro/r5c1/buildings/low.glb",
-          "mid": "metro/r5c1/buildings/low.glb"
+          "mid": "metro/r5c1/buildings/mid.glb"
         },
         "water": "metro/r5c1/water/water.glb"
       },
@@ -1085,10 +1090,11 @@
         "maxBuildingHeightM": 102.4,
         "triangles": {
           "low": 29750,
-          "mid": 29750,
+          "mid": 45348,
           "roads": 59808,
           "water": 739
-        }
+        },
+        "refinedHighRiseCount": 2
       }
     },
     {
@@ -1112,7 +1118,7 @@
         "roads": "metro/r5c2/roads/roads.glb",
         "buildings": {
           "low": "metro/r5c2/buildings/low.glb",
-          "mid": "metro/r5c2/buildings/low.glb"
+          "mid": "metro/r5c2/buildings/mid.glb"
         },
         "water": "metro/r5c2/water/water.glb"
       },
@@ -1122,17 +1128,19 @@
         "contextBuildingsCount": 1475,
         "roadSegments": 1828,
         "heightSources": {
-          "osm": 279,
+          "osm": 278,
           "dsm": 342,
-          "typology": 854
+          "typology": 854,
+          "reference": 1
         },
-        "maxBuildingHeightM": 327.9,
+        "maxBuildingHeightM": 290.0,
         "triangles": {
           "low": 27350,
-          "mid": 27350,
+          "mid": 214595,
           "roads": 67630,
           "water": 420
-        }
+        },
+        "refinedHighRiseCount": 10
       }
     },
     {
@@ -1176,7 +1184,8 @@
           "mid": 34446,
           "roads": 50858,
           "water": 819
-        }
+        },
+        "refinedHighRiseCount": 0
       }
     },
     {
@@ -1200,7 +1209,7 @@
         "roads": "metro/r6c0/roads/roads.glb",
         "buildings": {
           "low": "metro/r6c0/buildings/low.glb",
-          "mid": "metro/r6c0/buildings/low.glb"
+          "mid": "metro/r6c0/buildings/mid.glb"
         },
         "water": "metro/r6c0/water/water.glb"
       },
@@ -1217,10 +1226,11 @@
         "maxBuildingHeightM": 105.6,
         "triangles": {
           "low": 2572,
-          "mid": 2572,
+          "mid": 43352,
           "roads": 35650,
           "water": 84
-        }
+        },
+        "refinedHighRiseCount": 3
       }
     },
     {
@@ -1244,7 +1254,7 @@
         "roads": "metro/r6c1/roads/roads.glb",
         "buildings": {
           "low": "metro/r6c1/buildings/low.glb",
-          "mid": "metro/r6c1/buildings/low.glb"
+          "mid": "metro/r6c1/buildings/mid.glb"
         },
         "water": "metro/r6c1/water/water.glb"
       },
@@ -1261,10 +1271,11 @@
         "maxBuildingHeightM": 194.8,
         "triangles": {
           "low": 34747,
-          "mid": 34747,
+          "mid": 47888,
           "roads": 64404,
           "water": 755
-        }
+        },
+        "refinedHighRiseCount": 2
       }
     },
     {
@@ -1288,7 +1299,7 @@
         "roads": "metro/r6c2/roads/roads.glb",
         "buildings": {
           "low": "metro/r6c2/buildings/low.glb",
-          "mid": "metro/r6c2/buildings/low.glb"
+          "mid": "metro/r6c2/buildings/mid.glb"
         },
         "water": "metro/r6c2/water/water.glb"
       },
@@ -1305,10 +1316,11 @@
         "maxBuildingHeightM": 458.2,
         "triangles": {
           "low": 51987,
-          "mid": 51987,
+          "mid": 94386,
           "roads": 59150,
           "water": 632
-        }
+        },
+        "refinedHighRiseCount": 7
       }
     },
     {
@@ -1342,17 +1354,19 @@
         "contextBuildingsCount": 2460,
         "roadSegments": 1210,
         "heightSources": {
-          "osm": 161,
+          "osm": 157,
           "dsm": 511,
-          "typology": 1977
+          "typology": 1977,
+          "reference": 4
         },
-        "maxBuildingHeightM": 340.0,
+        "maxBuildingHeightM": 339.0,
         "triangles": {
           "low": 38976,
-          "mid": 35880,
+          "mid": 318853,
           "roads": 46926,
           "water": 289
-        }
+        },
+        "refinedHighRiseCount": 20
       }
     },
     {
@@ -1437,10 +1451,11 @@
         "maxBuildingHeightM": 108.8,
         "triangles": {
           "low": 29391,
-          "mid": 26010,
+          "mid": 279875,
           "roads": 48794,
           "water": 1614
-        }
+        },
+        "refinedHighRiseCount": 24
       }
     },
     {
@@ -1899,17 +1914,18 @@
     "roadWaysClipped": 25181,
     "waterPolygons": 308,
     "heightSources": {
-      "osm": 1631,
+      "osm": 1626,
       "dsm": 6519,
       "typology": 27154,
-      "reference": 20
+      "reference": 25
     },
     "maxBuildingHeightM": 458.2,
     "elevationRangeM": [
       166.524,
       751.036
     ],
-    "contextBytes": 294190912
+    "contextBytes": 421103424,
+    "refinedHighRiseCount": 98
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [
@@ -1962,5 +1978,6 @@
       "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
       "notes": "Parametric geometry. See each district's building/ directory for photo credits."
     }
-  ]
+  ],
+  "highRiseRefinement": "metro/high-rise-refinement.json"
 }

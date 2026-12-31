@@ -14,12 +14,13 @@
   ],
   "buildingCounts": {
     "lod1Total": 285,
-    "lod2WithLandmarkCutouts": 274,
-    "landmarkCutoutsExcluded": 11,
+    "lod2WithLandmarkCutouts": 273,
+    "landmarkCutoutsExcluded": 12,
     "heightInferenceBreakdown": {
-      "osm": 68,
+      "osm": 66,
       "dsm": 102,
-      "typology": 115
+      "typology": 115,
+      "reference": 2
     },
     "maxInferredHeightM": 350.0
   },
@@ -58,7 +59,7 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "40b9cfc0a6eef1d3f005c5f4a4938a57f846355e58dc45d021e920e09b93f3f3",
+      "sha256": "6e472e592a2ebb2987325967ad0575ca84db548e6e538fc99fbca4e519e44e7f",
       "bytes": 572604,
       "vertices": 11290,
       "triangles": 6204,
@@ -70,11 +71,11 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "15f1cd29bc21cd17f681932c16dc066e1eafa53da7bacae6d8949cca9ef9c042",
-      "bytes": 1465336,
-      "vertices": 37563,
-      "triangles": 19635,
-      "primitives": 16,
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559",
+      "bytes": 28111504,
+      "vertices": 569123,
+      "triangles": 285359,
+      "primitives": 20,
       "materialSlots": [
         "mat_glass_curtain_sky",
         "mat_glass_curtain_teal",
@@ -91,10 +92,14 @@
         "mat_roof_clay_tile_jiangnan",
         "mat_shell_ptfe_perforated",
         "mat_metal_anodized_silver",
-        "mat_led_accent_secondary"
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural",
+        "mat_stone_travertine_warm",
+        "mat_concrete_architectural",
+        "mat_metal_anodized_silver"
       ],
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T14:35:04Z"
+  "verifiedAt": "2026-12-31T16:54:51Z"
 }

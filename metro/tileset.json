@@ -2,7 +2,7 @@
   "asset": {
     "version": "1.1",
     "generator": "TheWorld Chongqing Metro",
-    "tilesetVersion": "metro-d0b297838895"
+    "tilesetVersion": "metro-f6aadedb9992"
   },
   "geometricError": 1200,
   "root": {
@@ -3080,7 +3080,7 @@
         ],
         "geometricError": 0,
         "content": {
-          "uri": "r4c2/buildings/low.glb"
+          "uri": "r4c2/buildings/mid.glb"
         }
       },
       {
@@ -3560,7 +3560,7 @@
         ],
         "geometricError": 0,
         "content": {
-          "uri": "r5c1/buildings/low.glb"
+          "uri": "r5c1/buildings/mid.glb"
         }
       },
       {
@@ -3688,7 +3688,7 @@
           "box": [
             94.45251,
             17.48584,
-            388.93333,
+            370.00835,
             2373.9595,
             0.0,
             0.0,
@@ -3697,7 +3697,7 @@
             0.0,
             0.0,
             0.0,
-            216.89793
+            197.97294
           ]
         },
         "transform": [
@@ -3720,7 +3720,7 @@
         ],
         "geometricError": 0,
         "content": {
-          "uri": "r5c2/buildings/low.glb"
+          "uri": "r5c2/buildings/mid.glb"
         }
       },
       {
@@ -4040,7 +4040,7 @@
         ],
         "geometricError": 0,
         "content": {
-          "uri": "r6c0/buildings/low.glb"
+          "uri": "r6c0/buildings/mid.glb"
         }
       },
       {
@@ -4200,7 +4200,7 @@
         ],
         "geometricError": 0,
         "content": {
-          "uri": "r6c1/buildings/low.glb"
+          "uri": "r6c1/buildings/mid.glb"
         }
       },
       {
@@ -4360,7 +4360,7 @@
         ],
         "geometricError": 0,
         "content": {
-          "uri": "r6c2/buildings/low.glb"
+          "uri": "r6c2/buildings/mid.glb"
         }
       },
       {
@@ -6446,10 +6446,10 @@
       {
         "boundingVolume": {
           "box": [
-            66.58029,
+            66.56781,
             52.34671,
-            367.61246,
-            899.01391,
+            363.36246,
+            899.02639,
             0.0,
             0.0,
             0.0,
@@ -6457,7 +6457,7 @@
             0.0,
             0.0,
             0.0,
-            188.14459
+            183.89459
           ]
         },
         "transform": [
@@ -6528,7 +6528,7 @@
           "box": [
             -153.11221,
             -146.25464,
-            402.96967,
+            398.21967,
             683.93286,
             0.0,
             0.0,
@@ -6537,7 +6537,7 @@
             0.0,
             0.0,
             0.0,
-            224.88723
+            220.13723
           ]
         },
         "transform": [
@@ -6926,14 +6926,14 @@
       {
         "boundingVolume": {
           "box": [
-            -6.78239,
             0.0,
+            -0.165,
             21.2,
-            30.39471,
+            7.58,
             0.0,
             0.0,
             0.0,
-            23.61233,
+            7.745,
             0.0,
             0.0,
             0.0,
@@ -6955,7 +6955,7 @@
           0.0,
           8234.835,
           -5112.422,
-          231.18,
+          233.35,
           1.0
         ],
         "geometricError": 0,

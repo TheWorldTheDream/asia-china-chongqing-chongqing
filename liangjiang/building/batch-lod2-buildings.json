@@ -69,11 +69,11 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "d57a375f8656e2ebc9c397cc0c174ec781cb22842e0517be0f0278603b038ae4",
-      "bytes": 589520,
-      "vertices": 14621,
-      "triangles": 7689,
-      "primitives": 17,
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5",
+      "bytes": 8072508,
+      "vertices": 163680,
+      "triangles": 82238,
+      "primitives": 21,
       "materialSlots": [
         "mat_glass_curtain_sky",
         "mat_glass_curtain_teal",
@@ -91,10 +91,14 @@
         "mat_roof_clay_tile_jiangnan",
         "mat_shell_ptfe_perforated",
         "mat_metal_anodized_silver",
-        "mat_led_accent_secondary"
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural",
+        "mat_stone_travertine_warm",
+        "mat_concrete_architectural",
+        "mat_metal_anodized_silver"
       ],
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T14:35:04Z"
+  "verifiedAt": "2026-12-31T16:54:51Z"
 }

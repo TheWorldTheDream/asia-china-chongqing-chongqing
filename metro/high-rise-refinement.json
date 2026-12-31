@@ -1,0 +1,3502 @@
+{
+  "schemaVersion": "theworld.high-rise-refinement/v1",
+  "thresholdExclusiveM": 100,
+  "scope": "Published Chongqing metropolitan footprint corpus, not the entire municipality",
+  "sourceSnapshotSHA256": "4cc1ccc3e38bcfb012e16ed51a81ccc3dfd2369734926d3c0c0f5710af65cda8",
+  "method": "Screen every valid source footprint using the same height inference as the compiler. Compare source parent/child overlaps and existing landmark cutouts. Individually parametric window reveals, frame geometry, facade colors, base and rooftop volumes; preserve image-free shared PBR materials. References-only images are not redistributed.",
+  "counts": {
+    "refined": 98,
+    "existing-landmark": 9,
+    "podium-parent": 1
+  },
+  "entries": [
+    {
+      "sourceId": "1379102418",
+      "sourceUrl": "https://www.openstreetmap.org/way/1379102418",
+      "name": "陆海国际中心",
+      "centroid": [
+        106.5132279,
+        29.5534317
+      ],
+      "district": null,
+      "sourceHeightM": 458.2,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 3714.7,
+      "status": "refined",
+      "modelHeightM": 458.2,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "sections": [
+          [
+            0.3,
+            1,
+            1
+          ],
+          [
+            0.73,
+            1,
+            0.88
+          ],
+          [
+            1,
+            0.88,
+            0.68
+          ]
+        ],
+        "floors": 98,
+        "phase": 4.7463
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.kpf.com/news/retail-podium-opens-at-mixed-use-chongqing-100",
+        "https://www.forcitis.com/about/news/55",
+        "https://zfcxjw.cq.gov.cn/zwxx_166/jdtp/202504/t20250410_14510592.html"
+      ],
+      "notes": "弧形银蓝玻璃、曲面随高度内收、成对幕墙单元；冠部曲率近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "748910916",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910916",
+      "name": "T3N塔楼",
+      "centroid": [
+        106.5835905,
+        29.5688112
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 350.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1521.3,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910917",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910917",
+      "name": "T4N塔楼",
+      "centroid": [
+        106.5843586,
+        29.5685407
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 350.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1507.7,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "1314075403",
+      "sourceUrl": "https://www.openstreetmap.org/way/1314075403",
+      "name": "重庆环球金融中心",
+      "centroid": [
+        106.5741998,
+        29.5619093
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 340.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2122.4,
+      "status": "refined",
+      "modelHeightM": 339.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "mechanicalBands": [
+          0.26,
+          0.49,
+          0.72
+        ],
+        "crown": "faceted",
+        "floors": 72,
+        "phase": 3.79
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Chongqing_World_Financial_Center%2C_July2019%28edit%29.jpg",
+        "https://www.worthyland.com/index.php?a=type&c=article&tid=12"
+      ],
+      "notes": "冷蓝玻璃、三条深色设备层、角切玻璃塔冠。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1339048867",
+      "sourceUrl": "https://www.openstreetmap.org/way/1339048867",
+      "name": "天和国际中心",
+      "centroid": [
+        106.5307167,
+        29.576694
+      ],
+      "district": null,
+      "sourceHeightM": 327.85,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1608.0,
+      "status": "refined",
+      "modelHeightM": 290.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "sections": [
+          [
+            0.82,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.92
+          ]
+        ],
+        "floors": 64,
+        "phase": 4.2443
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.skyscrapercenter.com/building/concord-international-centre/14604",
+        "https://kknews.cc/zh-hk/design/rpzpojv.html"
+      ],
+      "notes": "CTBUH 建筑高290米；深灰玻璃和几何塔冠。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "1133763612",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763612",
+      "name": "平伟国际商业中心T1",
+      "centroid": [
+        106.5675418,
+        29.5776608
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 301.2,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2370.7,
+      "status": "refined",
+      "modelHeightM": 301.2,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "floors": 65,
+        "phase": 1.1693
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴照片中蓝灰深色玻璃金融塔林，单塔窗格近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1479510814",
+      "sourceUrl": "https://www.openstreetmap.org/way/1479510814",
+      "name": "解放碑新华中心",
+      "centroid": [
+        106.5717439,
+        29.5593942
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 300.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1885.5,
+      "status": "refined",
+      "modelHeightM": 300.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "sections": [
+          [
+            0.8,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.9
+          ]
+        ],
+        "floors": 63,
+        "phase": 2.3279
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://cq.people.com.cn/BIG5/n2/2025/1013/c365412-41378877.html",
+        "https://www.skyscrapercenter.com/index.php/city/chongqing"
+      ],
+      "notes": "300米书页形折叠立面；用渐收折面近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "704026256",
+      "sourceUrl": "https://www.openstreetmap.org/way/704026256",
+      "name": "英利国际金融中心",
+      "centroid": [
+        106.5715786,
+        29.5585019
+      ],
+      "district": null,
+      "sourceHeightM": 288.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1086.6,
+      "status": "refined",
+      "modelHeightM": 288.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "teal",
+        "sections": [
+          [
+            0.72,
+            1,
+            1
+          ],
+          [
+            0.87,
+            0.95,
+            0.95
+          ],
+          [
+            1,
+            0.86,
+            0.8
+          ]
+        ],
+        "floors": 58,
+        "phase": 2.5529
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://links.sgx.com/FileOpen/Ying%20Li%20-%20Annual%20Report%20FYE20251231.ashx?App=Announcement&FileID=883668#page=11",
+        "https://en.wikipedia.org/wiki/Yingli_Tower"
+      ],
+      "notes": "蓝绿色玻璃、分段退台及竖向冠顶。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "464928512",
+      "sourceUrl": "https://www.openstreetmap.org/way/464928512",
+      "name": "联合国际大厦",
+      "centroid": [
+        106.5785329,
+        29.5601528
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 287.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1152.5,
+      "status": "refined",
+      "modelHeightM": 287.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "phase": 3.9553
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/412612158"
+      ],
+      "notes": "源建筑部件确认287米，云端之眼观景台位于同一轮廓；立面色为估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "486221582",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221582",
+      "name": "海航保利国际中心",
+      "centroid": [
+        106.5671753,
+        29.5598896
+      ],
+      "district": null,
+      "sourceHeightM": 286.8,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1741.8,
+      "status": "refined",
+      "modelHeightM": 286.8,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "teal",
+        "sections": [
+          [
+            0.7,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.96
+          ]
+        ],
+        "floors": 61,
+        "phase": 2.9305
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://megaconstrucciones.net/?construccion=chongqing-poly-tower",
+        "https://en.wikipedia.org/wiki/Chongqing_Poly_Tower"
+      ],
+      "notes": "圆弧轮廓和连续蓝灰玻璃幕墙。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1430534886",
+      "sourceUrl": "https://www.openstreetmap.org/way/1430534886",
+      "name": "重庆世界贸易中心塔身",
+      "centroid": [
+        106.5709043,
+        29.5606337
+      ],
+      "district": null,
+      "sourceHeightM": 283.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1492.0,
+      "status": "refined",
+      "modelHeightM": 283.1,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "spireM": 21.1,
+        "floors": 60,
+        "phase": 4.718
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://zh.wikipedia.org/wiki/重庆世界贸易中心"
+      ],
+      "notes": "子轮廓为主体262米、建筑总高283.1米；屋面与尖顶分开。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "661717188",
+      "sourceUrl": "https://www.openstreetmap.org/way/661717188",
+      "name": "水晶连廊",
+      "centroid": [
+        106.5836836,
+        29.5681083
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 276.5,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 8775.4,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "水晶连廊为非独立建筑结构",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "1133763614",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763614",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5676292,
+        29.575673
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 262.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2226.9,
+      "status": "refined",
+      "modelHeightM": 262.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 51,
+        "phase": 0.9607
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "64902246",
+      "sourceUrl": "https://www.openstreetmap.org/way/64902246",
+      "name": "重庆世界贸易中心",
+      "centroid": [
+        106.5708383,
+        29.5607281
+      ],
+      "district": null,
+      "sourceHeightM": 262.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 5128.6,
+      "status": "podium-parent",
+      "modelHeightM": 18.0,
+      "duplicateOf": "1430534886",
+      "note": "同一世贸大厦主体与裙房父轮廓；283.1米子轮廓独立精修，裙房18米为近似。"
+    },
+    {
+      "sourceId": "661717190",
+      "sourceUrl": "https://www.openstreetmap.org/way/661717190",
+      "name": "T2塔楼",
+      "centroid": [
+        106.5826844,
+        29.5683939
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1670.5,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "661717191",
+      "sourceUrl": "https://www.openstreetmap.org/way/661717191",
+      "name": "T3S塔楼",
+      "centroid": [
+        106.5834049,
+        29.5682295
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1776.0,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910918",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910918",
+      "name": "T4S塔楼",
+      "centroid": [
+        106.5840299,
+        29.5680163
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1813.1,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910919",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910919",
+      "name": "T5塔楼",
+      "centroid": [
+        106.5846773,
+        29.5677021
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1683.9,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910920",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910920",
+      "name": "T1塔楼",
+      "centroid": [
+        106.581771,
+        29.5677609
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1666.1,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910921",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910921",
+      "name": "T6塔楼",
+      "centroid": [
+        106.5848326,
+        29.5666818
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1664.9,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "810032680",
+      "sourceUrl": "https://www.openstreetmap.org/way/810032680",
+      "name": "OSM 810032680",
+      "centroid": [
+        106.5822826,
+        29.5660824
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 249.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1640.6,
+      "status": "refined",
+      "modelHeightM": 249.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 49,
+        "wallTint": [
+          0.872,
+          0.821,
+          0.75
+        ],
+        "phase": 6.1632
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/810032680"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "412612151",
+      "sourceUrl": "https://www.openstreetmap.org/way/412612151",
+      "name": "解放碑威斯汀酒店",
+      "centroid": [
+        106.5763609,
+        29.5598024
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 245.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 6303.7,
+      "status": "refined",
+      "modelHeightM": 245.3,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "neutral",
+        "shaftScale": 0.6,
+        "podiumM": 15,
+        "floors": 55,
+        "phase": 1.1065
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.switch-asia.eu/site/assets/files/2288/energy_performance_contract_cases_in_chongqing.pdf#page=17"
+      ],
+      "notes": "245.3米、55层酒店；父轮廓含裙房，塔身范围近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "486221602",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221602",
+      "name": "新华国际",
+      "centroid": [
+        106.5727662,
+        29.5587564
+      ],
+      "district": null,
+      "sourceHeightM": 239.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1341.5,
+      "status": "refined",
+      "modelHeightM": 239.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 3.7027
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/486221602"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "704006928",
+      "sourceUrl": "https://www.openstreetmap.org/way/704006928",
+      "name": "日月光中心住宅塔楼",
+      "centroid": [
+        106.5673269,
+        29.5570369
+      ],
+      "district": null,
+      "sourceHeightM": 237.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1123.9,
+      "status": "refined",
+      "modelHeightM": 237.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 69,
+        "wallTint": [
+          0.93,
+          0.874,
+          0.797
+        ],
+        "phase": 3.1667
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://zh.wikipedia.org/wiki/日月光中心广场_(重庆)"
+      ],
+      "notes": "日月光上盖超高住宅，按真实独立足迹；未逐面核实窗色。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "229876397",
+      "sourceUrl": "https://www.openstreetmap.org/way/229876397",
+      "name": "未来国际大厦",
+      "centroid": [
+        106.5292274,
+        29.5772252
+      ],
+      "district": null,
+      "sourceHeightM": 236.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1142.6,
+      "status": "refined",
+      "modelHeightM": 236.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 44,
+        "phase": 1.5362
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/229876397"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "1184002685",
+      "sourceUrl": "https://www.openstreetmap.org/way/1184002685",
+      "name": "华润大厦",
+      "centroid": [
+        106.5150614,
+        29.5205754
+      ],
+      "district": null,
+      "sourceHeightM": 230.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2070.0,
+      "status": "refined",
+      "modelHeightM": 230.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 43,
+        "phase": 6.2178
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1184002685"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "439938678",
+      "sourceUrl": "https://www.openstreetmap.org/way/439938678",
+      "name": "金渝大厦",
+      "centroid": [
+        106.5743741,
+        29.5607324
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 228.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2500.1,
+      "status": "refined",
+      "modelHeightM": 228.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 4.4296
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/439938678"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "846540438",
+      "sourceUrl": "https://www.openstreetmap.org/way/846540438",
+      "name": "OSM 846540438",
+      "centroid": [
+        106.5358924,
+        29.5677274
+      ],
+      "district": null,
+      "sourceHeightM": 227.2,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1826.8,
+      "status": "refined",
+      "modelHeightM": 227.2,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 71,
+        "wallTint": [
+          0.884,
+          0.832,
+          0.76
+        ],
+        "phase": 6.0124
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/846540438"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "809271290",
+      "sourceUrl": "https://www.openstreetmap.org/way/809271290",
+      "name": "恒大解放碑中心",
+      "centroid": [
+        106.5748341,
+        29.5573841
+      ],
+      "district": null,
+      "sourceHeightM": 223.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1239.3,
+      "status": "refined",
+      "modelHeightM": 223.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 46,
+        "phase": 4.4699
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/809271290"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "486221628",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221628",
+      "name": "重庆农村商业银行大厦",
+      "centroid": [
+        106.5694903,
+        29.5735609
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 218.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1312.4,
+      "status": "refined",
+      "modelHeightM": 218.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 42,
+        "phase": 0.6503
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴实际照片的蓝灰金融塔林；楼体幕墙分格近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1309512033",
+      "sourceUrl": "https://www.openstreetmap.org/way/1309512033",
+      "name": "复星国际中心",
+      "centroid": [
+        106.5774371,
+        29.5629626
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 213.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 6053.1,
+      "status": "refined",
+      "modelHeightM": 213.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "shaftScale": 0.66,
+        "podiumM": 15,
+        "sections": [
+          [
+            0.72,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.86
+          ]
+        ],
+        "phase": 3.8139
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://m.sidd.com.cn/yanjie/1010.html"
+      ],
+      "notes": "山形折线玻璃及零售裙房；资料约200米、OSM213米，保留源高度并标注差异。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "846540441",
+      "sourceUrl": "https://www.openstreetmap.org/way/846540441",
+      "name": "OSM 846540441",
+      "centroid": [
+        106.5349027,
+        29.5704388
+      ],
+      "district": null,
+      "sourceHeightM": 211.2,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1020.1,
+      "status": "refined",
+      "modelHeightM": 211.2,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 66,
+        "wallTint": [
+          0.946,
+          0.888,
+          0.81
+        ],
+        "phase": 1.5318
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/846540441"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "704006926",
+      "sourceUrl": "https://www.openstreetmap.org/way/704006926",
+      "name": "日月光中心住宅塔楼",
+      "centroid": [
+        106.5677199,
+        29.5574805
+      ],
+      "district": null,
+      "sourceHeightM": 203.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 791.8,
+      "status": "refined",
+      "modelHeightM": 203.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 58,
+        "wallTint": [
+          0.886,
+          0.833,
+          0.761
+        ],
+        "phase": 3.3747
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://zh.wikipedia.org/wiki/日月光中心广场_(重庆)"
+      ],
+      "notes": "日月光上盖超高住宅，按真实独立足迹；未逐面核实窗色。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "846540436",
+      "sourceUrl": "https://www.openstreetmap.org/way/846540436",
+      "name": "OSM 846540436",
+      "centroid": [
+        106.5348106,
+        29.5698481
+      ],
+      "district": null,
+      "sourceHeightM": 201.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1359.0,
+      "status": "refined",
+      "modelHeightM": 201.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 63,
+        "wallTint": [
+          0.946,
+          0.888,
+          0.81
+        ],
+        "phase": 1.8561
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/846540436"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "673531495",
+      "sourceUrl": "https://www.openstreetmap.org/way/673531495",
+      "name": "荣鼎国际塔楼（位置匹配）",
+      "centroid": [
+        106.5152149,
+        29.61298
+      ],
+      "district": null,
+      "sourceHeightM": 200.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1027.3,
+      "status": "refined",
+      "modelHeightM": 200.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.882,
+          0.83,
+          0.758
+        ],
+        "phase": 5.8823
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://cq.zu.anjuke.com/gfangyuan/4862011760387073"
+      ],
+      "notes": "附近住宅资料显示四栋、33层，源商业标签和200米与层数冲突，保留源200米作为待核高度。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r4c2/buildings/mid.glb",
+      "sha256": "f2b96c59989b92864247837463757bedfd5fdeca292877971b2492dc29d5b4f5"
+    },
+    {
+      "sourceId": "673531496",
+      "sourceUrl": "https://www.openstreetmap.org/way/673531496",
+      "name": "荣鼎国际塔楼（位置匹配）",
+      "centroid": [
+        106.5151695,
+        29.6122068
+      ],
+      "district": null,
+      "sourceHeightM": 200.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1125.4,
+      "status": "refined",
+      "modelHeightM": 200.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.879,
+          0.827,
+          0.755
+        ],
+        "phase": 2.4932
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://cq.zu.anjuke.com/gfangyuan/4862011760387073"
+      ],
+      "notes": "附近住宅资料显示四栋、33层，源商业标签和200米与层数冲突，保留源200米作为待核高度。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r4c2/buildings/mid.glb",
+      "sha256": "f2b96c59989b92864247837463757bedfd5fdeca292877971b2492dc29d5b4f5"
+    },
+    {
+      "sourceId": "673531497",
+      "sourceUrl": "https://www.openstreetmap.org/way/673531497",
+      "name": "荣鼎国际塔楼（位置匹配）",
+      "centroid": [
+        106.5157446,
+        29.6121764
+      ],
+      "district": null,
+      "sourceHeightM": 200.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 740.9,
+      "status": "refined",
+      "modelHeightM": 200.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.915,
+          0.86,
+          0.785
+        ],
+        "phase": 2.1344
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://cq.zu.anjuke.com/gfangyuan/4862011760387073"
+      ],
+      "notes": "附近住宅资料显示四栋、33层，源商业标签和200米与层数冲突，保留源200米作为待核高度。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r4c2/buildings/mid.glb",
+      "sha256": "f2b96c59989b92864247837463757bedfd5fdeca292877971b2492dc29d5b4f5"
+    },
+    {
+      "sourceId": "673531498",
+      "sourceUrl": "https://www.openstreetmap.org/way/673531498",
+      "name": "荣鼎国际塔楼（位置匹配）",
+      "centroid": [
+        106.515983,
+        29.6128792
+      ],
+      "district": null,
+      "sourceHeightM": 200.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1422.7,
+      "status": "refined",
+      "modelHeightM": 200.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.942,
+          0.885,
+          0.807
+        ],
+        "phase": 4.2826
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://cq.zu.anjuke.com/gfangyuan/4862011760387073"
+      ],
+      "notes": "附近住宅资料显示四栋、33层，源商业标签和200米与层数冲突，保留源200米作为待核高度。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r4c2/buildings/mid.glb",
+      "sha256": "f2b96c59989b92864247837463757bedfd5fdeca292877971b2492dc29d5b4f5"
+    },
+    {
+      "sourceId": "1133763615",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763615",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5700299,
+        29.5742319
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 198.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2613.3,
+      "status": "refined",
+      "modelHeightM": 198.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 1.9245
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "412612144",
+      "sourceUrl": "https://www.openstreetmap.org/way/412612144",
+      "name": "重庆时代广场",
+      "centroid": [
+        106.5733626,
+        29.5610132
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 195.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 6856.4,
+      "status": "refined",
+      "modelHeightM": 195.0,
+      "profile": {
+        "kind": "stone-office",
+        "glassTint": "neutral",
+        "shaftScale": 0.62,
+        "podiumM": 15,
+        "phase": 5.7636
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://bbs.zol.com.cn/dcbbs/d33987_11752.html"
+      ],
+      "notes": "解放碑照片可辨立面石材分格及商业裙房；塔身位置尺度近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1450871779",
+      "sourceUrl": "https://www.openstreetmap.org/way/1450871779",
+      "name": "力扬AIC中心",
+      "centroid": [
+        106.5079522,
+        29.5147615
+      ],
+      "district": null,
+      "sourceHeightM": 194.8,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1412.9,
+      "status": "refined",
+      "modelHeightM": 194.8,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 47,
+        "phase": 3.5758
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1450871779"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c1/buildings/mid.glb",
+      "sha256": "ccfa8d14226f2f8aa7e14de59141e0bd985ddb727c3a36a9058fce8ed301e56a"
+    },
+    {
+      "sourceId": "486221605",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221605",
+      "name": "日月光中心住宅塔楼",
+      "centroid": [
+        106.5687421,
+        29.5571693
+      ],
+      "district": null,
+      "sourceHeightM": 194.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 790.3,
+      "status": "refined",
+      "modelHeightM": 194.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 55,
+        "wallTint": [
+          0.932,
+          0.876,
+          0.799
+        ],
+        "phase": 3.687
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://zh.wikipedia.org/wiki/日月光中心广场_(重庆)"
+      ],
+      "notes": "日月光上盖超高住宅，按真实独立足迹；未逐面核实窗色。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1374780315",
+      "sourceUrl": "https://www.openstreetmap.org/way/1374780315",
+      "name": "国浩·18T住宅塔楼",
+      "centroid": [
+        106.5671991,
+        29.5536251
+      ],
+      "district": null,
+      "sourceHeightM": 188.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1106.5,
+      "status": "refined",
+      "modelHeightM": 188.8,
+      "profile": {
+        "kind": "residential-glass",
+        "glassTint": "teal",
+        "frameMaterial": "bronze",
+        "sections": [
+          [
+            0.5,
+            0.97,
+            1
+          ],
+          [
+            1,
+            1,
+            1.015
+          ]
+        ],
+        "floors": 59,
+        "phase": 1.7781
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://18t-mansion.cn/product.php",
+        "https://cq.cri.cn/2022-01-07/bbc0793a-9c33-d4b8-aeb1-625fdb92c751.html"
+      ],
+      "notes": "大面积Low-E玻璃、银金铝板横向边缘，楼层随高度微变；精确扭转和窗格未测。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1374780316",
+      "sourceUrl": "https://www.openstreetmap.org/way/1374780316",
+      "name": "国浩·18T住宅塔楼",
+      "centroid": [
+        106.5674657,
+        29.5542258
+      ],
+      "district": null,
+      "sourceHeightM": 188.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1130.2,
+      "status": "refined",
+      "modelHeightM": 188.8,
+      "profile": {
+        "kind": "residential-glass",
+        "glassTint": "teal",
+        "frameMaterial": "bronze",
+        "sections": [
+          [
+            0.5,
+            0.97,
+            1
+          ],
+          [
+            1,
+            1,
+            1.015
+          ]
+        ],
+        "floors": 59,
+        "phase": 1.202
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://18t-mansion.cn/product.php",
+        "https://cq.cri.cn/2022-01-07/bbc0793a-9c33-d4b8-aeb1-625fdb92c751.html"
+      ],
+      "notes": "大面积Low-E玻璃、银金铝板横向边缘，楼层随高度微变；精确扭转和窗格未测。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1379102419",
+      "sourceUrl": "https://www.openstreetmap.org/way/1379102419",
+      "name": "陆海国际中心181米副塔",
+      "centroid": [
+        106.514513,
+        29.5533212
+      ],
+      "district": null,
+      "sourceHeightM": 181.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1132.8,
+      "status": "refined",
+      "modelHeightM": 181.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "floors": 38,
+        "phase": 2.0866
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.kpf.com/news/retail-podium-opens-at-mixed-use-chongqing-100",
+        "https://en.cscec.com/CompanyNews/CorporateNews/202207/3548379.html"
+      ],
+      "notes": "副塔为较矮深蓝灰玻璃办公体量。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "952993632",
+      "sourceUrl": "https://www.openstreetmap.org/way/952993632",
+      "name": "OSM 952993632",
+      "centroid": [
+        106.5348543,
+        29.5685867
+      ],
+      "district": null,
+      "sourceHeightM": 179.2,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 877.9,
+      "status": "refined",
+      "modelHeightM": 179.2,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 56,
+        "wallTint": [
+          0.888,
+          0.835,
+          0.763
+        ],
+        "phase": 3.4696
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/952993632"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "952993643",
+      "sourceUrl": "https://www.openstreetmap.org/way/952993643",
+      "name": "OSM 952993643",
+      "centroid": [
+        106.535313,
+        29.5670627
+      ],
+      "district": null,
+      "sourceHeightM": 176.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1531.9,
+      "status": "refined",
+      "modelHeightM": 176.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 55,
+        "wallTint": [
+          0.939,
+          0.882,
+          0.805
+        ],
+        "phase": 4.6433
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/952993643"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "846540440",
+      "sourceUrl": "https://www.openstreetmap.org/way/846540440",
+      "name": "OSM 846540440",
+      "centroid": [
+        106.5351478,
+        29.5707907
+      ],
+      "district": null,
+      "sourceHeightM": 172.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1025.5,
+      "status": "refined",
+      "modelHeightM": 172.8,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 54,
+        "wallTint": [
+          0.89,
+          0.837,
+          0.765
+        ],
+        "phase": 0.6723
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/846540440"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "952993633",
+      "sourceUrl": "https://www.openstreetmap.org/way/952993633",
+      "name": "OSM 952993633",
+      "centroid": [
+        106.534849,
+        29.5692136
+      ],
+      "district": null,
+      "sourceHeightM": 172.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 937.5,
+      "status": "refined",
+      "modelHeightM": 172.8,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 54,
+        "wallTint": [
+          0.888,
+          0.835,
+          0.763
+        ],
+        "phase": 0.0063
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/952993633"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "706245664",
+      "sourceUrl": "https://www.openstreetmap.org/way/706245664",
+      "name": "OSM 706245664",
+      "centroid": [
+        106.5592643,
+        29.5317916
+      ],
+      "district": null,
+      "sourceHeightM": 169.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1901.6,
+      "status": "refined",
+      "modelHeightM": 169.6,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 53,
+        "phase": 3.7184
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/706245664"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "1133763611",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763611",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5660015,
+        29.5778206
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 162.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2062.5,
+      "status": "refined",
+      "modelHeightM": 162.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 36,
+        "phase": 4.5107
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763613",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763613",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5671249,
+        29.5765277
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 161.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1343.1,
+      "status": "refined",
+      "modelHeightM": 161.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 5.2194
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "229877530",
+      "sourceUrl": "https://www.openstreetmap.org/way/229877530",
+      "name": "红鼎国际",
+      "centroid": [
+        106.5294675,
+        29.5781434
+      ],
+      "district": null,
+      "sourceHeightM": 160.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1814.3,
+      "status": "refined",
+      "modelHeightM": 160.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 48,
+        "phase": 5.8616
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/229877530"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c2/buildings/mid.glb",
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
+    },
+    {
+      "sourceId": "809248549",
+      "sourceUrl": "https://www.openstreetmap.org/way/809248549",
+      "name": "OSM 809248549",
+      "centroid": [
+        106.5738249,
+        29.5546242
+      ],
+      "district": null,
+      "sourceHeightM": 160.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 951.2,
+      "status": "refined",
+      "modelHeightM": 160.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 50,
+        "wallTint": [
+          0.864,
+          0.814,
+          0.743
+        ],
+        "phase": 0.1715
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/809248549"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "809248550",
+      "sourceUrl": "https://www.openstreetmap.org/way/809248550",
+      "name": "OSM 809248550",
+      "centroid": [
+        106.574474,
+        29.5549205
+      ],
+      "district": null,
+      "sourceHeightM": 160.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 951.3,
+      "status": "refined",
+      "modelHeightM": 160.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 50,
+        "wallTint": [
+          0.864,
+          0.814,
+          0.743
+        ],
+        "phase": 2.2261
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/809248550"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "809248551",
+      "sourceUrl": "https://www.openstreetmap.org/way/809248551",
+      "name": "OSM 809248551",
+      "centroid": [
+        106.5751162,
+        29.5552929
+      ],
+      "district": null,
+      "sourceHeightM": 160.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 951.2,
+      "status": "refined",
+      "modelHeightM": 160.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 50,
+        "wallTint": [
+          0.915,
+          0.86,
+          0.785
+        ],
+        "phase": 2.7219
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/809248551"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "486221622",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221622",
+      "name": "中国农业银行重庆市分行",
+      "centroid": [
+        106.5721088,
+        29.5729916
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 158.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 4276.4,
+      "status": "refined",
+      "modelHeightM": 158.0,
+      "profile": {
+        "kind": "stone-office",
+        "glassTint": "sky",
+        "shaftScale": 0.65,
+        "podiumM": 12,
+        "floors": 28,
+        "phase": 0.3933
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg",
+        "https://www.openstreetmap.org/way/486221622"
+      ],
+      "notes": "江北嘴办公楼与较大裙房组合，上部尺度近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "704024913",
+      "sourceUrl": "https://www.openstreetmap.org/way/704024913",
+      "name": "重庆万豪行政公寓",
+      "centroid": [
+        106.5707723,
+        29.558425
+      ],
+      "district": null,
+      "sourceHeightM": 157.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1197.8,
+      "status": "refined",
+      "modelHeightM": 157.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 5.2697
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/704024913"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1479516695",
+      "sourceUrl": "https://www.openstreetmap.org/way/1479516695",
+      "name": "OSM 1479516695",
+      "centroid": [
+        106.5757528,
+        29.5608637
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 145.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1774.3,
+      "status": "refined",
+      "modelHeightM": 145.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 3.6656
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1479516695"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1133763610",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763610",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5651722,
+        29.5778121
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 141.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2000.6,
+      "status": "refined",
+      "modelHeightM": 141.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 31,
+        "phase": 6.2474
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "230583760",
+      "sourceUrl": "https://www.openstreetmap.org/way/230583760",
+      "name": "凯悦解放碑",
+      "centroid": [
+        106.5749209,
+        29.5596392
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 137.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1774.5,
+      "status": "refined",
+      "modelHeightM": 137.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 1.0392
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/230583760"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1133763609",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763609",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5652649,
+        29.5771226
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 135.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1720.1,
+      "status": "refined",
+      "modelHeightM": 135.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 29,
+        "phase": 5.2251
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1374780313",
+      "sourceUrl": "https://www.openstreetmap.org/way/1374780313",
+      "name": "国浩·18T住宅塔楼",
+      "centroid": [
+        106.5661015,
+        29.5526009
+      ],
+      "district": null,
+      "sourceHeightM": 134.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1032.1,
+      "status": "refined",
+      "modelHeightM": 134.4,
+      "profile": {
+        "kind": "residential-glass",
+        "glassTint": "teal",
+        "frameMaterial": "bronze",
+        "sections": [
+          [
+            0.5,
+            0.97,
+            1
+          ],
+          [
+            1,
+            1,
+            1.015
+          ]
+        ],
+        "floors": 42,
+        "phase": 1.6355
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://18t-mansion.cn/product.php",
+        "https://cq.cri.cn/2022-01-07/bbc0793a-9c33-d4b8-aeb1-625fdb92c751.html"
+      ],
+      "notes": "大面积Low-E玻璃、银金铝板横向边缘，楼层随高度微变；精确扭转和窗格未测。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1374780314",
+      "sourceUrl": "https://www.openstreetmap.org/way/1374780314",
+      "name": "国浩·18T住宅塔楼",
+      "centroid": [
+        106.5667716,
+        29.5526179
+      ],
+      "district": null,
+      "sourceHeightM": 134.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1120.8,
+      "status": "refined",
+      "modelHeightM": 134.4,
+      "profile": {
+        "kind": "residential-glass",
+        "glassTint": "teal",
+        "frameMaterial": "bronze",
+        "sections": [
+          [
+            0.5,
+            0.97,
+            1
+          ],
+          [
+            1,
+            1,
+            1.015
+          ]
+        ],
+        "floors": 42,
+        "phase": 4.2876
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://18t-mansion.cn/product.php",
+        "https://cq.cri.cn/2022-01-07/bbc0793a-9c33-d4b8-aeb1-625fdb92c751.html"
+      ],
+      "notes": "大面积Low-E玻璃、银金铝板横向边缘，楼层随高度微变；精确扭转和窗格未测。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "1128648941",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128648941",
+      "name": "OSM 1128648941",
+      "centroid": [
+        106.5652892,
+        29.552072
+      ],
+      "district": null,
+      "sourceHeightM": 128.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1061.1,
+      "status": "refined",
+      "modelHeightM": 128.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 40,
+        "wallTint": [
+          0.953,
+          0.894,
+          0.816
+        ],
+        "phase": 5.2509
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128648941"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "809889625",
+      "sourceUrl": "https://www.openstreetmap.org/way/809889625",
+      "name": "OSM 809889625",
+      "centroid": [
+        106.565664,
+        29.5536182
+      ],
+      "district": null,
+      "sourceHeightM": 118.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1000.8,
+      "status": "refined",
+      "modelHeightM": 118.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 37,
+        "wallTint": [
+          0.906,
+          0.852,
+          0.778
+        ],
+        "phase": 2.4586
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/809889625"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "870022298",
+      "sourceUrl": "https://www.openstreetmap.org/way/870022298",
+      "name": "OSM 870022298",
+      "centroid": [
+        106.5805483,
+        29.5595383
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 115.2,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1099.5,
+      "status": "refined",
+      "modelHeightM": 115.2,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 36,
+        "wallTint": [
+          0.95,
+          0.891,
+          0.813
+        ],
+        "phase": 1.5111
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/870022298"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1128460274",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128460274",
+      "name": "OSM 1128460274",
+      "centroid": [
+        106.5800699,
+        29.5667627
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 112.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 813.1,
+      "status": "refined",
+      "modelHeightM": 112.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.919,
+          0.863,
+          0.788
+        ],
+        "phase": 5.516
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128460274"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1128460275",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128460275",
+      "name": "OSM 1128460275",
+      "centroid": [
+        106.5795418,
+        29.5665763
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 112.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 939.6,
+      "status": "refined",
+      "modelHeightM": 112.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.919,
+          0.863,
+          0.788
+        ],
+        "phase": 4.3693
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128460275"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "748940003",
+      "sourceUrl": "https://www.openstreetmap.org/way/748940003",
+      "name": "OSM 748940003",
+      "centroid": [
+        106.5771959,
+        29.5656425
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 112.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1375.5,
+      "status": "refined",
+      "modelHeightM": 112.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.895,
+          0.842,
+          0.769
+        ],
+        "phase": 4.3266
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/748940003"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "369165164",
+      "sourceUrl": "https://www.openstreetmap.org/way/369165164",
+      "name": "OSM 369165164",
+      "centroid": [
+        106.4953214,
+        29.5134471
+      ],
+      "district": null,
+      "sourceHeightM": 108.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 962.3,
+      "status": "refined",
+      "modelHeightM": 108.8,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 34,
+        "wallTint": [
+          0.88,
+          0.828,
+          0.756
+        ],
+        "phase": 1.6311
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/369165164"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "702617706",
+      "sourceUrl": "https://www.openstreetmap.org/way/702617706",
+      "name": "OSM 702617706",
+      "centroid": [
+        106.5785657,
+        29.5545278
+      ],
+      "district": null,
+      "sourceHeightM": 108.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 583.1,
+      "status": "refined",
+      "modelHeightM": 108.8,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 34,
+        "wallTint": [
+          0.867,
+          0.816,
+          0.745
+        ],
+        "phase": 4.7671
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/702617706"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "702617707",
+      "sourceUrl": "https://www.openstreetmap.org/way/702617707",
+      "name": "OSM 702617707",
+      "centroid": [
+        106.5789633,
+        29.5549348
+      ],
+      "district": null,
+      "sourceHeightM": 108.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 928.9,
+      "status": "refined",
+      "modelHeightM": 108.8,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 34,
+        "wallTint": [
+          0.867,
+          0.816,
+          0.745
+        ],
+        "phase": 4.1658
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/702617707"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c3/buildings/mid.glb",
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
+    },
+    {
+      "sourceId": "829736885",
+      "sourceUrl": "https://www.openstreetmap.org/way/829736885",
+      "name": "金沙国际",
+      "centroid": [
+        106.4600275,
+        29.5614893
+      ],
+      "district": null,
+      "sourceHeightM": 108.8,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1877.1,
+      "status": "refined",
+      "modelHeightM": 108.8,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 34,
+        "wallTint": [
+          0.925,
+          0.869,
+          0.793
+        ],
+        "phase": 0.2576
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/829736885"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c1/buildings/mid.glb",
+      "sha256": "ccfa8d14226f2f8aa7e14de59141e0bd985ddb727c3a36a9058fce8ed301e56a"
+    },
+    {
+      "sourceId": "1035898118",
+      "sourceUrl": "https://www.openstreetmap.org/way/1035898118",
+      "name": "6幢",
+      "centroid": [
+        106.4924367,
+        29.5126695
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1030.5,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.875,
+          0.824,
+          0.753
+        ],
+        "phase": 2.7458
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1035898118"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1035898119",
+      "sourceUrl": "https://www.openstreetmap.org/way/1035898119",
+      "name": "5幢",
+      "centroid": [
+        106.4926999,
+        29.5131791
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1030.5,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.92,
+          0.864,
+          0.789
+        ],
+        "phase": 4.6338
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1035898119"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1035898120",
+      "sourceUrl": "https://www.openstreetmap.org/way/1035898120",
+      "name": "4幢",
+      "centroid": [
+        106.4932149,
+        29.5126792
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1070.4,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.92,
+          0.864,
+          0.789
+        ],
+        "phase": 2.005
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1035898120"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1035898121",
+      "sourceUrl": "https://www.openstreetmap.org/way/1035898121",
+      "name": "3幢",
+      "centroid": [
+        106.4937134,
+        29.5122009
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1070.6,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.95,
+          0.892,
+          0.814
+        ],
+        "phase": 1.9685
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1035898121"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1035898122",
+      "sourceUrl": "https://www.openstreetmap.org/way/1035898122",
+      "name": "1幢",
+      "centroid": [
+        106.4940723,
+        29.5109557
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1361.2,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.923,
+          0.868,
+          0.792
+        ],
+        "phase": 1.9817
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1035898122"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1035898123",
+      "sourceUrl": "https://www.openstreetmap.org/way/1035898123",
+      "name": "2幢",
+      "centroid": [
+        106.4940858,
+        29.5115927
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1361.1,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.95,
+          0.892,
+          0.814
+        ],
+        "phase": 1.9761
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1035898123"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1037881239",
+      "sourceUrl": "https://www.openstreetmap.org/way/1037881239",
+      "name": "4号楼",
+      "centroid": [
+        106.4925371,
+        29.5102307
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1105.0,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.863,
+          0.813,
+          0.742
+        ],
+        "phase": 1.1517
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1037881239"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1037881251",
+      "sourceUrl": "https://www.openstreetmap.org/way/1037881251",
+      "name": "1号楼",
+      "centroid": [
+        106.4922811,
+        29.5113058
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 842.4,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.937,
+          0.88,
+          0.803
+        ],
+        "phase": 4.9537
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1037881251"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1349709938",
+      "sourceUrl": "https://www.openstreetmap.org/way/1349709938",
+      "name": "4幢",
+      "centroid": [
+        106.4843596,
+        29.5066201
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 616.6,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.969,
+          0.909,
+          0.829
+        ],
+        "phase": 2.2971
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1349709938"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1349709939",
+      "sourceUrl": "https://www.openstreetmap.org/way/1349709939",
+      "name": "8幢",
+      "centroid": [
+        106.4846564,
+        29.5071994
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 537.4,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.903,
+          0.85,
+          0.776
+        ],
+        "phase": 5.2798
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1349709939"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1351492781",
+      "sourceUrl": "https://www.openstreetmap.org/way/1351492781",
+      "name": "OSM 1351492781",
+      "centroid": [
+        106.4853795,
+        29.5073116
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 903.5,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.903,
+          0.85,
+          0.776
+        ],
+        "phase": 2.796
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1351492781"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1351492782",
+      "sourceUrl": "https://www.openstreetmap.org/way/1351492782",
+      "name": "OSM 1351492782",
+      "centroid": [
+        106.4874035,
+        29.5090289
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1297.1,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.943,
+          0.885,
+          0.808
+        ],
+        "phase": 1.557
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1351492782"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1351492783",
+      "sourceUrl": "https://www.openstreetmap.org/way/1351492783",
+      "name": "OSM 1351492783",
+      "centroid": [
+        106.4859693,
+        29.5083741
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 788.0,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.882,
+          0.83,
+          0.758
+        ],
+        "phase": 2.0741
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1351492783"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1351492786",
+      "sourceUrl": "https://www.openstreetmap.org/way/1351492786",
+      "name": "OSM 1351492786",
+      "centroid": [
+        106.4853747,
+        29.5082505
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 727.7,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.871,
+          0.82,
+          0.749
+        ],
+        "phase": 2.7288
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1351492786"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1387875954",
+      "sourceUrl": "https://www.openstreetmap.org/way/1387875954",
+      "name": "OSM 1387875954",
+      "centroid": [
+        106.4860573,
+        29.5067792
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 570.1,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.86,
+          0.81,
+          0.74
+        ],
+        "phase": 0.8784
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1387875954"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1387875955",
+      "sourceUrl": "https://www.openstreetmap.org/way/1387875955",
+      "name": "OSM 1387875955",
+      "centroid": [
+        106.4860502,
+        29.5074235
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 631.5,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.86,
+          0.81,
+          0.74
+        ],
+        "phase": 5.3055
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1387875955"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1387875956",
+      "sourceUrl": "https://www.openstreetmap.org/way/1387875956",
+      "name": "OSM 1387875956",
+      "centroid": [
+        106.4831147,
+        29.5069911
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 452.1,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.951,
+          0.893,
+          0.814
+        ],
+        "phase": 2.1897
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1387875956"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1387875957",
+      "sourceUrl": "https://www.openstreetmap.org/way/1387875957",
+      "name": "OSM 1387875957",
+      "centroid": [
+        106.4836133,
+        29.5066279
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 504.0,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.969,
+          0.909,
+          0.829
+        ],
+        "phase": 2.4574
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1387875957"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1387875958",
+      "sourceUrl": "https://www.openstreetmap.org/way/1387875958",
+      "name": "OSM 1387875958",
+      "centroid": [
+        106.483854,
+        29.5070919
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 430.6,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.969,
+          0.909,
+          0.829
+        ],
+        "phase": 5.2898
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1387875958"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1387875959",
+      "sourceUrl": "https://www.openstreetmap.org/way/1387875959",
+      "name": "OSM 1387875959",
+      "centroid": [
+        106.4850068,
+        29.5065899
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 913.7,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.903,
+          0.85,
+          0.776
+        ],
+        "phase": 2.1275
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1387875959"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1412982314",
+      "sourceUrl": "https://www.openstreetmap.org/way/1412982314",
+      "name": "OSM 1412982314",
+      "centroid": [
+        106.5556165,
+        29.5353819
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 971.2,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.89,
+          0.837,
+          0.764
+        ],
+        "phase": 5.2804
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1412982314"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "584541733",
+      "sourceUrl": "https://www.openstreetmap.org/way/584541733",
+      "name": "华宇广场合并轮廓",
+      "centroid": [
+        106.4584492,
+        29.5581137
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 22926.0,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "shaftScale": 0.34,
+        "podiumM": 12,
+        "floors": 33,
+        "wallTint": [
+          0.941,
+          0.884,
+          0.806
+        ],
+        "phase": 5.844
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://house.leju.com/cq/26844/xinxi/",
+        "https://www.thepaper.cn/newsDetail_forward_32599944"
+      ],
+      "notes": "资料说明该广场为多楼综合体，源仅有合并轮廓；保留裙房和保守体量示意，独立塔楼位置/数量未核实。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c0/buildings/mid.glb",
+      "sha256": "09a761b650befdfd222fd6494574943b3b782bf95d3c4d0ff56a4be103fafd2a"
+    },
+    {
+      "sourceId": "584557176",
+      "sourceUrl": "https://www.openstreetmap.org/way/584557176",
+      "name": "南开苑C区",
+      "centroid": [
+        106.4560962,
+        29.5616918
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1023.1,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.88,
+          0.828,
+          0.757
+        ],
+        "phase": 0.4273
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/584557176"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c0/buildings/mid.glb",
+      "sha256": "09a761b650befdfd222fd6494574943b3b782bf95d3c4d0ff56a4be103fafd2a"
+    },
+    {
+      "sourceId": "870390842",
+      "sourceUrl": "https://www.openstreetmap.org/way/870390842",
+      "name": "5号楼",
+      "centroid": [
+        106.4933034,
+        29.510397
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1105.2,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.863,
+          0.813,
+          0.742
+        ],
+        "phase": 2.5547
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/870390842"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "870390843",
+      "sourceUrl": "https://www.openstreetmap.org/way/870390843",
+      "name": "6号楼",
+      "centroid": [
+        106.4930867,
+        29.5111252
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1084.0,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.87,
+          0.819,
+          0.748
+        ],
+        "phase": 1.0015
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/870390843"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "870390844",
+      "sourceUrl": "https://www.openstreetmap.org/way/870390844",
+      "name": "3号楼",
+      "centroid": [
+        106.4922319,
+        29.5107626
+      ],
+      "district": null,
+      "sourceHeightM": 105.6,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 842.3,
+      "status": "refined",
+      "modelHeightM": 105.6,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 33,
+        "wallTint": [
+          0.937,
+          0.88,
+          0.803
+        ],
+        "phase": 2.3876
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/870390844"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r7c1/buildings/mid.glb",
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
+    },
+    {
+      "sourceId": "1128462224",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128462224",
+      "name": "OSM 1128462224",
+      "centroid": [
+        106.5781816,
+        29.565892
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1983.0,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.868,
+          0.818,
+          0.747
+        ],
+        "phase": 4.3542
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128462224"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1450997284",
+      "sourceUrl": "https://www.openstreetmap.org/way/1450997284",
+      "name": "5栋",
+      "centroid": [
+        106.4877215,
+        29.5899318
+      ],
+      "district": null,
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 644.3,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.862,
+          0.811,
+          0.741
+        ],
+        "phase": 5.2201
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1450997284"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c1/buildings/mid.glb",
+      "sha256": "34b33f5b5739a5dcf3be4045ea94444dbcc7437520eb221e2eaba33b244af0cd"
+    },
+    {
+      "sourceId": "1450997285",
+      "sourceUrl": "https://www.openstreetmap.org/way/1450997285",
+      "name": "4栋",
+      "centroid": [
+        106.4870044,
+        29.5898978
+      ],
+      "district": null,
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 666.3,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.921,
+          0.865,
+          0.79
+        ],
+        "phase": 3.5613
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1450997285"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r5c1/buildings/mid.glb",
+      "sha256": "34b33f5b5739a5dcf3be4045ea94444dbcc7437520eb221e2eaba33b244af0cd"
+    },
+    {
+      "sourceId": "584541717",
+      "sourceUrl": "https://www.openstreetmap.org/way/584541717",
+      "name": "南开苑B区",
+      "centroid": [
+        106.4570635,
+        29.5617361
+      ],
+      "district": null,
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 2880.9,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "shaftScale": 0.76,
+        "podiumM": 7,
+        "floors": 32,
+        "wallTint": [
+          0.919,
+          0.864,
+          0.788
+        ],
+        "phase": 4.0074
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://m.fang.com/xiaoqu/cq/3110878970.html"
+      ],
+      "notes": "住宅约32层；源平面较长，收进尺度近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c0/buildings/mid.glb",
+      "sha256": "09a761b650befdfd222fd6494574943b3b782bf95d3c4d0ff56a4be103fafd2a"
+    },
+    {
+      "sourceId": "702617716",
+      "sourceUrl": "https://www.openstreetmap.org/way/702617716",
+      "name": "OSM 702617716",
+      "centroid": [
+        106.5789574,
+        29.5656055
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 941.0,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.946,
+          0.888,
+          0.81
+        ],
+        "phase": 5.9697
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/702617716"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "704009351",
+      "sourceUrl": "https://www.openstreetmap.org/way/704009351",
+      "name": "OSM 704009351",
+      "centroid": [
+        106.5457838,
+        29.5580552
+      ],
+      "district": null,
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1106.5,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.961,
+          0.902,
+          0.823
+        ],
+        "phase": 3.3873
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/704009351"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "704009352",
+      "sourceUrl": "https://www.openstreetmap.org/way/704009352",
+      "name": "OSM 704009352",
+      "centroid": [
+        106.5457187,
+        29.5576357
+      ],
+      "district": null,
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 863.3,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.961,
+          0.902,
+          0.823
+        ],
+        "phase": 5.3564
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/704009352"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "metro/r6c2/buildings/mid.glb",
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
+    },
+    {
+      "sourceId": "950181639",
+      "sourceUrl": "https://www.openstreetmap.org/way/950181639",
+      "name": "时代天骄",
+      "centroid": [
+        106.5809604,
+        29.5664981
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1973.4,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.876,
+          0.825,
+          0.753
+        ],
+        "phase": 4.2449
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/950181639"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    }
+  ]
+}

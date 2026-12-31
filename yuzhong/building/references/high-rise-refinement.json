@@ -1,0 +1,733 @@
+{
+  "schemaVersion": "theworld.high-rise-refinement/v1",
+  "sourceSnapshotSHA256": "4cc1ccc3e38bcfb012e16ed51a81ccc3dfd2369734926d3c0c0f5710af65cda8",
+  "entries": [
+    {
+      "sourceId": "748910916",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910916",
+      "name": "T3N塔楼",
+      "centroid": [
+        106.5835905,
+        29.5688112
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 350.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1521.3,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910917",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910917",
+      "name": "T4N塔楼",
+      "centroid": [
+        106.5843586,
+        29.5685407
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 350.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1507.7,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "1314075403",
+      "sourceUrl": "https://www.openstreetmap.org/way/1314075403",
+      "name": "重庆环球金融中心",
+      "centroid": [
+        106.5741998,
+        29.5619093
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 340.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2122.4,
+      "status": "refined",
+      "modelHeightM": 339.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "mechanicalBands": [
+          0.26,
+          0.49,
+          0.72
+        ],
+        "crown": "faceted",
+        "floors": 72,
+        "phase": 3.79
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Chongqing_World_Financial_Center%2C_July2019%28edit%29.jpg",
+        "https://www.worthyland.com/index.php?a=type&c=article&tid=12"
+      ],
+      "notes": "冷蓝玻璃、三条深色设备层、角切玻璃塔冠。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1479510814",
+      "sourceUrl": "https://www.openstreetmap.org/way/1479510814",
+      "name": "解放碑新华中心",
+      "centroid": [
+        106.5717439,
+        29.5593942
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 300.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1885.5,
+      "status": "refined",
+      "modelHeightM": 300.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "sections": [
+          [
+            0.8,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.9
+          ]
+        ],
+        "floors": 63,
+        "phase": 2.3279
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://cq.people.com.cn/BIG5/n2/2025/1013/c365412-41378877.html",
+        "https://www.skyscrapercenter.com/index.php/city/chongqing"
+      ],
+      "notes": "300米书页形折叠立面；用渐收折面近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "464928512",
+      "sourceUrl": "https://www.openstreetmap.org/way/464928512",
+      "name": "联合国际大厦",
+      "centroid": [
+        106.5785329,
+        29.5601528
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 287.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1152.5,
+      "status": "refined",
+      "modelHeightM": 287.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "phase": 3.9553
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/412612158"
+      ],
+      "notes": "源建筑部件确认287米，云端之眼观景台位于同一轮廓；立面色为估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "661717188",
+      "sourceUrl": "https://www.openstreetmap.org/way/661717188",
+      "name": "水晶连廊",
+      "centroid": [
+        106.5836836,
+        29.5681083
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 276.5,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 8775.4,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "水晶连廊为非独立建筑结构",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "661717190",
+      "sourceUrl": "https://www.openstreetmap.org/way/661717190",
+      "name": "T2塔楼",
+      "centroid": [
+        106.5826844,
+        29.5683939
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1670.5,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "661717191",
+      "sourceUrl": "https://www.openstreetmap.org/way/661717191",
+      "name": "T3S塔楼",
+      "centroid": [
+        106.5834049,
+        29.5682295
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1776.0,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910918",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910918",
+      "name": "T4S塔楼",
+      "centroid": [
+        106.5840299,
+        29.5680163
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1813.1,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910919",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910919",
+      "name": "T5塔楼",
+      "centroid": [
+        106.5846773,
+        29.5677021
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1683.9,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910920",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910920",
+      "name": "T1塔楼",
+      "centroid": [
+        106.581771,
+        29.5677609
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1666.1,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "748910921",
+      "sourceUrl": "https://www.openstreetmap.org/way/748910921",
+      "name": "T6塔楼",
+      "centroid": [
+        106.5848326,
+        29.5666818
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 250.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1664.9,
+      "status": "existing-landmark",
+      "asset": "yuzhong/landmarks/raffles-city.glb",
+      "landmarkId": "raffles-city",
+      "note": "已有实景考证高模覆盖",
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268"
+    },
+    {
+      "sourceId": "810032680",
+      "sourceUrl": "https://www.openstreetmap.org/way/810032680",
+      "name": "OSM 810032680",
+      "centroid": [
+        106.5822826,
+        29.5660824
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 249.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1640.6,
+      "status": "refined",
+      "modelHeightM": 249.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 49,
+        "wallTint": [
+          0.872,
+          0.821,
+          0.75
+        ],
+        "phase": 6.1632
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/810032680"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "412612151",
+      "sourceUrl": "https://www.openstreetmap.org/way/412612151",
+      "name": "解放碑威斯汀酒店",
+      "centroid": [
+        106.5763609,
+        29.5598024
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 245.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 6303.7,
+      "status": "refined",
+      "modelHeightM": 245.3,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "neutral",
+        "shaftScale": 0.6,
+        "podiumM": 15,
+        "floors": 55,
+        "phase": 1.1065
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://www.switch-asia.eu/site/assets/files/2288/energy_performance_contract_cases_in_chongqing.pdf#page=17"
+      ],
+      "notes": "245.3米、55层酒店；父轮廓含裙房，塔身范围近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "439938678",
+      "sourceUrl": "https://www.openstreetmap.org/way/439938678",
+      "name": "金渝大厦",
+      "centroid": [
+        106.5743741,
+        29.5607324
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 228.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2500.1,
+      "status": "refined",
+      "modelHeightM": 228.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 4.4296
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/439938678"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1309512033",
+      "sourceUrl": "https://www.openstreetmap.org/way/1309512033",
+      "name": "复星国际中心",
+      "centroid": [
+        106.5774371,
+        29.5629626
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 213.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 6053.1,
+      "status": "refined",
+      "modelHeightM": 213.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "shaftScale": 0.66,
+        "podiumM": 15,
+        "sections": [
+          [
+            0.72,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.86
+          ]
+        ],
+        "phase": 3.8139
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://m.sidd.com.cn/yanjie/1010.html"
+      ],
+      "notes": "山形折线玻璃及零售裙房；资料约200米、OSM213米，保留源高度并标注差异。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "412612144",
+      "sourceUrl": "https://www.openstreetmap.org/way/412612144",
+      "name": "重庆时代广场",
+      "centroid": [
+        106.5733626,
+        29.5610132
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 195.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 6856.4,
+      "status": "refined",
+      "modelHeightM": 195.0,
+      "profile": {
+        "kind": "stone-office",
+        "glassTint": "neutral",
+        "shaftScale": 0.62,
+        "podiumM": 15,
+        "phase": 5.7636
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://bbs.zol.com.cn/dcbbs/d33987_11752.html"
+      ],
+      "notes": "解放碑照片可辨立面石材分格及商业裙房；塔身位置尺度近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1479516695",
+      "sourceUrl": "https://www.openstreetmap.org/way/1479516695",
+      "name": "OSM 1479516695",
+      "centroid": [
+        106.5757528,
+        29.5608637
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 145.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1774.3,
+      "status": "refined",
+      "modelHeightM": 145.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 3.6656
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1479516695"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "230583760",
+      "sourceUrl": "https://www.openstreetmap.org/way/230583760",
+      "name": "凯悦解放碑",
+      "centroid": [
+        106.5749209,
+        29.5596392
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 137.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1774.5,
+      "status": "refined",
+      "modelHeightM": 137.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 1.0392
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/230583760"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "870022298",
+      "sourceUrl": "https://www.openstreetmap.org/way/870022298",
+      "name": "OSM 870022298",
+      "centroid": [
+        106.5805483,
+        29.5595383
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 115.2,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1099.5,
+      "status": "refined",
+      "modelHeightM": 115.2,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 36,
+        "wallTint": [
+          0.95,
+          0.891,
+          0.813
+        ],
+        "phase": 1.5111
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/870022298"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1128460274",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128460274",
+      "name": "OSM 1128460274",
+      "centroid": [
+        106.5800699,
+        29.5667627
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 112.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 813.1,
+      "status": "refined",
+      "modelHeightM": 112.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.919,
+          0.863,
+          0.788
+        ],
+        "phase": 5.516
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128460274"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1128460275",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128460275",
+      "name": "OSM 1128460275",
+      "centroid": [
+        106.5795418,
+        29.5665763
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 112.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 939.6,
+      "status": "refined",
+      "modelHeightM": 112.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.919,
+          0.863,
+          0.788
+        ],
+        "phase": 4.3693
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128460275"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "748940003",
+      "sourceUrl": "https://www.openstreetmap.org/way/748940003",
+      "name": "OSM 748940003",
+      "centroid": [
+        106.5771959,
+        29.5656425
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 112.0,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1375.5,
+      "status": "refined",
+      "modelHeightM": 112.0,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.895,
+          0.842,
+          0.769
+        ],
+        "phase": 4.3266
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/748940003"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "1128462224",
+      "sourceUrl": "https://www.openstreetmap.org/way/1128462224",
+      "name": "OSM 1128462224",
+      "centroid": [
+        106.5781816,
+        29.565892
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1983.0,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.868,
+          0.818,
+          0.747
+        ],
+        "phase": 4.3542
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/1128462224"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "702617716",
+      "sourceUrl": "https://www.openstreetmap.org/way/702617716",
+      "name": "OSM 702617716",
+      "centroid": [
+        106.5789574,
+        29.5656055
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 941.0,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.946,
+          0.888,
+          0.81
+        ],
+        "phase": 5.9697
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/702617716"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    },
+    {
+      "sourceId": "950181639",
+      "sourceUrl": "https://www.openstreetmap.org/way/950181639",
+      "name": "时代天骄",
+      "centroid": [
+        106.5809604,
+        29.5664981
+      ],
+      "district": "yuzhong",
+      "sourceHeightM": 102.4,
+      "heightBasis": "levels × typical floor height",
+      "footprintAreaM2": 1973.4,
+      "status": "refined",
+      "modelHeightM": 102.4,
+      "profile": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.876,
+          0.825,
+          0.753
+        ],
+        "phase": 4.2449
+      },
+      "evidence": "source-typology-estimate",
+      "referenceUrls": [
+        "https://www.openstreetmap.org/way/950181639"
+      ],
+      "notes": "依据足迹、楼层和用途进行材质及构件近似；缺少该栋逐面实景照片，颜色与冠顶待核。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "yuzhong/buildings/mid.glb",
+      "sha256": "ff547004658e349edb1d930e94c0c8bb102369f14dce8f9ea9bfbbeed587f559"
+    }
+  ]
+}

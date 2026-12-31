@@ -12,7 +12,7 @@
     "crs": "EPSG:4326",
     "lon": 106.5950167,
     "lat": 29.5638781,
-    "baseAltM": 231.18,
+    "baseAltM": 233.35,
     "yawDeg": 0,
     "cutoutRadiusM": 0.0,
     "replacesOsmIds": [
@@ -55,7 +55,7 @@
       "https://www.openstreetmap.org/way/1307905734",
       "https://commons.wikimedia.org/wiki/File:%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg"
     ],
-    "modelingNotes": "木构古寺不再存在，模型只表现现存塔本体。各层层高、塔门朝向、石材构件厚度和纹理近似，塔身颜色参考2020修缮后游客文字报告为浅色；2018高位远眺照片在修缮前拍摄，样式可信而颜色可能不同。石檐暖色夜灯为可视化演示设定。",
+    "modelingNotes": "木构古寺不再存在，模型只表现现存塔本体。各层层高、塔门朝向、石材构件厚度和纹理近似，塔身颜色参考2020修缮后游客文字报告为浅色；2018高位远眺照片在修缮前拍摄，样式可信而颜色可能不同。石檐暖色夜灯为可视化演示设定。 全城与南岸独立地形实际网格在塔位附近存在高程差。以全城中层地形塔基范围最高约233.26m为依据，将塔基锚点设为233.35m（EGM2008正高，非实测塔基高程）；塔基和台阶基座向下延伸2.6m，以贴合两套地形。",
     "visualReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg",
@@ -72,8 +72,8 @@
   "modelArtifact": {
     "file": "landmarks/baoen-pagoda.glb",
     "regionPath": "asia/china/chongqing/chongqing/nanan/landmarks/baoen-pagoda.glb",
-    "sha256": "122409bb8dd178ff8794a2918881ccf86e626e05b6aa3d24f3802a4bce5e8355",
-    "bytes": 2231440,
+    "sha256": "809a6c307a8551265398ee1838bf75262da0518b46901744932fab6c82c76195",
+    "bytes": 2231432,
     "vertices": 55767,
     "triangles": 36604,
     "primitives": 5,
@@ -92,6 +92,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:35:04Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

@@ -417,6 +417,10 @@
       "buildings": {
         "mid": "../metro/districts/yuzhong-mid.glb",
         "low": "../metro/districts/yuzhong-low.glb"
+      },
+      "stats": {
+        "buildingsMidCount": 263,
+        "landmarkCutouts": 11
       }
     }
   },
@@ -656,16 +660,17 @@
     "landmarksCount": 28,
     "landmarkCutouts": 43,
     "roadWaysClipped": 25181,
-    "waterPolygons": 308
+    "waterPolygons": 308,
+    "refinedHighRiseCount": 98
   },
   "artifacts": {
     "metro/districts/yuzhong-low.glb": {
       "bytes": 544708,
-      "sha256": "d45144af300cb9106845f95a122730879a69e4b8ce910f3c41da120bb47bbb0a"
+      "sha256": "4ad1832fb56db46d1e912d9de4246eadf98cb89f49e14ceac5313d68cc1758a3"
     },
     "metro/districts/yuzhong-mid.glb": {
-      "bytes": 1404592,
-      "sha256": "23af9d8bb3618391002961384b185ee8de6db418830e852d4142c517aea07ad2"
+      "bytes": 26903052,
+      "sha256": "c88c0e59e5fa7db152190e2ef606d90ed5918325c4e9dc2b8b6386aadcf52c0e"
     },
     "metro/r0c0/buildings/low.glb": {
       "bytes": 3646336,
@@ -1033,7 +1038,11 @@
     },
     "metro/r4c2/buildings/low.glb": {
       "bytes": 417712,
-      "sha256": "29b5830711d2920d5b7febaa6a23d6fa0490872cd3029f30531fb207a17a8c9c"
+      "sha256": "6e26d6dde5877cbbde3b9a893686eb29b42f5d74207afe784321d98b6f9c65a9"
+    },
+    "metro/r4c2/buildings/mid.glb": {
+      "bytes": 4197052,
+      "sha256": "f2b96c59989b92864247837463757bedfd5fdeca292877971b2492dc29d5b4f5"
     },
     "metro/r4c2/roads/roads.glb": {
       "bytes": 5258132,
@@ -1097,7 +1106,11 @@
     },
     "metro/r5c1/buildings/low.glb": {
       "bytes": 2773560,
-      "sha256": "d824de8656f0347fb42145cc17ab2a8556f55b4db7167420895f2e0bd71ea187"
+      "sha256": "f72058afe9c9a77fbff0495014751079a8930b2a5874423e46d45c9576981fa8"
+    },
+    "metro/r5c1/buildings/mid.glb": {
+      "bytes": 4339804,
+      "sha256": "34b33f5b5739a5dcf3be4045ea94444dbcc7437520eb221e2eaba33b244af0cd"
     },
     "metro/r5c1/roads/roads.glb": {
       "bytes": 5984140,
@@ -1117,7 +1130,11 @@
     },
     "metro/r5c2/buildings/low.glb": {
       "bytes": 2551604,
-      "sha256": "2249a969ceb48bd67ef6198b364f37b575ae1832751988e247eaf0bff881f573"
+      "sha256": "7bf348293fc38282e991be9841ab140b7d1b1d7853f9aae11cde067b8d13812a"
+    },
+    "metro/r5c2/buildings/mid.glb": {
+      "bytes": 21268728,
+      "sha256": "bfa022dea765c6cb52664cbc0902a9237d5b8b3c70880871f22128433def4e32"
     },
     "metro/r5c2/roads/roads.glb": {
       "bytes": 6766344,
@@ -1137,11 +1154,11 @@
     },
     "metro/r5c3/buildings/low.glb": {
       "bytes": 3895120,
-      "sha256": "6a98f944f36c2e8b1f6808f48d0590611add369c3663dd73c9872c897eb000ee"
+      "sha256": "8fc9a5e77edb7451d3c1468bd354ee1324ead32d4aa176e02c67c45a1bc4c8bd"
     },
     "metro/r5c3/buildings/mid.glb": {
-      "bytes": 3287952,
-      "sha256": "780eccf1be3972ba6682340bd5092793161cd3ab96b4c75ea2fe49aa17049cf7"
+      "bytes": 3287944,
+      "sha256": "af6cd53538c631bbda0d668cce0dd31f832e306386f740d7762a27b77f9f1cc1"
     },
     "metro/r5c3/roads/roads.glb": {
       "bytes": 5089132,
@@ -1161,7 +1178,11 @@
     },
     "metro/r6c0/buildings/low.glb": {
       "bytes": 236848,
-      "sha256": "e1c61513474ac21bebb1aed95922742f558ca854333cd7b1e6012ff70511cd94"
+      "sha256": "1df4f613bf2a7920cdb39afd6065884624d7b029178ed6f6f03f1fb5dce00339"
+    },
+    "metro/r6c0/buildings/mid.glb": {
+      "bytes": 4319712,
+      "sha256": "09a761b650befdfd222fd6494574943b3b782bf95d3c4d0ff56a4be103fafd2a"
     },
     "metro/r6c0/roads/roads.glb": {
       "bytes": 3568328,
@@ -1181,7 +1202,11 @@
     },
     "metro/r6c1/buildings/low.glb": {
       "bytes": 3195424,
-      "sha256": "8ced69ee1f933284441d37259af1bd55d60076e90c6ff6c0917618d081f90a1a"
+      "sha256": "a0f36bc2cd03ceb758c0e09b15b49cc98db853abd1f5f4f4959fcd55d7dd7e7a"
+    },
+    "metro/r6c1/buildings/mid.glb": {
+      "bytes": 4516620,
+      "sha256": "ccfa8d14226f2f8aa7e14de59141e0bd985ddb727c3a36a9058fce8ed301e56a"
     },
     "metro/r6c1/roads/roads.glb": {
       "bytes": 6443732,
@@ -1201,7 +1226,11 @@
     },
     "metro/r6c2/buildings/low.glb": {
       "bytes": 4872348,
-      "sha256": "936cc6696d08aaa24a5ca2addbada7dfc4535f6aea91989905c807900515c217"
+      "sha256": "c3391f1a85034b72edc4786073e143941d1a6100855a3750e794c0e018668ad2"
+    },
+    "metro/r6c2/buildings/mid.glb": {
+      "bytes": 9117512,
+      "sha256": "f98b8950f9ea0f89c0a9e164c7a36fa7d9467c04680847fe850cd452c672b4f0"
     },
     "metro/r6c2/roads/roads.glb": {
       "bytes": 5918340,
@@ -1221,11 +1250,11 @@
     },
     "metro/r6c3/buildings/low.glb": {
       "bytes": 3715872,
-      "sha256": "ec07df401c7d12f0fe815648b1e726cd4ac29c996ce74411c484cc9052cdf6ef"
+      "sha256": "e10bca902e8793215d5202b705b3c5c3a9be083e94963c32eb2245714a1020cc"
     },
     "metro/r6c3/buildings/mid.glb": {
-      "bytes": 3423960,
-      "sha256": "9f43a624b278f75de84c533ad80b18decbc47ab22a90ce5b122c69812f94b40d"
+      "bytes": 31708676,
+      "sha256": "c64ee9dc64f2c6207c8f0d0e76663e0a19a5de18e0362d0ccf0deb9b4c975e2f"
     },
     "metro/r6c3/roads/roads.glb": {
       "bytes": 4695916,
@@ -1265,11 +1294,11 @@
     },
     "metro/r7c1/buildings/low.glb": {
       "bytes": 2747476,
-      "sha256": "3b3894c4ceb7df6306fcb2783f9cab5ff11b2fcdf1b0dfbc050fcb3ed559e09b"
+      "sha256": "07efe963494245f898c2faa99d0579fb7daea7bcbd10f5877d398066ff2ecd4b"
     },
     "metro/r7c1/buildings/mid.glb": {
-      "bytes": 2421564,
-      "sha256": "2ba1b870367834e4764966a090ca0846b289158cf0efbf40d132531bb64f0808"
+      "bytes": 27791480,
+      "sha256": "78c53fc83a381071d7723de1ff915e3484895200073414fcdbb17e8e20e5418a"
     },
     "metro/r7c1/roads/roads.glb": {
       "bytes": 4882736,
@@ -1498,6 +1527,15 @@
     "metro/r9c3/water/water.glb": {
       "bytes": 5900,
       "sha256": "9df1c95882b245b4f1e1467b3a3cf1ee78438252ef02123e434defbabcc85a06"
+    }
+  },
+  "highRiseRefinement": {
+    "path": "metro/high-rise-refinement.json",
+    "sha256": "ecd0df6acf67f42e5cf661a888d397b706b9f4137a49454c129904b5b727661c",
+    "counts": {
+      "refined": 98,
+      "existing-landmark": 9,
+      "podium-parent": 1
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "theworld.metro-engine-export/v1",
   "regionId": "asia/china/chongqing/chongqing",
-  "buildId": "metro-d0b297838895",
+  "buildId": "metro-f6aadedb9992",
   "name": "重庆中心城区 · 两江四岸",
   "nameEn": "Chongqing Urban Core",
   "wgs84Origin": {
@@ -1530,7 +1530,7 @@
         },
         "buildings": {
           "low": "r4c2/buildings/low.glb",
-          "mid": "r4c2/buildings/low.glb"
+          "mid": "r4c2/buildings/mid.glb"
         },
         "water": "r4c2/water/water.glb",
         "roads": "r4c2/roads/roads.glb"
@@ -1776,7 +1776,7 @@
         },
         "buildings": {
           "low": "r5c1/buildings/low.glb",
-          "mid": "r5c1/buildings/low.glb"
+          "mid": "r5c1/buildings/mid.glb"
         },
         "water": "r5c1/water/water.glb",
         "roads": "r5c1/roads/roads.glb"
@@ -1858,7 +1858,7 @@
         },
         "buildings": {
           "low": "r5c2/buildings/low.glb",
-          "mid": "r5c2/buildings/low.glb"
+          "mid": "r5c2/buildings/mid.glb"
         },
         "water": "r5c2/water/water.glb",
         "roads": "r5c2/roads/roads.glb"
@@ -2022,7 +2022,7 @@
         },
         "buildings": {
           "low": "r6c0/buildings/low.glb",
-          "mid": "r6c0/buildings/low.glb"
+          "mid": "r6c0/buildings/mid.glb"
         },
         "water": "r6c0/water/water.glb",
         "roads": "r6c0/roads/roads.glb"
@@ -2104,7 +2104,7 @@
         },
         "buildings": {
           "low": "r6c1/buildings/low.glb",
-          "mid": "r6c1/buildings/low.glb"
+          "mid": "r6c1/buildings/mid.glb"
         },
         "water": "r6c1/water/water.glb",
         "roads": "r6c1/roads/roads.glb"
@@ -2186,7 +2186,7 @@
         },
         "buildings": {
           "low": "r6c2/buildings/low.glb",
-          "mid": "r6c2/buildings/low.glb"
+          "mid": "r6c2/buildings/mid.glb"
         },
         "water": "r6c2/water/water.glb",
         "roads": "r6c2/roads/roads.glb"
@@ -4159,12 +4159,12 @@
       "wgs84": {
         "lon": 106.5950167,
         "lat": 29.5638781,
-        "baseAltM": 231.18
+        "baseAltM": 233.35
       },
       "threejs": {
         "positionM": [
           8234.835,
-          231.18,
+          233.35,
           5112.422
         ],
         "rotationYDeg": 0,
@@ -4177,12 +4177,12 @@
       "unity": {
         "positionM": [
           -8234.835,
-          231.18,
+          233.35,
           5112.422
         ],
         "worldEnuPositionM": [
           8234.835,
-          231.18,
+          233.35,
           -5112.422
         ],
         "rotationEulerDeg": [
@@ -4200,7 +4200,7 @@
         "locationCm": [
           -511242.24,
           823483.52,
-          23118.0
+          23335.0
         ],
         "rotationPYRDeg": [
           0,

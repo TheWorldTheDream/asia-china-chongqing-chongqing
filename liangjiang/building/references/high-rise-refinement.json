@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "theworld.high-rise-refinement/v1",
+  "sourceSnapshotSHA256": "4cc1ccc3e38bcfb012e16ed51a81ccc3dfd2369734926d3c0c0f5710af65cda8",
+  "entries": [
+    {
+      "sourceId": "1133763612",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763612",
+      "name": "平伟国际商业中心T1",
+      "centroid": [
+        106.5675418,
+        29.5776608
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 301.2,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2370.7,
+      "status": "refined",
+      "modelHeightM": 301.2,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "floors": 65,
+        "phase": 1.1693
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴照片中蓝灰深色玻璃金融塔林，单塔窗格近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763614",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763614",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5676292,
+        29.575673
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 262.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2226.9,
+      "status": "refined",
+      "modelHeightM": 262.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 51,
+        "phase": 0.9607
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "486221628",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221628",
+      "name": "重庆农村商业银行大厦",
+      "centroid": [
+        106.5694903,
+        29.5735609
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 218.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1312.4,
+      "status": "refined",
+      "modelHeightM": 218.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 42,
+        "phase": 0.6503
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴实际照片的蓝灰金融塔林；楼体幕墙分格近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763615",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763615",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5700299,
+        29.5742319
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 198.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2613.3,
+      "status": "refined",
+      "modelHeightM": 198.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 1.9245
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763611",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763611",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5660015,
+        29.5778206
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 162.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2062.5,
+      "status": "refined",
+      "modelHeightM": 162.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 36,
+        "phase": 4.5107
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763613",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763613",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5671249,
+        29.5765277
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 161.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1343.1,
+      "status": "refined",
+      "modelHeightM": 161.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 5.2194
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "486221622",
+      "sourceUrl": "https://www.openstreetmap.org/way/486221622",
+      "name": "中国农业银行重庆市分行",
+      "centroid": [
+        106.5721088,
+        29.5729916
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 158.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 4276.4,
+      "status": "refined",
+      "modelHeightM": 158.0,
+      "profile": {
+        "kind": "stone-office",
+        "glassTint": "sky",
+        "shaftScale": 0.65,
+        "podiumM": 12,
+        "floors": 28,
+        "phase": 0.3933
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg",
+        "https://www.openstreetmap.org/way/486221622"
+      ],
+      "notes": "江北嘴办公楼与较大裙房组合，上部尺度近似。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763610",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763610",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5651722,
+        29.5778121
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 141.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 2000.6,
+      "status": "refined",
+      "modelHeightM": 141.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 31,
+        "phase": 6.2474
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    },
+    {
+      "sourceId": "1133763609",
+      "sourceUrl": "https://www.openstreetmap.org/way/1133763609",
+      "name": "江北嘴金融塔楼",
+      "centroid": [
+        106.5652649,
+        29.5771226
+      ],
+      "district": "liangjiang",
+      "sourceHeightM": 135.0,
+      "heightBasis": "height tag",
+      "footprintAreaM2": 1720.1,
+      "status": "refined",
+      "modelHeightM": 135.0,
+      "profile": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "floors": 29,
+        "phase": 5.2251
+      },
+      "evidence": "building-or-area-reference",
+      "referenceUrls": [
+        "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg"
+      ],
+      "notes": "江北嘴区域实景为蓝灰玻璃办公塔楼，具体窗格与楼冠估计。",
+      "viewpoint": "公开实景/建筑资料；拍摄高度未证实，地理与立面参数近似。",
+      "asset": "liangjiang/buildings/mid.glb",
+      "sha256": "edb8e63aad4e4c1ce3a723325c9157e734e042029f8986151f226f39b44d5bd5"
+    }
+  ]
+}

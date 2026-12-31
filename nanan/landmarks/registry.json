@@ -41,7 +41,7 @@
       "file": "landmarks/baoen-pagoda.glb",
       "lon": 106.5950167,
       "lat": 29.5638781,
-      "baseAltM": 231.18,
+      "baseAltM": 233.35,
       "yawDeg": 0,
       "scale": 1,
       "replacesOsmIds": [
@@ -58,7 +58,7 @@
         "vertices": 55767,
         "triangles": 36604,
         "primitives": 5,
-        "bytes": 2231440
+        "bytes": 2231432
       },
       "focusDistanceM": 90,
       "focusYawDeg": -90,

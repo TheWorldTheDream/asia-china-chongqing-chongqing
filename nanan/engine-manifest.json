@@ -109,12 +109,12 @@
       "wgs84": {
         "lon": 106.5950167,
         "lat": 29.5638781,
-        "baseAltM": 231.18
+        "baseAltM": 233.35
       },
       "threejs": {
         "positionM": [
           340.802,
-          231.18,
+          233.35,
           -496.375
         ],
         "rotationYDeg": 0.0,
@@ -128,12 +128,12 @@
         "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
         "positionM": [
           -340.802,
-          231.18,
+          233.35,
           -496.375
         ],
         "worldEnuPositionM": [
           340.802,
-          231.18,
+          233.35,
           496.375
         ],
         "rotationEulerDeg": [
@@ -152,7 +152,7 @@
         "locationCm": [
           49637.51,
           34080.24,
-          23118.0
+          23335.0
         ],
         "rotationPYRDeg": [
           0.0,

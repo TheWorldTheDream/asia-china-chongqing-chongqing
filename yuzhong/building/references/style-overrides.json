@@ -21,7 +21,12 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 1.0392
+      }
     },
     "230583762": {
       "osmId": "230583762",
@@ -41,7 +46,14 @@
       "podiumMaterial": "mat_facade_retail_podium",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "skylight_atrium",
-      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels",
+      "highRiseRefinement": {
+        "kind": "stone-office",
+        "glassTint": "neutral",
+        "shaftScale": 0.62,
+        "podiumM": 15,
+        "phase": 5.7636
+      }
     },
     "412612145": {
       "osmId": "412612145",
@@ -105,7 +117,17 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 245.3,
+      "heightSource": "https://www.switch-asia.eu/site/assets/files/2288/energy_performance_contract_cases_in_chongqing.pdf#page=17",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "neutral",
+        "shaftScale": 0.6,
+        "podiumM": 15,
+        "floors": 55,
+        "phase": 1.1065
+      }
     },
     "412612152": {
       "osmId": "412612152",
@@ -159,7 +181,12 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 4.4296
+      }
     },
     "464928512": {
       "osmId": "464928512",
@@ -168,7 +195,12 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "charcoal",
+        "phase": 3.9553
+      }
     },
     "486221616": {
       "osmId": "486221616",
@@ -1007,7 +1039,18 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 49,
+        "wallTint": [
+          0.872,
+          0.821,
+          0.75
+        ],
+        "phase": 6.1632
+      }
     },
     "11821432": {
       "osmId": "11821432",
@@ -1134,7 +1177,18 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.876,
+          0.825,
+          0.753
+        ],
+        "phase": 4.2449
+      }
     },
     "966988452": {
       "osmId": "966988452",
@@ -1152,7 +1206,18 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.919,
+          0.863,
+          0.788
+        ],
+        "phase": 5.516
+      }
     },
     "1128460275": {
       "osmId": "1128460275",
@@ -1161,7 +1226,18 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.919,
+          0.863,
+          0.788
+        ],
+        "phase": 4.3693
+      }
     },
     "1128462224": {
       "osmId": "1128462224",
@@ -1170,7 +1246,18 @@
       "facadeMaterial": "mat_facade_residential_balcony",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "parapet_penthouse",
-      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy",
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.868,
+          0.818,
+          0.747
+        ],
+        "phase": 4.3542
+      }
     },
     "1128467252": {
       "osmId": "1128467252",
@@ -1234,7 +1321,26 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "shaftScale": 0.66,
+        "podiumM": 15,
+        "sections": [
+          [
+            0.72,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.86
+          ]
+        ],
+        "phase": 3.8139
+      }
     },
     "1314075403": {
       "osmId": "1314075403",
@@ -1244,7 +1350,21 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofShape": "parapet_penthouse",
       "roofMaterial": "mat_metal_anodized_silver",
-      "rationale": "2019年长江北岸高位实景，重庆环球金融中心为冷蓝灰玻璃，阳光反射呈银灰，三段深色水平设备带、上部切角玻璃冠，非金色幕墙。"
+      "rationale": "2019年长江北岸高位实景，重庆环球金融中心为冷蓝灰玻璃，阳光反射呈银灰，三段深色水平设备带、上部切角玻璃冠，非金色幕墙。",
+      "heightM": 339.0,
+      "heightSource": "https://www.worthyland.com/index.php?a=type&c=article&tid=12",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "mechanicalBands": [
+          0.26,
+          0.49,
+          0.72
+        ],
+        "crown": "faceted",
+        "floors": 72,
+        "phase": 3.79
+      }
     },
     "1375053754": {
       "osmId": "1375053754",
@@ -1262,7 +1382,25 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "sections": [
+          [
+            0.8,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0.9
+          ]
+        ],
+        "floors": 63,
+        "phase": 2.3279
+      }
     },
     "1479516695": {
       "osmId": "1479516695",
@@ -1271,7 +1409,68 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "curtain",
+        "glassTint": "sky",
+        "phase": 3.6656
+      }
+    },
+    "486221622": {
+      "osmId": "486221622",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "highRiseRefinement": {
+        "kind": "stone-office",
+        "glassTint": "sky",
+        "shaftScale": 0.65,
+        "podiumM": 12,
+        "floors": 28,
+        "phase": 0.3933
+      }
+    },
+    "702617716": {
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 32,
+        "wallTint": [
+          0.946,
+          0.888,
+          0.81
+        ],
+        "phase": 5.9697
+      }
+    },
+    "748940003": {
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 35,
+        "wallTint": [
+          0.895,
+          0.842,
+          0.769
+        ],
+        "phase": 4.3266
+      }
+    },
+    "870022298": {
+      "highRiseRefinement": {
+        "kind": "residential",
+        "glassTint": "neutral",
+        "floors": 36,
+        "wallTint": [
+          0.95,
+          0.891,
+          0.813
+        ],
+        "phase": 1.5111
+      }
     }
   }
 }
