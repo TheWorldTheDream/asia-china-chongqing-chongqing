@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-500113-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "adcode": "500113",
+  "name": "重庆市巴南区（鱼洞 · 华熙LIVE与长江滨岸） 438 栋开源矢量三维化建筑群",
+  "nameEn": "Banan District, Chongqing (Yudong Sports Campus and Yangtze Riverfront) 438 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    106.5011,
+    29.37835,
+    106.5054,
+    29.4005
+  ],
+  "buildingCounts": {
+    "lod1Total": 438,
+    "lod2WithLandmarkCutouts": 432,
+    "landmarkCutoutsExcluded": 6,
+    "heightInferenceBreakdown": {
+      "osm": 0,
+      "dsm": 57,
+      "typology": 380,
+      "reference": 1
+    },
+    "maxInferredHeightM": 47.8
+  },
+  "sourceLineage": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sourceSHA256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "snapshotUTC": "2026-12-30T21:21:26Z",
+      "subsetSHA256": "2ce8fc0ceeafc3a138da2ab5ee727d8d25748f4157a93c48d450d9e79997b394",
+      "notes": "OSM 道路、水面、长江中心航道及已有建筑；补充 Overture 的 East Asian Buildings 实际轮廓去重后保留。"
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "fb9edd4e3fb4de612dde147323c8f7bb99113a5a457fa1fb6fd875ddd17806a1",
+      "notes": "Overture buildings, partition 00466, local subset [106.426,29.369,106.612,29.599]. Only East Asian Buildings added to Geofabrik OSM. Supplementary outlines retain GERS IDs. Prefer OSM where footprints substantially overlap. The merged vector database remains under ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "独立生成的建筑几何及材质。"
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "1c42d5f6fcc6e9b631c5265a6784417d30fa3ece79af05b7a6fb032f8b959f77",
+      "bytes": 520552,
+      "vertices": 10345,
+      "triangles": 5331,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "21ebcdd1007a7bf5a29e81b9b1a1e7dc9b7d69b30d7037f23010d7b251c100e6",
+      "bytes": 1342688,
+      "vertices": 34714,
+      "triangles": 17518,
+      "primitives": 12,
+      "materialSlots": [
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_shell_ptfe_perforated"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T14:35:04Z"
+}

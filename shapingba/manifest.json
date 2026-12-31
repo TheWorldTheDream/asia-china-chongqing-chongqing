@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-444b29271c33",
+  "id": "asia/china/chongqing/chongqing/shapingba",
+  "adcode": "500106",
+  "name": "重庆市沙坪坝区（磁器口 · 嘉陵江岸）",
+  "nameEn": "Shapingba, Chongqing (Ciqikou and Jialing Riverfront)",
+  "description": "磁器口古镇山地、嘉陵江岸及重庆1949大剧院、宝轮寺大雄宝殿、重庆抗战教育博物馆三座独立 LoD3。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 106.4475,
+    "lat": 29.5825,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.437,
+    29.575,
+    106.458,
+    29.59
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "嘉陵江西望磁器口古镇",
+      "lon": 106.453,
+      "lat": 29.5858,
+      "altM": 340,
+      "headingDeg": 260,
+      "pitchDeg": -22,
+      "distanceM": 680
+    },
+    "drone": {
+      "name": "嘉陵江岸与古镇坡屋顶巡航",
+      "lon": 106.4488,
+      "lat": 29.5852,
+      "altM": 252,
+      "headingDeg": 198,
+      "pitchDeg": -13,
+      "endLon": 106.448,
+      "endLat": 29.5795,
+      "endAltM": 255
+    },
+    "cruise": {
+      "name": "嘉陵江上眺望磁器口",
+      "lon": 106.4516226,
+      "lat": 29.5866977,
+      "altM": 168,
+      "headingDeg": 220,
+      "pitchDeg": 7,
+      "endLon": 106.4473,
+      "endLat": 29.5897,
+      "endAltM": 168
+    },
+    "rafting": {
+      "name": "沿嘉陵江向东南",
+      "lon": 106.4480877,
+      "lat": 29.5886755,
+      "altM": 168,
+      "headingDeg": 120,
+      "pitchDeg": 0,
+      "endLon": 106.4558336,
+      "endLat": 29.5857388,
+      "endAltM": 168
+    },
+    "drive": {
+      "name": "金碧街道路巡行",
+      "lon": 106.4424,
+      "lat": 29.5837624,
+      "altM": 202.171,
+      "headingDeg": 185,
+      "pitchDeg": 0,
+      "endLon": 106.4422,
+      "endLat": 29.58035,
+      "endAltM": 210.00838802487175
+    },
+    "walk": {
+      "name": "磁器口古镇坡地步行",
+      "lon": 106.4479,
+      "lat": 29.58439,
+      "altM": 195.608,
+      "headingDeg": 220,
+      "pitchDeg": 3,
+      "endLon": 106.4482254,
+      "endLat": 29.5814358,
+      "endAltM": 193.16290452217157
+    }
+  },
+  "stats": {
+    "buildingsCount": 28,
+    "buildingsMidCount": 25,
+    "landmarkCutouts": 3,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 0,
+      "dsm": 6,
+      "typology": 16,
+      "reference": 6
+    },
+    "buildingArchetypes": {
+      "industrial_depot": 1,
+      "modern_curtain_tower": 5,
+      "jiangnan_heritage": 2,
+      "residential_balcony_tower": 3,
+      "academic_campus": 13,
+      "civic_arena_hub": 1
+    },
+    "maxBuildingHeightM": 68.0,
+    "elevationRangeM": [
+      168.0,
+      280.602
+    ],
+    "bytes": {
+      "terrainLow": 272140,
+      "terrainMid": 1167536,
+      "water": 2796,
+      "roads": 514896,
+      "buildingsLow": 44484,
+      "buildingsMid": 146256
+    },
+    "triangles": {
+      "terrainLow": 6310,
+      "terrainMid": 30747,
+      "water": 35,
+      "roads": 5116,
+      "buildingsLow": 457,
+      "buildingsMid": 1691
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik 2026-12-30T21:21:26Z, 磁器口建筑轮廓、地面道路、嘉陵江水域与中心线。"
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "地标原创程序几何；照片观察及来源详见档案。"
+    }
+  ],
+  "waterLevelM": 168.0,
+  "lighting": {
+    "glassGain": 0.095,
+    "facadeGain": 0.7,
+    "roadGain": 0.18,
+    "waterGlintGain": 0.24
+  },
+  "maxShipOffsetM": 0.0
+}

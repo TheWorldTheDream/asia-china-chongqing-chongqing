@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500106-baolun-temple-main-hall",
+  "slug": "baolun-temple-main-hall",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "adcode": "500106",
+  "name": "宝轮寺大雄宝殿",
+  "nameEn": "Baolun Temple Main Hall",
+  "category": "temple",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.4476945,
+    "lat": 29.5842547,
+    "baseAltM": 195.754,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1295736517
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "宝轮寺大雄宝殿",
+    "architecturalHeightM": null,
+    "floors": 1,
+    "structuralSystem": "明代木构大殿，穿斗及斗拱，重檐屋顶，石台。",
+    "keyFeaturesVerified": [
+      "实景为深色五开间柱网、重檐飞翘、小青瓦、红褐色木门及中间开敞门洞。",
+      "2025 年地面照片可见大殿前台阶及青石广场。OSM 主殿独立轮廓，邻接药师殿保留低模。"
+    ],
+    "referenceSources": [
+      "https://www.jianzhuyichan.com/Pages/ProjectDetails.aspx?id=605",
+      "https://www.cqspb.gov.cn/bm/qwhlyw_64124/jczwgk_140517/ly/ggfw/lyml/202402/t20240218_12929357.html",
+      "https://www.openstreetmap.org/way/1295736517",
+      "https://commons.wikimedia.org/wiki/File:20250521_Baolun_Si.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:20250521 Baolun Si.jpg",
+        "discoveryMode": "visualReview",
+        "artistHtml": "Yumeto",
+        "license": "CC BY-SA 4.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250521_Baolun_Si.jpg",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/20250521_Baolun_Si.jpg/960px-20250521_Baolun_Si.jpg",
+        "observation": "寺院前广场正视大雄宝殿，青灰小瓦重檐、木柱斗拱、三门开敞、石台与七阶左右台阶；上层屋面飞檐及脊饰。",
+        "cameraHeightAGLM": null,
+        "date": "2025-05-21",
+        "cameraLocation": [
+          106.447838,
+          29.584421
+        ],
+        "viewpoint": "ground-level courtyard",
+        "heightEvidence": "Commons EXIF 显示海拔0米，与实测地势冲突；AGL未知。"
+      }
+    ],
+    "modelingNotes": "屋面、柱距和高度依照片及 OSM 比例估算；主殿约12.35米，非测绘高度。暖色檐下微量灯源为夜间呈现估计，寺内真实灯具位置未验证。",
+    "materialIds": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_glass_clear_structural"
+    ],
+    "nightLighting": {
+      "signature": "暖色檐下照明",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "materials": [
+        "ciqikou_warm_luminaire"
+      ],
+      "evidence": "未取得特定夜间照明图，采用少量暖色低亮度灯源推断"
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/baolun-temple-main-hall.glb",
+    "regionPath": "asia/china/chongqing/chongqing/shapingba/landmarks/baolun-temple-main-hall.glb",
+    "sha256": "441454b0f9005a92c4fb8768225c2386185ece8de5bb53a782dff87d0fa8ab2d",
+    "bytes": 3686784,
+    "vertices": 95612,
+    "triangles": 51510,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_roof_clay_tile_jiangnan",
+      "ciqikou_clay_tiles",
+      "ciqikou_timbers",
+      "ciqikou_oxblood",
+      "ciqikou_warm_luminaire"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_shapingba_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

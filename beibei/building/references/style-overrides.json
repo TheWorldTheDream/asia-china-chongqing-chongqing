@@ -1,0 +1,1858 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/chongqing/chongqing/beibei",
+  "generatedAt": "2026-12-31T14:15:54Z",
+  "summary": {
+    "totalOverrides": 201,
+    "byArchetype": {
+      "academic_campus": 69,
+      "jiangnan_heritage": 1,
+      "residential_balcony_tower": 120,
+      "commercial_mall": 1,
+      "modern_curtain_tower": 8,
+      "civic_arena_hub": 1,
+      "tech_headquarters": 1
+    }
+  },
+  "overrides": {
+    "210254157": {
+      "osmId": "210254157",
+      "name": "28教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "350242168": {
+      "osmId": "350242168",
+      "name": "西南大学中心图书馆",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "16912",
+      "heightM": 64.8,
+      "heightSource": "Estimated from SWU photos, see landmark dossier",
+      "rationale": "浅灰白色层板线和错位深窗框围合蓝灰玻璃，顶部有格架。"
+    },
+    "368589379": {
+      "osmId": "368589379",
+      "name": "八一楼",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "pitched",
+      "reference": "16899",
+      "rationale": "1951 年八一楼，白墙、深色坡顶、三角门楣和高柱。借用白墙灰瓦材质，非江南地方建筑认定。"
+    },
+    "368605817": {
+      "osmId": "368605817",
+      "name": "西南大学田家炳教育书院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2334",
+      "heightM": 35.6,
+      "heightSource": "Estimated from SWU photos, see landmark dossier",
+      "rationale": "米白楼翼设方盒遮阳，入口青绿色竖肋。"
+    },
+    "368605820": {
+      "osmId": "368605820",
+      "name": "西南大学文学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421731": {
+      "osmId": "843421731",
+      "name": "22教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2367",
+      "rationale": "第 22 教学楼的低翼有黄蓝两色水平带，B 栋则为浅灰色，两翼采用统一浅色材质近似。"
+    },
+    "843421733": {
+      "osmId": "843421733",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421743": {
+      "osmId": "843421743",
+      "name": "李园四舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421745": {
+      "osmId": "843421745",
+      "name": "李园五舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421746": {
+      "osmId": "843421746",
+      "name": "李园六舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421747": {
+      "osmId": "843421747",
+      "name": "李园七舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421748": {
+      "osmId": "843421748",
+      "name": "李园八舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421749": {
+      "osmId": "843421749",
+      "name": "李园一舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421750": {
+      "osmId": "843421750",
+      "name": "李园二舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421751": {
+      "osmId": "843421751",
+      "name": "李园三舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone",
+      "rationale": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。"
+    },
+    "843421755": {
+      "osmId": "843421755",
+      "name": "李园小吃街",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "li-garden",
+      "rationale": "OSM 标注的一层商业餐饮街，借用商业裙房模型，未核实外立面。"
+    },
+    "843421756": {
+      "osmId": "843421756",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421757": {
+      "osmId": "843421757",
+      "name": "李园学生食堂",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service",
+      "rationale": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。"
+    },
+    "843421759": {
+      "osmId": "843421759",
+      "name": "西南大学音乐学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421762": {
+      "osmId": "843421762",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421763": {
+      "osmId": "843421763",
+      "name": "8教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421764": {
+      "osmId": "843421764",
+      "name": "7教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421765": {
+      "osmId": "843421765",
+      "name": "新闻传媒学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421766": {
+      "osmId": "843421766",
+      "name": "14教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2390",
+      "rationale": "1986 年白南楼，竖向暗灰隔墙分隔绿色长排窗，窗下设金属格栅。"
+    },
+    "843421770": {
+      "osmId": "843421770",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421773": {
+      "osmId": "843421773",
+      "name": "西南大学美术学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421774": {
+      "osmId": "843421774",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421775": {
+      "osmId": "843421775",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421777": {
+      "osmId": "843421777",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843421778": {
+      "osmId": "843421778",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421779": {
+      "osmId": "843421779",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421780": {
+      "osmId": "843421780",
+      "name": "西南大学弘文图书馆",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "16889",
+      "heightM": 17.2,
+      "heightSource": "Estimated from SWU photos, see landmark dossier",
+      "rationale": "白色窗墩与浅蓝色窗间墙。"
+    },
+    "843421781": {
+      "osmId": "843421781",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843421782": {
+      "osmId": "843421782",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421783": {
+      "osmId": "843421783",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421784": {
+      "osmId": "843421784",
+      "name": "西南大学医院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421795": {
+      "osmId": "843421795",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421796": {
+      "osmId": "843421796",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421797": {
+      "osmId": "843421797",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421798": {
+      "osmId": "843421798",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421800": {
+      "osmId": "843421800",
+      "name": "禾丰楼",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843421803": {
+      "osmId": "843421803",
+      "name": "网球中心",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "tennis",
+      "rationale": "OSM 标注网球中心。体育设施模型仅用于体量，未发现穹顶证据。"
+    },
+    "843421806": {
+      "osmId": "843421806",
+      "name": "17号教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2389",
+      "rationale": "1954 年漱溟楼，浅色石墙衬托高窗、雕塑与前阶。照片中后方较高建筑需区分。"
+    },
+    "843421807": {
+      "osmId": "843421807",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843421808": {
+      "osmId": "843421808",
+      "name": "桂园宾馆",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843421809": {
+      "osmId": "843421809",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843421810": {
+      "osmId": "843421810",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421811": {
+      "osmId": "843421811",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421812": {
+      "osmId": "843421812",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421813": {
+      "osmId": "843421813",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421814": {
+      "osmId": "843421814",
+      "name": "圆顶",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421815": {
+      "osmId": "843421815",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843421816": {
+      "osmId": "843421816",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843421822": {
+      "osmId": "843421822",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465223": {
+      "osmId": "843465223",
+      "name": "梅园学生食堂",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service",
+      "rationale": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。"
+    },
+    "843465224": {
+      "osmId": "843465224",
+      "name": "西南大学西塔学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465225": {
+      "osmId": "843465225",
+      "name": "西南大学数学与统计学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465226": {
+      "osmId": "843465226",
+      "name": "29教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465237": {
+      "osmId": "843465237",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465238": {
+      "osmId": "843465238",
+      "name": "25教学楼",
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2366",
+      "rationale": "明德楼为计算机、软件等院系合用的高层教学楼。以技术办公楼模型近似，保留棕色窗间墙和白色横向分隔。"
+    },
+    "843465249": {
+      "osmId": "843465249",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465250": {
+      "osmId": "843465250",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465251": {
+      "osmId": "843465251",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465252": {
+      "osmId": "843465252",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465253": {
+      "osmId": "843465253",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465255": {
+      "osmId": "843465255",
+      "name": "10教学楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465268": {
+      "osmId": "843465268",
+      "name": "桃园六舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465269": {
+      "osmId": "843465269",
+      "name": "桃园五舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465270": {
+      "osmId": "843465270",
+      "name": "桃园四舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465271": {
+      "osmId": "843465271",
+      "name": "桃园学生食堂",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service",
+      "rationale": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。"
+    },
+    "843465272": {
+      "osmId": "843465272",
+      "name": "桃园三舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465273": {
+      "osmId": "843465273",
+      "name": "桃园二舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465274": {
+      "osmId": "843465274",
+      "name": "桃园一舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465275": {
+      "osmId": "843465275",
+      "name": "西南大学马克思主义学院",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465284": {
+      "osmId": "843465284",
+      "name": "橘园学生食堂",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service",
+      "rationale": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。"
+    },
+    "843465285": {
+      "osmId": "843465285",
+      "name": "橘园五舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465286": {
+      "osmId": "843465286",
+      "name": "橘园四舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465287": {
+      "osmId": "843465287",
+      "name": "橘园三舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465288": {
+      "osmId": "843465288",
+      "name": "橘园八舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465289": {
+      "osmId": "843465289",
+      "name": "橘园九舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465290": {
+      "osmId": "843465290",
+      "name": "橘园十舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465291": {
+      "osmId": "843465291",
+      "name": "橘园十三舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465292": {
+      "osmId": "843465292",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465293": {
+      "osmId": "843465293",
+      "name": "橘园六舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465294": {
+      "osmId": "843465294",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465295": {
+      "osmId": "843465295",
+      "name": "志成大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "843465297": {
+      "osmId": "843465297",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465298": {
+      "osmId": "843465298",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465299": {
+      "osmId": "843465299",
+      "name": "杏园C栋",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465300": {
+      "osmId": "843465300",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465301": {
+      "osmId": "843465301",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465303": {
+      "osmId": "843465303",
+      "name": "橘园一舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465304": {
+      "osmId": "843465304",
+      "name": "橘园二舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465305": {
+      "osmId": "843465305",
+      "name": "杏园D栋",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465306": {
+      "osmId": "843465306",
+      "name": "杏园E栋",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465307": {
+      "osmId": "843465307",
+      "name": "杏园B栋",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465308": {
+      "osmId": "843465308",
+      "name": "杏园A栋",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465309": {
+      "osmId": "843465309",
+      "name": "杏园F栋",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "843465310": {
+      "osmId": "843465310",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "843465311": {
+      "osmId": "843465311",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "846878931": {
+      "osmId": "846878931",
+      "name": "橘园十一舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878932": {
+      "osmId": "846878932",
+      "name": "橘园十二舍",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878934": {
+      "osmId": "846878934",
+      "name": "北区博士后公寓",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878937": {
+      "osmId": "846878937",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "846878960": {
+      "osmId": "846878960",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878961": {
+      "osmId": "846878961",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878962": {
+      "osmId": "846878962",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878964": {
+      "osmId": "846878964",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878966": {
+      "osmId": "846878966",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878967": {
+      "osmId": "846878967",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878968": {
+      "osmId": "846878968",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878969": {
+      "osmId": "846878969",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878970": {
+      "osmId": "846878970",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878971": {
+      "osmId": "846878971",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878972": {
+      "osmId": "846878972",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878973": {
+      "osmId": "846878973",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878974": {
+      "osmId": "846878974",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878975": {
+      "osmId": "846878975",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878976": {
+      "osmId": "846878976",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878977": {
+      "osmId": "846878977",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878978": {
+      "osmId": "846878978",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "846878979": {
+      "osmId": "846878979",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878980": {
+      "osmId": "846878980",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878981": {
+      "osmId": "846878981",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878982": {
+      "osmId": "846878982",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878983": {
+      "osmId": "846878983",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878984": {
+      "osmId": "846878984",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878985": {
+      "osmId": "846878985",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878986": {
+      "osmId": "846878986",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878987": {
+      "osmId": "846878987",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878988": {
+      "osmId": "846878988",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "846878989": {
+      "osmId": "846878989",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "846878990": {
+      "osmId": "846878990",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "922378343": {
+      "osmId": "922378343",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378344": {
+      "osmId": "922378344",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378345": {
+      "osmId": "922378345",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378346": {
+      "osmId": "922378346",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378347": {
+      "osmId": "922378347",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378348": {
+      "osmId": "922378348",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378349": {
+      "osmId": "922378349",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378350": {
+      "osmId": "922378350",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378351": {
+      "osmId": "922378351",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "922378354": {
+      "osmId": "922378354",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378359": {
+      "osmId": "922378359",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378360": {
+      "osmId": "922378360",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378361": {
+      "osmId": "922378361",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378362": {
+      "osmId": "922378362",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378363": {
+      "osmId": "922378363",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378364": {
+      "osmId": "922378364",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378368": {
+      "osmId": "922378368",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "922378369": {
+      "osmId": "922378369",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "922378370": {
+      "osmId": "922378370",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378371": {
+      "osmId": "922378371",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378372": {
+      "osmId": "922378372",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378373": {
+      "osmId": "922378373",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378374": {
+      "osmId": "922378374",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "922378375": {
+      "osmId": "922378375",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "925243983": {
+      "osmId": "925243983",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "925243984": {
+      "osmId": "925243984",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "12528370": {
+      "osmId": "12528370",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "12528371": {
+      "osmId": "12528371",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "938377789": {
+      "osmId": "938377789",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377889": {
+      "osmId": "938377889",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377890": {
+      "osmId": "938377890",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377893": {
+      "osmId": "938377893",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377925": {
+      "osmId": "938377925",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377926": {
+      "osmId": "938377926",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377927": {
+      "osmId": "938377927",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377928": {
+      "osmId": "938377928",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377929": {
+      "osmId": "938377929",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377930": {
+      "osmId": "938377930",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377931": {
+      "osmId": "938377931",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377944": {
+      "osmId": "938377944",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377946": {
+      "osmId": "938377946",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377947": {
+      "osmId": "938377947",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377952": {
+      "osmId": "938377952",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "938377954": {
+      "osmId": "938377954",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "938377958": {
+      "osmId": "938377958",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "940649203": {
+      "osmId": "940649203",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "940649205": {
+      "osmId": "940649205",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "940649206": {
+      "osmId": "940649206",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "940649207": {
+      "osmId": "940649207",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "940649208": {
+      "osmId": "940649208",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "940649209": {
+      "osmId": "940649209",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "945464572": {
+      "osmId": "945464572",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "945464582": {
+      "osmId": "945464582",
+      "name": "勤朴楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service",
+      "rationale": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。"
+    },
+    "945464601": {
+      "osmId": "945464601",
+      "name": "格致楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "945464602": {
+      "osmId": "945464602",
+      "name": "临风楼",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "945464603": {
+      "osmId": "945464603",
+      "name": "毓秀楼",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1032526131": {
+      "osmId": "1032526131",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1032526132": {
+      "osmId": "1032526132",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1032526133": {
+      "osmId": "1032526133",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "13814006": {
+      "osmId": "13814006",
+      "name": "生物学大楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service",
+      "rationale": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。"
+    },
+    "1474101923": {
+      "osmId": "1474101923",
+      "name": "积建楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1474101924": {
+      "osmId": "1474101924",
+      "name": "万象楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1552209764": {
+      "osmId": "1552209764",
+      "name": "立人学术报告厅",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1552209767": {
+      "osmId": "1552209767",
+      "name": "岱宗楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1552209768": {
+      "osmId": "1552209768",
+      "name": "逸夫楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1552209769": {
+      "osmId": "1552209769",
+      "name": "博雅楼",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1595867824": {
+      "osmId": "1595867824",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1595867825": {
+      "osmId": "1595867825",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    }
+  }
+}

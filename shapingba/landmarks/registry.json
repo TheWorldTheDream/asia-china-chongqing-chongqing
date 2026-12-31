@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "landmarks": [
+    {
+      "id": "baolun-temple-main-hall",
+      "name": "宝轮寺大雄宝殿",
+      "nameEn": "Baolun Temple Main Hall",
+      "category": "temple",
+      "file": "landmarks/baolun-temple-main-hall.glb",
+      "lon": 106.4476945,
+      "lat": 29.5842547,
+      "baseAltM": 195.754,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1295736517
+      ],
+      "heightM": 12.35,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_shapingba_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 95612,
+        "triangles": 51510,
+        "primitives": 7,
+        "textures": 10,
+        "bytes": 3686784
+      }
+    },
+    {
+      "id": "chongqing-1949-theater",
+      "name": "重庆1949大剧院",
+      "nameEn": "Chongqing 1949 Grand Theater",
+      "category": "civic",
+      "file": "landmarks/chongqing-1949-theater.glb",
+      "lon": 106.4432024,
+      "lat": 29.5838028,
+      "baseAltM": 188.094,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1197396157
+      ],
+      "heightM": 26.0,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_shapingba_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 104494,
+        "triangles": 53324,
+        "primitives": 9,
+        "textures": 15,
+        "bytes": 3996052
+      }
+    },
+    {
+      "id": "war-education-museum",
+      "name": "重庆抗战教育博物馆",
+      "nameEn": "Chongqing War of Resistance Education Museum",
+      "category": "civic",
+      "file": "landmarks/war-education-museum.glb",
+      "lon": 106.4479885,
+      "lat": 29.5790001,
+      "baseAltM": 191.203,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1465788585
+      ],
+      "heightM": 13.71,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_shapingba_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 74729,
+        "triangles": 38496,
+        "primitives": 7,
+        "textures": 14,
+        "bytes": 2863352
+      }
+    }
+  ]
+}

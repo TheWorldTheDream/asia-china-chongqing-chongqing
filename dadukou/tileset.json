@@ -1,0 +1,263 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.858522581,
+        0.514121638,
+        1.858740747,
+        0.514470704,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.9588606202,
+      -0.2838772816,
+      0.0,
+      0.0,
+      0.1396455339,
+      -0.4716848158,
+      0.8706391672,
+      0.0,
+      -0.2471546801,
+      0.8348216118,
+      0.4919221896,
+      0.0,
+      -1577664.8012,
+      5328924.6716,
+      3119070.5881,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.858522581,
+            0.514121638,
+            1.858740747,
+            0.514470704,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.858522581,
+            0.514121638,
+            1.858740747,
+            0.514470704,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.858522581,
+            0.514121638,
+            1.858740747,
+            0.514470704,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.858522581,
+            0.514121638,
+            1.858740747,
+            0.514470704,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.858522581,
+                0.514121638,
+                1.858740747,
+                0.514470704,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858549309,
+                0.514377081,
+                1.858591197,
+                0.514418969,
+                -20.0,
+                261.64
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.81187978,
+              -0.58382465,
+              0.0,
+              0.0,
+              0.58382465,
+              0.81187978,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -341.296,
+              646.86,
+              209.25,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/industrial-museum.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858555779,
+                0.514382523,
+                1.858597666,
+                0.51442441,
+                -20.0,
+                305.55
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.81187978,
+              -0.58382465,
+              0.0,
+              0.0,
+              0.58382465,
+              0.81187978,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -305.339,
+              681.421,
+              210.22,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/steel-migration-workshop.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858568013,
+                0.514417558,
+                1.858609901,
+                0.514459446,
+                -20.0,
+                284.91999999999996
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -237.344,
+              903.929,
+              215.92,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/steelworks-gasholder.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858576284,
+                0.514128504,
+                1.858618172,
+                0.514170392,
+                -20.0,
+                313.51
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.80541135,
+              -0.59271626,
+              0.0,
+              0.0,
+              0.59271626,
+              0.80541135,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -191.377,
+              -931.817,
+              228.18,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/guo-xuanchang-gallery.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

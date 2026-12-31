@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/yuzhong",
+  "name": "重庆市渝中区（朝天门 · 洪崖洞 · 两江交汇）",
+  "nameEn": "Yuzhong, Chongqing (Chaotianmen · Hongyadong · Two Rivers Confluence)",
+  "wgs84Origin": {
+    "lon": 106.5795,
+    "lat": 29.566,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.571,
+    29.559,
+    106.588,
+    29.573
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "raffles-city",
+      "name": "重庆来福士广场",
+      "nameEn": "Raffles City Chongqing",
+      "file": "landmarks/raffles-city.glb",
+      "wgs84": {
+        "lon": 106.5834826,
+        "lat": 29.5677634,
+        "baseAltM": 195.0
+      },
+      "threejs": {
+        "positionM": [
+          385.928,
+          195.0,
+          -195.464
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -385.928,
+          195.0,
+          -195.464
+        ],
+        "worldEnuPositionM": [
+          385.928,
+          195.0,
+          195.464
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          19546.43,
+          38592.75,
+          19500.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hongyadong",
+      "name": "洪崖洞",
+      "nameEn": "Hongyadong",
+      "file": "landmarks/hongyadong.glb",
+      "wgs84": {
+        "lon": 106.5753389,
+        "lat": 29.5650514,
+        "baseAltM": 192.0
+      },
+      "threejs": {
+        "positionM": [
+          -403.225,
+          192.0,
+          105.148
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          403.225,
+          192.0,
+          105.148
+        ],
+        "worldEnuPositionM": [
+          -403.225,
+          192.0,
+          -105.148
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10514.77,
+          -40322.48,
+          19200.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "qiansimen-bridge",
+      "name": "千厮门嘉陵江大桥",
+      "nameEn": "Qiansimen Jialing River Bridge",
+      "file": "landmarks/qiansimen-bridge.glb",
+      "wgs84": {
+        "lon": 106.574425,
+        "lat": 29.569881,
+        "baseAltM": 156.0
+      },
+      "threejs": {
+        "positionM": [
+          -491.785,
+          156.0,
+          -430.19
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          491.785,
+          156.0,
+          -430.19
+        ],
+        "worldEnuPositionM": [
+          -491.785,
+          156.0,
+          430.19
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          43019.0,
+          -49178.48,
+          15600.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

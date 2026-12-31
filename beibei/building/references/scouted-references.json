@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/chongqing/chongqing/beibei",
+  "scoutedAt": "2026-12-31T14:15:54Z",
+  "landmarks": [
+    {
+      "id": "swu-central-library",
+      "name": "西南大学中心图书馆",
+      "nameEn": "Southwest University Central Library",
+      "lon": 106.42048167,
+      "lat": 29.82309089,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.823091&lng=106.420482&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.823091&mlon=106.420482#map=18/29.823091/106.420482",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.420482,
+            "camLat": 29.822322,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.419602,
+            "camLat": 29.823091,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.420482,
+            "camLat": 29.82386,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.421362,
+            "camLat": 29.823091,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "reviewedViews": [
+        {
+          "page": "https://www.swu.edu.cn/info/1153/16912.htm",
+          "credit": "西南大学 · 楼宇",
+          "view": "高位斜视",
+          "heightAGLM": null,
+          "use": "Visual study only. No images copied into assets."
+        },
+        {
+          "page": "https://physics.swu.edu.cn/info/1362/5116.htm",
+          "image": "https://physics.swu.edu.cn/__local/C/8D/ED/1522A8D41FCFFA713776AD32E26_4F705BAF_58DAF4.jpg",
+          "credit": "西南大学物理科学与技术学院",
+          "view": "无人机斜俯视，可见屋顶格构、塔楼正面及李园宿舍。",
+          "heightAGLM": null,
+          "evidence": "EXIF ImageDescription: DCIM/100MEDIA/DJI_0015.JPG. GPS altitude and takeoff-relative height absent. No verified ≤100 m AGL claim."
+        },
+        {
+          "page": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+          "credit": "西南大学",
+          "view": "高位侧视，核对裙房与塔楼尺度、林地与山坡。",
+          "heightAGLM": null
+        },
+        {
+          "page": "https://sce.swu.edu.cn/info/1068/2562.htm",
+          "credit": "西南大学继续教育学院",
+          "view": "平视上部写字墙和遮阳框。",
+          "heightAGLM": null
+        }
+      ]
+    },
+    {
+      "id": "swu-hongwen-library",
+      "name": "西南大学弘文图书馆 A 栋",
+      "nameEn": "Hongwen Library A, Southwest University",
+      "lon": 106.42581619,
+      "lat": 29.82728692,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Lib in SWU.jpg",
+          "discoveryMode": "manual-review",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lib_in_SWU.jpg",
+          "artistHtml": "广州阿沾",
+          "license": "CC BY-SA 4.0",
+          "observation": "2015 年正视入口照片。浅蓝窗间墙和白色窗墩，门前有银色雕塑，旧门柱为红色。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.827287&lng=106.425816&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.827287&mlon=106.425816#map=18/29.827287/106.425816",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.425816,
+            "camLat": 29.826518,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.424936,
+            "camLat": 29.827287,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.425816,
+            "camLat": 29.828056,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.426696,
+            "camLat": 29.827287,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "reviewedViews": [
+        {
+          "page": "https://www.swu.edu.cn/info/1153/16889.htm",
+          "credit": "西南大学 · 楼宇",
+          "view": "地面仰视",
+          "heightAGLM": null,
+          "use": "Visual study only. No images copied into assets."
+        },
+        {
+          "page": "https://commons.wikimedia.org/wiki/File:Lib_in_SWU.jpg",
+          "credit": "广州阿沾 · Wikimedia Commons, 2015",
+          "license": "CC BY-SA 4.0",
+          "heightAGLM": null,
+          "view": "步道正视，核对浅蓝窗间墙、三门和雕塑。旧版门柱为红色。"
+        }
+      ]
+    },
+    {
+      "id": "tin-ka-ping-education-college",
+      "name": "西南大学田家炳教育书院",
+      "nameEn": "Tin Ka Ping Education Building, Southwest University",
+      "lon": 106.42471393,
+      "lat": 29.82686407,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.826864&lng=106.424714&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.826864&mlon=106.424714#map=18/29.826864/106.424714",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.424714,
+            "camLat": 29.826095,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.423834,
+            "camLat": 29.826864,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.424714,
+            "camLat": 29.827633,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.425594,
+            "camLat": 29.826864,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "reviewedViews": [
+        {
+          "page": "https://www.swu.edu.cn/info/1153/2334.htm",
+          "credit": "西南大学 · 楼宇",
+          "view": "地面仰视",
+          "heightAGLM": null,
+          "use": "Visual study only. No images copied into assets."
+        }
+      ]
+    }
+  ]
+}

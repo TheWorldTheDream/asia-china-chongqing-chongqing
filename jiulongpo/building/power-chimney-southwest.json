@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500107-power-chimney-southwest",
+  "slug": "power-chimney-southwest",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/jiulongpo",
+  "adcode": "500107",
+  "name": "原重庆发电厂西南烟囱（双子塔）",
+  "nameEn": "Former Chongqing Power Plant Southwest Chimney",
+  "category": "industrial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5382431,
+    "lat": 29.4828795,
+    "baseAltM": 208.69,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      6636006611,
+      "889428fa-614c-4b9b-a2a4-04ceeea0160f"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "原重庆发电厂西南烟囱（双子塔）",
+    "officialNameEn": "Former Chongqing Power Plant Southwest Chimney",
+    "architecturalHeightM": 240,
+    "floors": null,
+    "photoReferences": [
+      {
+        "title": "照明工程图册，DJI_20250320064137_0017_D",
+        "source": "https://sdj.alighting.com/Project/show/2641.html",
+        "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540717_DJI_20250320064137_0017_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+        "observation": "双塔为细长锥形混凝土圆筒，顶部较细，共有五层以上环形平台。高段呈蓝白格栅发光，低段红色泛光；厂房屋顶为连续灰色长条屋面及两组方钢架锅炉房。",
+        "viewpoint": "DJI航拍，向长江方向；离地高度未知",
+        "date": "2025-03-20",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      },
+      {
+        "title": "照明工程图册，DJI_20250319192705_0044_D",
+        "source": "https://sdj.alighting.com/Project/show/2641.html",
+        "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540030_DJI_20250319192705_0044_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+        "observation": "双塔与厂区夜间相互映照，环向平台及顶部为独立发光段，近处锅炉房钢构和楼层轮廓灯可见。",
+        "viewpoint": "DJI 夜间高位，朝厂区；离地高度未知",
+        "date": "2025-03-19",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      },
+      {
+        "title": "重庆市政府公开报道照片",
+        "source": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+        "imageUrl": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/W020240124423867721190.jpg",
+        "observation": "低角度夜景，细长筒体、环向维护层与上部发光节段；两座原发电厂烟囱改造为双子塔。",
+        "viewpoint": "地面或平台仰拍，离地高度未知",
+        "date": "2024-01-24",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      }
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ],
+      "signature": "高段独立蓝白色 LED 格栅点阵，平台及底部暖光，实际低段投影用简化灯具呈现。",
+      "evidence": "施工方公开照明奖项目文本与2025年夜景图册。"
+    },
+    "structuralSystem": "原煤电厂锥形钢筋混凝土烟囱及外伸维护平台。",
+    "heightNote": "重庆市政府公开资料明确两塔均为240米，1984年、1994年各建成一座。未找到年份与东北/西南塔的可靠对应关系。",
+    "keyFeaturesVerified": [
+      "双塔均高240米，属原重庆发电厂保留结构。",
+      "照片确认圆形下粗上细的筒身及环向维护平台。承建方披露22、90、140、190、233米维护层实际灯具高度。",
+      "90米以上为超过90%透空率的 LED 格栅，低段投影。"
+    ],
+    "referenceSources": [
+      "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+      "https://sdj.alighting.com/Project/show/2641.html",
+      "https://www.openstreetmap.org/node/6636006611"
+    ],
+    "modelingNotes": "按 OSM 烟囱节点落位、DEM 地面估计定基座，半径和锥形剖面由实景照片比例估算。格栅用真实分离细杆和发光段，投影内容未复制。东北节点位于旧出渣房多边形中，厂房模型分段保留该外围低体量并为烟囱留空。西南节点由原 Overture 轮廓替换。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/power-chimney-southwest.glb",
+    "regionPath": "asia/china/chongqing/chongqing/jiulongpo/landmarks/power-chimney-southwest.glb",
+    "sha256": "0e9373036628b9e4482a6f64d372a4c39ebc37b28dd6e58fa6eaee12bf6c3bc4",
+    "bytes": 6696004,
+    "vertices": 163008,
+    "triangles": 122760,
+    "primitives": 5,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_chongqing_jiulongpo_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

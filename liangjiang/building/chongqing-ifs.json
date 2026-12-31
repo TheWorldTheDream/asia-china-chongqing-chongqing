@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500157-chongqing-ifs",
+  "slug": "chongqing-ifs",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/liangjiang",
+  "adcode": "500157",
+  "name": "重庆国金中心 IFS",
+  "nameEn": "Chongqing International Finance Square",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.56922467776195,
+    "lat": 29.578729543574262,
+    "baseAltM": 233.956,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      706084042,
+      1278988185,
+      1278988186,
+      1278988187,
+      1278988188,
+      1278988189
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "重庆国金中心 IFS",
+    "officialNameEn": "Chongqing International Finance Square",
+    "architect": "Wong & Tung",
+    "architecturalHeightM": 300,
+    "floors": 62,
+    "structuralSystem": "核心筒及外框架，5座塔楼共用三层商业裙房",
+    "keyFeaturesVerified": [
+      "T1高300m、T2及T6高150m、T3及T5高100m。T1厚金属轮廓、机械层横向通风窗、斜屋顶。"
+    ],
+    "nightLighting": {
+      "signature": "塔冠线光，幕墙内透、裙房入口灯，媒体播放内容不复现。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.wongtung.com/en/projects/chongqing-ifs/",
+      "https://westchina.austcham.org/wp-content/uploads/sites/5/2017/11/%E9%87%8D%E5%BA%86IFS%E6%83%85%E5%86%B5%E8%AF%B4%E6%98%8E%E4%B9%A6-PDF.pdf",
+      "https://www.wharfholdings.com/storage/fm/HorizonPlus/PDF/2015-summer.pdf",
+      "https://www.openstreetmap.org/way/706084042",
+      "https://www.openstreetmap.org/way/1278988185",
+      "https://www.openstreetmap.org/way/1278988186",
+      "https://www.openstreetmap.org/way/1278988187",
+      "https://www.openstreetmap.org/way/1278988188",
+      "https://www.openstreetmap.org/way/1278988189"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:IfsT1.jpg",
+        "author": "虹色分子",
+        "license": "CC BY 3.0",
+        "date": "2023-09-28",
+        "viewpoint": "国金T1地面仰视",
+        "altitudeEvidence": "高度未知",
+        "observation": "蓝灰玻璃幕墙、外圈厚金属框架、四组横向机械通风窗、倾斜冠顶。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg",
+        "author": "HoweyYuan",
+        "license": "CC BY-SA 4.0",
+        "date": "2024-07-22",
+        "viewpoint": "29.564905N 106.575182E，嘉陵江南岸",
+        "altitudeEvidence": "AGL未知",
+        "observation": "蓝灰金融塔林、河岸缓坡及红色千厮门桥。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Jiangbei_District_nightview_20240721.jpg",
+        "author": "HoweyYuan",
+        "license": "CC BY-SA 4.0",
+        "date": "2024-07-21",
+        "viewpoint": "29.560307N 106.578495E，渝中高位观察",
+        "altitudeEvidence": "AGL未知，画面俯视远景",
+        "observation": "两岸塔楼灯光与楼冠灯条、剧院亮红、水面倒映。"
+      }
+    ],
+    "modelingNotes": "五塔按OSM建筑部件坐标、不同高度及层数建模；裙房保留真实外轮廓，地基随坡。逐层窗格斜顶与机房近似，五独立塔楼共用裙房作为一座综合体计数。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/chongqing-ifs.glb",
+    "regionPath": "asia/china/chongqing/chongqing/liangjiang/landmarks/chongqing-ifs.glb",
+    "sha256": "21a38d0d59ec75e4012f5867f3aa10b4596f2603c030c8ca75b6354c0b761c0d",
+    "bytes": 5327712,
+    "vertices": 139854,
+    "triangles": 69986,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_led_accent_primary",
+      "ifs_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_liangjiang_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

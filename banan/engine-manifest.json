@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "name": "重庆市巴南区（鱼洞 · 华熙LIVE与长江滨岸）",
+  "nameEn": "Banan District, Chongqing (Yudong Sports Campus and Yangtze Riverfront)",
+  "wgs84Origin": {
+    "lon": 106.50325,
+    "lat": 29.389425,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.5011,
+    29.37835,
+    106.5054,
+    29.4005
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "huaxi-main-arena",
+      "name": "华熙文体中心（华熙生物·润百颜中心）",
+      "nameEn": "Bloomage LIVE Yudong Main Arena",
+      "file": "landmarks/huaxi-main-arena.glb",
+      "wgs84": {
+        "lon": 106.5042437,
+        "lat": 29.3815535,
+        "baseAltM": 195.421
+      },
+      "threejs": {
+        "positionM": [
+          96.46,
+          195.421,
+          872.494
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -96.46,
+          195.421,
+          872.494
+        ],
+        "worldEnuPositionM": [
+          96.46,
+          195.421,
+          -872.494
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -87249.44,
+          9646.0,
+          19542.1
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "banan-stadium",
+      "name": "巴南区体育场（HI-ZONE）",
+      "nameEn": "Banan District HI-ZONE Stadium",
+      "file": "landmarks/banan-stadium.glb",
+      "wgs84": {
+        "lon": 106.5021904,
+        "lat": 29.382265,
+        "baseAltM": 204.365
+      },
+      "threejs": {
+        "positionM": [
+          -102.857,
+          204.365,
+          793.63
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          102.857,
+          204.365,
+          793.63
+        ],
+        "worldEnuPositionM": [
+          -102.857,
+          204.365,
+          -793.63
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -79363.01,
+          -10285.7,
+          20436.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "banan-gymnasium",
+      "name": "巴南区体育馆（旧篮球馆）",
+      "nameEn": "Historic Banan Gymnasium",
+      "file": "landmarks/banan-gymnasium.glb",
+      "wgs84": {
+        "lon": 106.5021257,
+        "lat": 29.3799244,
+        "baseAltM": 205.824
+      },
+      "threejs": {
+        "positionM": [
+          -109.137,
+          205.824,
+          1053.067
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          109.137,
+          205.824,
+          1053.067
+        ],
+        "worldEnuPositionM": [
+          -109.137,
+          205.824,
+          -1053.067
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -105306.74,
+          -10913.75,
+          20582.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yudong-station",
+      "name": "轨道交通鱼洞站",
+      "nameEn": "Yudong Monorail Station",
+      "file": "landmarks/yudong-station.glb",
+      "wgs84": {
+        "lon": 106.5020117,
+        "lat": 29.3787842,
+        "baseAltM": 204.653
+      },
+      "threejs": {
+        "positionM": [
+          -120.204,
+          204.653,
+          1179.45
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          120.204,
+          204.653,
+          1179.45
+        ],
+        "worldEnuPositionM": [
+          -120.204,
+          204.653,
+          -1179.45
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -117944.97,
+          -12020.36,
+          20465.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "moonlight-pavilion",
+      "name": "华熙LIVE展示中心（月光电竞）",
+      "nameEn": "Bloomage LIVE Exhibition Pavilion (Moonlight E-sports)",
+      "file": "landmarks/moonlight-pavilion.glb",
+      "wgs84": {
+        "lon": 106.5026218,
+        "lat": 29.3808837,
+        "baseAltM": 204.167
+      },
+      "threejs": {
+        "positionM": [
+          -60.98,
+          204.167,
+          946.736
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          60.98,
+          204.167,
+          946.736
+        ],
+        "worldEnuPositionM": [
+          -60.98,
+          204.167,
+          -946.736
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -94673.65,
+          -6098.03,
+          20416.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/chongqing/chongqing/yuzhong",
+  "adcode": "500103",
+  "name": "重庆市渝中区（朝天门 · 洪崖洞 · 两江交汇）",
+  "nameEn": "Yuzhong, Chongqing (Chaotianmen · Hongyadong · Two Rivers Confluence)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 285
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-500103-raffles-city",
+      "slug": "raffles-city",
+      "tier": "LoD3-Hero",
+      "name": "重庆来福士广场",
+      "nameEn": "Raffles City Chongqing",
+      "lon": 106.5834826,
+      "lat": 29.5677634,
+      "heightM": 354.5,
+      "triangles": 96368,
+      "bytes": 5270224,
+      "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/raffles-city.json",
+      "glbFile": "landmarks/raffles-city.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500103-hongyadong",
+      "slug": "hongyadong",
+      "tier": "LoD3-Hero",
+      "name": "洪崖洞",
+      "nameEn": "Hongyadong",
+      "lon": 106.5753389,
+      "lat": 29.5650514,
+      "heightM": 64.0,
+      "triangles": 111328,
+      "bytes": 7910848,
+      "sha256": "49c5517e1755ffcb86fee722966adc3acd98b4188fd5e5c09d67c377437d96cf",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hongyadong.json",
+      "glbFile": "landmarks/hongyadong.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500103-qiansimen-bridge",
+      "slug": "qiansimen-bridge",
+      "tier": "LoD3-Hero",
+      "name": "千厮门嘉陵江大桥",
+      "nameEn": "Qiansimen Jialing River Bridge",
+      "lon": 106.574425,
+      "lat": 29.569881,
+      "heightM": 182,
+      "triangles": 38832,
+      "bytes": 2967196,
+      "sha256": "487479e58e25b7945e9e5a5a0ca2b232eee1224205cc40b2a43aa851ae034dd7",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/qiansimen-bridge.json",
+      "glbFile": "landmarks/qiansimen-bridge.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-500103-osm-dsm-urban-buildings",
+      "buildingsCount": 285,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

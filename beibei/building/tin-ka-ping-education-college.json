@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500109-tin-ka-ping-education-college",
+  "slug": "tin-ka-ping-education-college",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/beibei",
+  "adcode": "500109",
+  "name": "西南大学田家炳教育书院",
+  "nameEn": "Tin Ka Ping Education Building, Southwest University",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.42471393,
+    "lat": 29.82686407,
+    "baseAltM": 252.72,
+    "yawDeg": 34.65,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      368605817
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "西南大学田家炳教育书院",
+    "officialNameEn": "Tin Ka Ping Education Building, Southwest University",
+    "yearBuilt": 2000,
+    "floorAreaM2": 15049,
+    "address": "重庆市北碚区天生路 2 号西南大学北碚校区",
+    "architecturalHeightM": 35.6,
+    "floors": 9,
+    "dimensionStatus": "Photo estimates, not surveyed heights or certified floor counts.",
+    "structuralSystem": "按可见楼板、柱网和窗间墙还原外部框架。未获得承重结构施工图。",
+    "keyFeaturesVerified": [
+      "两翼米白色墙体，方窗上方逐格外挑的水平遮阳构件，底部深灰勒脚。",
+      "内凹正门设四根深红柱，柱上竖向青绿色构件下端收折。",
+      "翼楼顶层有水平栏板和宽檐，中部为高出屋面的敞廊，侧门也有青色肋。"
+    ],
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/368605817",
+      "https://www.swu.edu.cn/info/1153/2334.htm"
+    ],
+    "photoReferences": [
+      {
+        "page": "https://www.swu.edu.cn/info/1153/2334.htm",
+        "credit": "西南大学 · 楼宇",
+        "view": "地面仰视",
+        "heightAGLM": null,
+        "use": "Visual study only. No images copied into assets."
+      }
+    ],
+    "nightLighting": {
+      "signature": "沿入口雨篷、檐口布置模拟灯带与低亮度暖色路灯，窗洞间歇透光。",
+      "status": "Interpretive lighting. No verified night view or fixture schedule.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "按照片可见的七排主窗、顶部退进带及总面积与占地之比估算九层。门廊朝向参照校园道路及工字形轮廓，背立面和设备层为推断。",
+      "竣工年份与面积来自西南大学楼宇档案。高程取自滤波后的 GLO-30 地形，台阶、挡墙与树木按地形近似。照片仅供观察，不嵌入或分发。"
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/tin-ka-ping-education-college.glb",
+    "regionPath": "asia/china/chongqing/chongqing/beibei/landmarks/tin-ka-ping-education-college.glb",
+    "sha256": "01df6febd8d63bbf0511a79602c33a65a4b234245190eed2ea8c25778d62745b",
+    "bytes": 4224516,
+    "vertices": 110522,
+    "triangles": 55972,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "beibei_luminaires",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_beibei_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

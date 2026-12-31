@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "scoutedAt": "2026-12-31T14:11:48Z",
+  "landmarks": [
+    {
+      "id": "industrial-museum",
+      "name": "重庆工业博物馆主展馆",
+      "nameEn": "Chongqing Industrial Museum Main Hall",
+      "lon": 106.4882314,
+      "lat": 29.4728358,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.472836&lng=106.488231&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.472836&mlon=106.488231#map=18/29.472836/106.488231",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.488231,
+            "camLat": 29.472067,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.487354,
+            "camLat": 29.472836,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.488231,
+            "camLat": 29.473605,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.489108,
+            "camLat": 29.472836,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "steel-migration-workshop",
+      "name": "钢迁会生产车间旧址与原重钢型钢厂",
+      "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+      "lon": 106.4886021,
+      "lat": 29.4731476,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Chongqing Industrial Museum DSC2201.jpg",
+          "artistHtml": "David290",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2201.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Chongqing_Industrial_Museum_DSC2201.jpg/250px-Chongqing_Industrial_Museum_DSC2201.jpg",
+          "observation": "砖红色砖烟囱外包深色钢箍，顶部设小型平台。",
+          "date": "2021-09-21 13:24:29",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "地面仰视，未披露离地高度。"
+        },
+        {
+          "title": "File:Chongqing Industrial Museum DSC2213.jpg",
+          "artistHtml": "David290",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2213.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Chongqing_Industrial_Museum_DSC2213.jpg/250px-Chongqing_Industrial_Museum_DSC2213.jpg",
+          "observation": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。",
+          "date": "2021-09-21 13:28:57",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "地面仰视，未披露离地高度。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.473148&lng=106.488602&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.473148&mlon=106.488602#map=18/29.473148/106.488602",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.488602,
+            "camLat": 29.472379,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.487725,
+            "camLat": 29.473148,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.488602,
+            "camLat": 29.473917,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.489479,
+            "camLat": 29.473148,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "steelworks-gasholder",
+      "name": "原重钢动力厂煤气柜",
+      "nameEn": "Former Chongqing Steel Gas Holder",
+      "lon": 106.4893031,
+      "lat": 29.475155,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.475155&lng=106.489303&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.475155&mlon=106.489303#map=18/29.475155/106.489303",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.489303,
+            "camLat": 29.474386,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.488426,
+            "camLat": 29.475155,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.489303,
+            "camLat": 29.475924,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.49018,
+            "camLat": 29.475155,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "guo-xuanchang-gallery",
+      "name": "郭选昌雕塑艺术馆",
+      "nameEn": "Guo Xuanchang Sculpture Museum",
+      "lon": 106.489777,
+      "lat": 29.4585934,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.458593&lng=106.489777&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.458593&mlon=106.489777#map=18/29.458593/106.489777",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.489777,
+            "camLat": 29.457824,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.4889,
+            "camLat": 29.458593,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.489777,
+            "camLat": 29.459362,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.490654,
+            "camLat": 29.458593,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

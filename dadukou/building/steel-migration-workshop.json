@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500104-steel-migration-workshop",
+  "slug": "steel-migration-workshop",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "adcode": "500104",
+  "name": "钢迁会生产车间旧址与原重钢型钢厂",
+  "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.4886021,
+    "lat": 29.4731476,
+    "baseAltM": 210.22,
+    "yawDeg": -35.72,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1562987784
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "钢迁会生产车间旧址与原重钢型钢厂",
+    "officialNameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+    "architect": "历史厂房，原设计单位待考",
+    "structuralHeightM": 23,
+    "architecturalHeightM": 65.33,
+    "floors": 1,
+    "structuralSystem": "钢筋混凝土排架、钢屋架、行车梁与矩形屋顶天窗。炉区烟囱为砖砌等独立筒体。",
+    "keyFeaturesVerified": [
+      "1941 年钢迁会旧车间约长 107 米、宽 27 米、高 23 米。",
+      "三根加热炉烟囱分别为灰砖、灰绿色抹面和红砖，区政府资料列高 46、68、58 米，直径 5.6、6.5、5.6 米。",
+      "露天厂房保留绿色屋架与混凝土排架，地面保留铁路和机车。"
+    ],
+    "modelScope": "同一 OSM 1562987784 大轮廓的旧厂房分段建模，历史单层车间取 107 × 27 米，主展馆另建。烟囱按各自局部地面起算，模型高度是最高构件相对全组原点的高度。各跨定位、屋面覆盖程度、烟囱间距和机车形状近似。",
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "nightLighting": {
+      "signature": "屋架下暖光、屋顶高窗光带与烟囱平台灯，按构件布置的模拟灯效，未核实现场布灯。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1562987784",
+      "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+      "https://www.cinn.cn/wh/2019/08-01/brYOpJpk.html",
+      "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202606/t20260601_15718396.html"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536683406644.jpg",
+        "sourcePage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+        "credit": "大渡口区融媒体中心",
+        "publicationDate": "2021-02-03",
+        "viewpoint": "高位斜俯视",
+        "observation": "完整屋面与敞开式钢桁架交替，旧混凝土立柱沿长边排列。",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。"
+      },
+      {
+        "url": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536683089188.jpg",
+        "sourcePage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+        "credit": "大渡口区融媒体中心",
+        "publicationDate": "2021-02-03",
+        "viewpoint": "地面近景",
+        "observation": "绿色钢桁架和重型行车梁位于外露混凝土柱之间。",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。"
+      },
+      {
+        "url": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536683307909.jpg",
+        "sourcePage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+        "credit": "大渡口区融媒体中心",
+        "publicationDate": "2021-02-03",
+        "viewpoint": "地面远景",
+        "observation": "青灰、灰绿、砖红三根烟囱的高度与表面处理不同。",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2201.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2201.jpg",
+        "credit": "David290 / Wikimedia Commons / CC BY-SA 4.0",
+        "captureDate": "2021-09-21 13:24:29",
+        "viewpoint": "地面仰视",
+        "observation": "砖红色砖烟囱外包深色钢箍，顶部设小型平台。",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2213.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2213.jpg",
+        "credit": "David290 / Wikimedia Commons / CC BY-SA 4.0",
+        "captureDate": "2021-09-21 13:28:57",
+        "viewpoint": "地面仰视",
+        "observation": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。"
+      }
+    ],
+    "photoUse": "逐张目视核对。画面用于确定体量、材质和构造特征，未复制图像，未将图像用作纹理。高位照片不推断飞行平台和高度。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/steel-migration-workshop.glb",
+    "regionPath": "asia/china/chongqing/chongqing/dadukou/landmarks/steel-migration-workshop.glb",
+    "sha256": "170192b43a145abc08d19df5c8c1798063dcbe6be86c5f01f7e8c9c6280e52b9",
+    "bytes": 2486104,
+    "vertices": 63822,
+    "triangles": 35632,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_dadukou.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

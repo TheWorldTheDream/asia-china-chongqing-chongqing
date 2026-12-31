@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/beibei",
+  "name": "重庆市北碚区（西南大学北区 · 嘉陵江岸）",
+  "nameEn": "Beibei, Chongqing (Southwest University · Jialing River)",
+  "wgs84Origin": {
+    "lon": 106.4252,
+    "lat": 29.8333,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.419,
+    29.8216,
+    106.4314,
+    29.845
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "swu-central-library",
+      "name": "西南大学中心图书馆",
+      "nameEn": "Southwest University Central Library",
+      "file": "landmarks/swu-central-library.glb",
+      "wgs84": {
+        "lon": 106.42048167,
+        "lat": 29.82309089,
+        "baseAltM": 250.69
+      },
+      "threejs": {
+        "positionM": [
+          -456.013,
+          250.69,
+          1131.676
+        ],
+        "rotationYDeg": -33.7,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          456.013,
+          250.69,
+          1131.676
+        ],
+        "worldEnuPositionM": [
+          -456.013,
+          250.69,
+          -1131.676
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          33.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -113167.59,
+          -45601.34,
+          25069.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          33.7,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "swu-hongwen-library",
+      "name": "西南大学弘文图书馆 A 栋",
+      "nameEn": "Hongwen Library A, Southwest University",
+      "file": "landmarks/swu-hongwen-library.glb",
+      "wgs84": {
+        "lon": 106.42581619,
+        "lat": 29.82728692,
+        "baseAltM": 257.38
+      },
+      "threejs": {
+        "positionM": [
+          59.553,
+          257.38,
+          666.548
+        ],
+        "rotationYDeg": 15.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -59.553,
+          257.38,
+          666.548
+        ],
+        "worldEnuPositionM": [
+          59.553,
+          257.38,
+          -666.548
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -15.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -66654.76,
+          5955.3,
+          25738.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -15.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "tin-ka-ping-education-college",
+      "name": "西南大学田家炳教育书院",
+      "nameEn": "Tin Ka Ping Education Building, Southwest University",
+      "file": "landmarks/tin-ka-ping-education-college.glb",
+      "wgs84": {
+        "lon": 106.42471393,
+        "lat": 29.82686407,
+        "baseAltM": 252.72
+      },
+      "threejs": {
+        "positionM": [
+          -46.977,
+          252.72,
+          713.42
+        ],
+        "rotationYDeg": 34.65,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          46.977,
+          252.72,
+          713.42
+        ],
+        "worldEnuPositionM": [
+          -46.977,
+          252.72,
+          -713.42
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -34.65,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -71342.04,
+          -4697.73,
+          25272.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -34.65,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

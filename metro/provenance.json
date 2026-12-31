@@ -1,0 +1,1503 @@
+{
+  "schemaVersion": "theworld.metro-provenance/v1",
+  "bounds": [
+    106.41,
+    29.37,
+    106.61,
+    29.85
+  ],
+  "compiler": "pipeline/build_chongqing_metro_context.py",
+  "osmTimestamp": "2026-12-30T21:21:26Z",
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik Chongqing, 2026-12-30T21:21:26Z. Whole building footprints and tags, roads, water polygons and Yangtze River centerline. Derived database under ODbL 1.0."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "312dc6fc5582647c8554fd75f07d9787cb3b61d2a1de1444a8ec3a5b086fd813",
+      "notes": "Overture buildings, partition 00466, [106.41,29.37,106.61,29.85]. Only East Asian Buildings within 250 m of district views or 300 m of the Yangtze and Jialing river polygons supplement OSM. Exclude overlaps of at least 20% of the smaller footprint, retain GERS IDs, simplify at 1.5 m. The merged database remains ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Parametric geometry. See each district's building/ directory for photo credits."
+    }
+  ],
+  "sourceCounts": {
+    "way": 14318,
+    "relation": 196,
+    "overture": 20825
+  },
+  "groundProcessing": "Approximate urban ground from GLO-30 DSM. Opposite-pair slope predictions within 6 cells, built-up lower fifth, 2 local smoothing passes, excluding open water. Vegetation and roofs can remain.",
+  "localSiteGrading": {
+    "feature": "OSM 8769212 stadium track and infield",
+    "method": "Lower mixed DEM pixels inside the oval only, blended toward stand perimeter.",
+    "infieldDatumM": 204.365,
+    "nativeResolutionArcsec": 1,
+    "changedSamples": 28,
+    "source": "Copernicus DSM field interior median and Urbantect as-built stadium photos and plans",
+    "originalGroundFile": "ground.json",
+    "generator": "pipeline/build_chongqing_banan.py",
+    "terrainBreakline": {
+      "center": [
+        106.5021904,
+        29.382265
+      ],
+      "localOffsetXZ": [
+        -2.5,
+        -2.5
+      ],
+      "radiusM": 59,
+      "halfStraightM": 40,
+      "ceilingM": 203.915
+    },
+    "sourceSHA256": "0b7acf63feaf600bea8aac8375d6cdba29ae28add985b5f4eede04bfa3492079",
+    "gradedSHA256": "b494e9691343be0a2f9745b6ce022b7978bff7c9502d0697b26211dd22b15ccc",
+    "reference": "banan/building/banan-stadium.json",
+    "tile": "r9c1",
+    "maxLoweringM": 3.7831,
+    "cityPostChanges": [
+      [
+        1684,
+        333,
+        207.8164
+      ],
+      [
+        1684,
+        334,
+        203.915
+      ],
+      [
+        1684,
+        335,
+        203.915
+      ],
+      [
+        1684,
+        336,
+        203.915
+      ],
+      [
+        1685,
+        333,
+        203.915
+      ],
+      [
+        1685,
+        334,
+        203.915
+      ],
+      [
+        1685,
+        335,
+        203.915
+      ],
+      [
+        1685,
+        336,
+        203.915
+      ],
+      [
+        1685,
+        337,
+        205.1009
+      ],
+      [
+        1686,
+        333,
+        203.915
+      ],
+      [
+        1686,
+        334,
+        203.915
+      ],
+      [
+        1686,
+        335,
+        203.915
+      ],
+      [
+        1686,
+        336,
+        203.915
+      ],
+      [
+        1686,
+        337,
+        204.1672
+      ],
+      [
+        1687,
+        333,
+        203.915
+      ],
+      [
+        1687,
+        334,
+        203.915
+      ],
+      [
+        1687,
+        335,
+        203.915
+      ],
+      [
+        1687,
+        336,
+        203.915
+      ],
+      [
+        1687,
+        337,
+        204.1672
+      ],
+      [
+        1688,
+        333,
+        203.915
+      ],
+      [
+        1688,
+        334,
+        203.915
+      ],
+      [
+        1688,
+        335,
+        203.915
+      ],
+      [
+        1688,
+        336,
+        203.915
+      ],
+      [
+        1689,
+        333,
+        203.915
+      ],
+      [
+        1689,
+        334,
+        203.915
+      ],
+      [
+        1689,
+        335,
+        203.915
+      ],
+      [
+        1689,
+        336,
+        203.915
+      ],
+      [
+        1690,
+        335,
+        204.5977
+      ]
+    ],
+    "columns": [
+      "rowFromNorthZeroBased",
+      "columnFromWestZeroBased",
+      "elevationEGM2008M"
+    ]
+  },
+  "roadDecks": {
+    "千厮门大桥": {
+      "start": [
+        106.57643,
+        29.56525,
+        232.88
+      ],
+      "end": [
+        106.57319,
+        29.57262,
+        229.68
+      ],
+      "source": "Copernicus GLO-30 两岸接点DSM与千厮门桥照片纵坡，估算桥面；比模型路面高0.05m"
+    },
+    "东水门大桥": {
+      "altM": 234.08,
+      "source": "南岸接线 DSM 与东水门大桥高位照片；估算主桥面 234.0m，路网高0.08m"
+    },
+    "672167672": {
+      "start": [
+        106.5740101,
+        29.565052,
+        197.0
+      ],
+      "end": [
+        106.5762627,
+        29.5658221,
+        194.25
+      ],
+      "source": "Copernicus GLO-30 岸边接点及洪崖洞千厮门桥高位实拍中架空滨江路，推算连续道路高程；非实测"
+    },
+    "831047009": {
+      "start": [
+        106.5740101,
+        29.565052,
+        197.0
+      ],
+      "end": [
+        106.5762627,
+        29.5658221,
+        194.25
+      ],
+      "source": "Copernicus GLO-30 岸边接点及洪崖洞千厮门桥高位实拍中架空滨江路，推算连续道路高程；非实测"
+    },
+    "533423644": {
+      "altM": 234.08,
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "533423646": {
+      "altM": 234.08,
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "804790926": {
+      "altM": 234.08,
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "804790927": {
+      "altM": 234.08,
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "533423642": {
+      "start": [
+        106.5912828,
+        29.5595804,
+        234.08
+      ],
+      "end": [
+        106.5935859,
+        29.5589284,
+        238.8
+      ],
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "1192534699": {
+      "start": [
+        106.5912828,
+        29.5595804,
+        234.08
+      ],
+      "end": [
+        106.5935859,
+        29.5589284,
+        238.8
+      ],
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "296969869": {
+      "start": [
+        106.5912828,
+        29.5595804,
+        234.08
+      ],
+      "end": [
+        106.5935859,
+        29.5589284,
+        238.8
+      ],
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "1192534698": {
+      "start": [
+        106.5912828,
+        29.5595804,
+        234.08
+      ],
+      "end": [
+        106.5935859,
+        29.5589284,
+        238.8
+      ],
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "1526703963": {
+      "start": [
+        106.5912828,
+        29.5595804,
+        234.08
+      ],
+      "end": [
+        106.5935859,
+        29.5589284,
+        238.8
+      ],
+      "source": "Deck estimate from Copernicus DSM southern landing samples 230.6-237.1m and approach land ground profile 214.4-238.5m; GEO EGM2008; not survey deck elevation."
+    },
+    "102262180": {
+      "altM": 218.5,
+      "source": "Estimate from GLO-30 approach samples 218.4 and 217.3 m near 106.423 E, 29.843 N."
+    },
+    "182503540": {
+      "altM": 218.5,
+      "source": "Estimate from GLO-30 approach samples 218.4 and 217.3 m near 106.423 E, 29.843 N."
+    }
+  },
+  "riverProfilesSHA256": "309ec45c5fdfd48fdd3b4d30a4dd168cc83f670a04dae5f4acbc916dad686a12",
+  "inputSha256": {
+    "corridor.zip": "4cc1ccc3e38bcfb012e16ed51a81ccc3dfd2369734926d3c0c0f5710af65cda8",
+    "raster/dem.json": "6553e671b9295ca0f43303a3c94d8881c2d2747bb8675dab4156b1255bb5e093",
+    "raster/ground.json": "e9f525196daa8669532912070ad993598c830a062ded3a73427188f3ba506954",
+    "raster/landcover.json": "55f36128530fc6a88c2c1ce3674aee2a3b90b55cab0a492293a485288a7d718a"
+  },
+  "districtExtractSHA256": {
+    "liangjiang": "31d97b86fa72023b79f575d71e5e641c599d7cc7a3862f49b0ffdd1c988de92d",
+    "nanan": "9a702a02f700e6b6aacb0b365c4e757b23e6cefcb8feb7391f9eb2f074e8fb6c",
+    "yuzhong": "728465a0e0af862264fff0d412a8e2155fd5addf401ddc37117b7c063e619d7f",
+    "banan": "2ce8fc0ceeafc3a138da2ab5ee727d8d25748f4157a93c48d450d9e79997b394",
+    "beibei": "1532d2704a25683b0eb521e0758fd60abf39bd712acb635ea9ffeb46a0ebffc4",
+    "dadukou": "a062af2f5292212d048225cfff3ec227afd18ae7c59a313346c167ff7a5336ea",
+    "jiulongpo": "7e34aa5aaaa7038112629753ca5240f29701eb6b7fedd3cf86ce59ac9e1bcfac",
+    "shapingba": "09f960d7b226bfeefe26519f5e8a4d4689c5a18569facedf6636bbe7c7b700fc"
+  },
+  "districtBuildingLedgers": [
+    "liangjiang/building/index.json",
+    "nanan/building/index.json",
+    "yuzhong/building/index.json",
+    "banan/building/index.json",
+    "beibei/building/index.json",
+    "dadukou/building/index.json",
+    "jiulongpo/building/index.json",
+    "shapingba/building/index.json"
+  ],
+  "method": "Keep entire outlines by source type, ID and centroid. Compare district extracts to city features exactly. Retain each shared outline in the first district only. Verify no landmark replacements are lost. Intersect roads and water with the 4 by 10 tile grid and sample a common terrain raster and river model across the grid.",
+  "districtPriority": [
+    "liangjiang",
+    "nanan",
+    "yuzhong",
+    "banan",
+    "beibei",
+    "dadukou",
+    "jiulongpo",
+    "shapingba"
+  ],
+  "districtVariants": {
+    "yuzhong": {
+      "buildings": {
+        "mid": "../metro/districts/yuzhong-mid.glb",
+        "low": "../metro/districts/yuzhong-low.glb"
+      }
+    }
+  },
+  "excludedCopies": {
+    "yuzhong": 11
+  },
+  "excludedFootprints": [
+    {
+      "osm": "way/486221622",
+      "centroid": [
+        106.5721088,
+        29.5729916
+      ],
+      "keptIn": "liangjiang",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/486221629",
+      "centroid": [
+        106.5775198,
+        29.5727303
+      ],
+      "keptIn": "liangjiang",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/748940001",
+      "centroid": [
+        106.5846027,
+        29.5647014
+      ],
+      "keptIn": "nanan",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/748940002",
+      "centroid": [
+        106.5846658,
+        29.5655031
+      ],
+      "keptIn": "nanan",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/809715465",
+      "centroid": [
+        106.5757957,
+        29.5711445
+      ],
+      "keptIn": "liangjiang",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/923516022",
+      "centroid": [
+        106.5786592,
+        29.5723659
+      ],
+      "keptIn": "liangjiang",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/966988452",
+      "centroid": [
+        106.5840649,
+        29.5616011
+      ],
+      "keptIn": "nanan",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/1128467252",
+      "centroid": [
+        106.5846403,
+        29.5631303
+      ],
+      "keptIn": "nanan",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/1128467253",
+      "centroid": [
+        106.5844651,
+        29.5625347
+      ],
+      "keptIn": "nanan",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/1278748727",
+      "centroid": [
+        106.5752037,
+        29.5714667
+      ],
+      "keptIn": "liangjiang",
+      "omittedFrom": "yuzhong"
+    },
+    {
+      "osm": "way/1430301264",
+      "centroid": [
+        106.5735685,
+        29.5709876
+      ],
+      "keptIn": "liangjiang",
+      "omittedFrom": "yuzhong"
+    }
+  ],
+  "below18SquareMetres": [
+    {
+      "osm": "overture/513c2b07-a54e-4d1d-bcae-526c8f6721e7",
+      "centroid": [
+        106.4955216,
+        29.7800505
+      ],
+      "areaM2": 15.128
+    },
+    {
+      "osm": "overture/49f20375-af9f-46b9-b155-b13c71dd9c9c",
+      "centroid": [
+        106.4345533,
+        29.5773939
+      ],
+      "areaM2": 17.897
+    },
+    {
+      "osm": "overture/08825d6f-2cd4-4a45-a90d-01933f8cbf93",
+      "centroid": [
+        106.4510415,
+        29.5936012
+      ],
+      "areaM2": 15.125
+    },
+    {
+      "osm": "overture/ceb6e4c4-c722-4a85-a990-ad48ae6d749f",
+      "centroid": [
+        106.453,
+        29.5820676
+      ],
+      "areaM2": 14.789
+    },
+    {
+      "osm": "overture/bbd9528e-a6e5-4df7-befa-50d6d1731a6b",
+      "centroid": [
+        106.4570667,
+        29.5760497
+      ],
+      "areaM2": 15.299
+    },
+    {
+      "osm": "overture/121b1181-b337-44c2-a586-7c2c73bba8fa",
+      "centroid": [
+        106.4629086,
+        29.6082253
+      ],
+      "areaM2": 17.78
+    },
+    {
+      "osm": "overture/809a8462-4731-40f1-a805-fe38e942234d",
+      "centroid": [
+        106.4804942,
+        29.5662861
+      ],
+      "areaM2": 10.082
+    },
+    {
+      "osm": "overture/7051be7e-db8d-437b-9a4f-cef73268c28b",
+      "centroid": [
+        106.5058356,
+        29.5542534
+      ],
+      "areaM2": 14.809
+    },
+    {
+      "osm": "overture/735f647e-38aa-43de-9896-4f911ac3f147",
+      "centroid": [
+        106.5259839,
+        29.5519033
+      ],
+      "areaM2": 16.15
+    },
+    {
+      "osm": "overture/823fe551-5302-4903-8bb8-2cabca290179",
+      "centroid": [
+        106.5429894,
+        29.4914302
+      ],
+      "areaM2": 13.741
+    },
+    {
+      "osm": "overture/3322238a-2edb-452f-a4a0-031bc85dfbc6",
+      "centroid": [
+        106.5182894,
+        29.426194
+      ],
+      "areaM2": 14.01
+    },
+    {
+      "osm": "overture/c52cc749-6551-45a2-b3b7-fd20086cb88d",
+      "centroid": [
+        106.4547653,
+        29.3795332
+      ],
+      "areaM2": 14.547
+    },
+    {
+      "osm": "overture/16ab1a33-7a98-4caa-976f-438b9443fc40",
+      "centroid": [
+        106.5004681,
+        29.3917266
+      ],
+      "areaM2": 13.753
+    },
+    {
+      "osm": "overture/1cdc0ac2-ea3b-4adb-ac75-aa7a4b59941a",
+      "centroid": [
+        106.5073998,
+        29.389041
+      ],
+      "areaM2": 14.162
+    },
+    {
+      "osm": "overture/a969eb28-a5b6-4517-beea-f13d90a1c51c",
+      "centroid": [
+        106.5186061,
+        29.3881527
+      ],
+      "areaM2": 11.202
+    }
+  ],
+  "stats": {
+    "buildingsCount": 35324,
+    "contextBuildingsCount": 33392,
+    "inputFootprints": 35339,
+    "districtFootprints": 1932,
+    "districtDuplicatesRemoved": 11,
+    "districtBuildingsMidCount": 1889,
+    "landmarksCount": 28,
+    "landmarkCutouts": 43,
+    "roadWaysClipped": 25181,
+    "waterPolygons": 308
+  },
+  "artifacts": {
+    "metro/districts/yuzhong-low.glb": {
+      "bytes": 544708,
+      "sha256": "d45144af300cb9106845f95a122730879a69e4b8ce910f3c41da120bb47bbb0a"
+    },
+    "metro/districts/yuzhong-mid.glb": {
+      "bytes": 1404592,
+      "sha256": "23af9d8bb3618391002961384b185ee8de6db418830e852d4142c517aea07ad2"
+    },
+    "metro/r0c0/buildings/low.glb": {
+      "bytes": 3646336,
+      "sha256": "01e97bb05f7b0b518f719615ae8aeda1cf63e80080c7b2adbcb3c9cf7083c4bd"
+    },
+    "metro/r0c0/buildings/mid.glb": {
+      "bytes": 3116064,
+      "sha256": "6cdfee5936dab4ed0f8033eb54590f84f9a22b69abc60bfd172d0e97ccd14116"
+    },
+    "metro/r0c0/roads/roads.glb": {
+      "bytes": 3016732,
+      "sha256": "ae53b4d54553d645d515f948c5ba632fba0188af6bdfa200e3f37fde633a8b8d"
+    },
+    "metro/r0c0/terrain/terrain-low.glb": {
+      "bytes": 795896,
+      "sha256": "b6bcb68d9ed7b32fbd96c8fc264af7c4409eebe5edb34018c3afec7c88ae2579"
+    },
+    "metro/r0c0/terrain/terrain-mid.glb": {
+      "bytes": 1761848,
+      "sha256": "28f0d72a0c01bd1219596c576be90ad6b72a0df1d384024b6763e30977a51bca"
+    },
+    "metro/r0c0/water/water.glb": {
+      "bytes": 36968,
+      "sha256": "96f2ea75c9bc6bec048e570c6636813084b93a463ba79de7b4420846ee748bb7"
+    },
+    "metro/r0c1/buildings/low.glb": {
+      "bytes": 57752,
+      "sha256": "a7f9ad406b8701e9f6984baa39cafca692c781e02789189af4823d0d07ba5422"
+    },
+    "metro/r0c1/roads/roads.glb": {
+      "bytes": 1124308,
+      "sha256": "0aac09d90f450ebfc552868b809bde39abe32313d18435388ddbd1391fc79e83"
+    },
+    "metro/r0c1/terrain/terrain-low.glb": {
+      "bytes": 573588,
+      "sha256": "1574fe13881c2005c6536aa0e25f3a745529ba6fa2088012800c67092cd7e526"
+    },
+    "metro/r0c1/terrain/terrain-mid.glb": {
+      "bytes": 1490860,
+      "sha256": "04f4376a6cef0af7298c6c13e96f5b24a0680726ddc9716a8cc281deef8db676"
+    },
+    "metro/r0c1/water/water.glb": {
+      "bytes": 17484,
+      "sha256": "f3c4027b693e535e2a8fc4901af2d4141132b2ec5c75525cdad9cfda027c3537"
+    },
+    "metro/r0c2/buildings/low.glb": {
+      "bytes": 242112,
+      "sha256": "f7bfd399cc9fa6774ae9954dff3dd2e42e458c7a5a0d0c829f690937954ff79c"
+    },
+    "metro/r0c2/roads/roads.glb": {
+      "bytes": 3297932,
+      "sha256": "cfcb3304059581906f2a142277f5faa0a017e0b8d8548adb30c962ffb940fee7"
+    },
+    "metro/r0c2/terrain/terrain-low.glb": {
+      "bytes": 446724,
+      "sha256": "9127813281be4eb4a348e3d4e9aba3d0a162af9bfbe9b0cc4416ec6dbe6db60c"
+    },
+    "metro/r0c2/terrain/terrain-mid.glb": {
+      "bytes": 1347668,
+      "sha256": "57403f0674cf0e63679386f8494c732301a075a3911309512c25310c0263e469"
+    },
+    "metro/r0c2/water/water.glb": {
+      "bytes": 3156,
+      "sha256": "847627cedb7f1c4a3cbb7e562b6faefec807fc5e0dc1fe0d075299d6b8bf8e92"
+    },
+    "metro/r0c3/buildings/low.glb": {
+      "bytes": 9360,
+      "sha256": "d7038427376c79b705f22b9905660b36f89a82ad04c14a7a0d91728cc861dc5d"
+    },
+    "metro/r0c3/roads/roads.glb": {
+      "bytes": 940712,
+      "sha256": "b29ae7bcc60feebfd8c64c0d7fcd154b927e473c03bb32412263812fbcf97d2e"
+    },
+    "metro/r0c3/terrain/terrain-low.glb": {
+      "bytes": 438828,
+      "sha256": "47ea7b92e8b27fd4156308f941a1b7f36b934ced91c65638d25ef05526dadeb3"
+    },
+    "metro/r0c3/terrain/terrain-mid.glb": {
+      "bytes": 1336892,
+      "sha256": "dcec27e7ad9b245120290447a50d87ca586f714c58fe2655467f858e88e3f3af"
+    },
+    "metro/r0c3/water/water.glb": {
+      "bytes": 1996,
+      "sha256": "77686e846118989d3f78a880239a91fd94e6445a0e66466b26bac59e545c5a0d"
+    },
+    "metro/r1c0/buildings/low.glb": {
+      "bytes": 30980,
+      "sha256": "bb0663304621a2b142efbea9cfae478993437aa1cbb1db17c8782b3231ec0005"
+    },
+    "metro/r1c0/roads/roads.glb": {
+      "bytes": 1091908,
+      "sha256": "7c899a4fd03c2d59dca8c16bf2e7c7461967c39e0c5b3da6dc69af5bc81b32ee"
+    },
+    "metro/r1c0/terrain/terrain-low.glb": {
+      "bytes": 475732,
+      "sha256": "7c4384f8ae9738435efd6754a7d91bc1159ff588c260c0598eb40ed1e072c921"
+    },
+    "metro/r1c0/terrain/terrain-mid.glb": {
+      "bytes": 1388360,
+      "sha256": "f8bc89e7e6b291ba2fcb51d76e6674dc9821bb62b0ae7eca2eea2bcd2cff0928"
+    },
+    "metro/r1c0/water/water.glb": {
+      "bytes": 5236,
+      "sha256": "1d83b1425e61e571f06be4f2a05e439b5f122672467c7d7f95da93fbff99e4e5"
+    },
+    "metro/r1c1/buildings/low.glb": {
+      "bytes": 852528,
+      "sha256": "a4e71a42193df00af00cc686df9995fd9d5d056603b95b655c502156b078ec51"
+    },
+    "metro/r1c1/roads/roads.glb": {
+      "bytes": 2034720,
+      "sha256": "d85fd578424fac93e86a023a4e4d31ac475b00e104efd34ace9ee5eb5d4295fa"
+    },
+    "metro/r1c1/terrain/terrain-low.glb": {
+      "bytes": 674216,
+      "sha256": "a39903bfc6baf49ea6f44b1fc470003bc61a0ca88bc9fcad4720ba8efb3ff4a6"
+    },
+    "metro/r1c1/terrain/terrain-mid.glb": {
+      "bytes": 1562604,
+      "sha256": "8c508955fa2925fa8fdf9c9383793c673fc42db04e89a53337283754ed733096"
+    },
+    "metro/r1c1/water/water.glb": {
+      "bytes": 28840,
+      "sha256": "c32b4ddec0dc600279a486e0881d568eb79389a25dba63b0194fa8eb9016d970"
+    },
+    "metro/r1c2/buildings/low.glb": {
+      "bytes": 258784,
+      "sha256": "fa673b51ee1050cda684637a0d55a2f3981f2a7f32ed7294d540cadb94b17f76"
+    },
+    "metro/r1c2/roads/roads.glb": {
+      "bytes": 3539324,
+      "sha256": "bea9fd374bac51fd2b18417c37250c0c445d7440545d956e97fc30fcee9b694a"
+    },
+    "metro/r1c2/terrain/terrain-low.glb": {
+      "bytes": 693496,
+      "sha256": "b1a1d115d5a90d02d768cdd5b0753c099aee0f3f800ec3f1f2e4e8eb194ac47e"
+    },
+    "metro/r1c2/terrain/terrain-mid.glb": {
+      "bytes": 1627660,
+      "sha256": "283ddc045d977c28ba08d4076f31bd992450ff4b8293b5d0cd2856485b789890"
+    },
+    "metro/r1c2/water/water.glb": {
+      "bytes": 30908,
+      "sha256": "919eb33d3186ad007eee8d084ba5f723a23124792a10ab90ff5f89099cd74c00"
+    },
+    "metro/r1c3/buildings/low.glb": {
+      "bytes": 12184,
+      "sha256": "515391931d002bc338b9c3b2d019ed63931715a206c4c1a2f6ba0255281db1fd"
+    },
+    "metro/r1c3/roads/roads.glb": {
+      "bytes": 1777520,
+      "sha256": "b96096e1ceb7fc60d70bbeea9d121e5129b26f417c6fe4fa2081567b3310c5b2"
+    },
+    "metro/r1c3/terrain/terrain-low.glb": {
+      "bytes": 493680,
+      "sha256": "b7cad97bd342c89e7b8c97f3b1d379bc4b8aae7f9076b42bae4be06ab6f62ca9"
+    },
+    "metro/r1c3/terrain/terrain-mid.glb": {
+      "bytes": 1401800,
+      "sha256": "5b020b6e48a1236498bf15171e3fa04093ca4c950e5f9dec0a224b4b285ed04a"
+    },
+    "metro/r1c3/water/water.glb": {
+      "bytes": 8348,
+      "sha256": "a56578ac8749f383cc2237067dfa9fb02871ba34c88487885957ef958482706e"
+    },
+    "metro/r2c0/buildings/low.glb": {
+      "bytes": 23024,
+      "sha256": "c73619ac0058467ea7e822ace0eef51e63c16caafc7bc3d12a8b9ab29f0d2470"
+    },
+    "metro/r2c0/roads/roads.glb": {
+      "bytes": 1272520,
+      "sha256": "168bb849ea22f168c885374bcf881e9f41c3943313bdf0fcbfc0de8509521780"
+    },
+    "metro/r2c0/terrain/terrain-low.glb": {
+      "bytes": 517096,
+      "sha256": "3803282efa2a9d6e14adf96e33b135f2f037825e56f0c18a77b046227aeb70cd"
+    },
+    "metro/r2c0/terrain/terrain-mid.glb": {
+      "bytes": 1427836,
+      "sha256": "422767147dea328ba72caf2dc5e4fde8b43763adfd68329e3a0131ce85046524"
+    },
+    "metro/r2c0/water/water.glb": {
+      "bytes": 10664,
+      "sha256": "44a3c5b6eabaf0744a4f79d51de6328d2f5a27bdae960c69da4b5b3df492eb94"
+    },
+    "metro/r2c1/buildings/low.glb": {
+      "bytes": 113416,
+      "sha256": "190465b2ba7fdbba5cd043b0272d2977dfbe57a455315ae27d54fc03e030be3e"
+    },
+    "metro/r2c1/roads/roads.glb": {
+      "bytes": 3607932,
+      "sha256": "10e70dee7dbc36dc2ce2a651f227083a9dfb5b3a8c56150d35179b90ee3c5c18"
+    },
+    "metro/r2c1/terrain/terrain-low.glb": {
+      "bytes": 443428,
+      "sha256": "b5fb93794ca1b3842400ecdddd7411c4854f764c6c703d845518de64016e1d13"
+    },
+    "metro/r2c1/terrain/terrain-mid.glb": {
+      "bytes": 1341968,
+      "sha256": "b86f23bcc1ff5b3911be439f1602da7851f4ce30214f48a8b4ee09bf04ed63ac"
+    },
+    "metro/r2c1/water/water.glb": {
+      "bytes": 2840,
+      "sha256": "2dd87bfe54c5a7b6c9619ba7182c1e786646bb97144a9282e32129d055f9887f"
+    },
+    "metro/r2c2/buildings/low.glb": {
+      "bytes": 1360296,
+      "sha256": "07c43798ee3ab76b0379d482fb56a5dca74cd405e95463888eff746aa4da43bd"
+    },
+    "metro/r2c2/roads/roads.glb": {
+      "bytes": 3681532,
+      "sha256": "004c997805c52fda129d06612e27ae9d0827b36eb74e4615bbe1e5efa13c3758"
+    },
+    "metro/r2c2/terrain/terrain-low.glb": {
+      "bytes": 707652,
+      "sha256": "3c24ac6bbfe66e1ca47e4adf526f95873adce4da2b1d87a6895aef97f7aae915"
+    },
+    "metro/r2c2/terrain/terrain-mid.glb": {
+      "bytes": 1620632,
+      "sha256": "69f0372668fd8ef97377fde7c31803b6c282eb5d303c045da32f9a4c06cc0a72"
+    },
+    "metro/r2c2/water/water.glb": {
+      "bytes": 31592,
+      "sha256": "bb756166f74638507ca147ee66f03c9eae5ba01d5bbe1d813a9895e1f8b3c9b6"
+    },
+    "metro/r2c3/buildings/low.glb": {
+      "bytes": 485208,
+      "sha256": "fe1082b4732663fbb36a9be17b63984dc62502fb8f9b96dad23400c9a31ac485"
+    },
+    "metro/r2c3/roads/roads.glb": {
+      "bytes": 4748328,
+      "sha256": "789f91d9a3f32550e0b9b2627550d25f777ef9c0cb7aad2a97747816257d730c"
+    },
+    "metro/r2c3/terrain/terrain-low.glb": {
+      "bytes": 650980,
+      "sha256": "c05756c687dfd82644d89e01cae31233b568aa9c7c593a52f41b8883984dc545"
+    },
+    "metro/r2c3/terrain/terrain-mid.glb": {
+      "bytes": 1584808,
+      "sha256": "94fa420fa7f1269bfcaeceb0efae6725c8b534e1539a1d4734c3b5563f841119"
+    },
+    "metro/r2c3/water/water.glb": {
+      "bytes": 26156,
+      "sha256": "f6cb03976b3762be5ef6dfb7bc86a037a321ee86fc3dc72bb026aeebfd45868f"
+    },
+    "metro/r3c0/buildings/low.glb": {
+      "bytes": 574292,
+      "sha256": "79ac09f7cd8125d969d261138d7004b3e0728a5e687d285dfe082486c0a67f25"
+    },
+    "metro/r3c0/roads/roads.glb": {
+      "bytes": 1266916,
+      "sha256": "43382b8f287978bdc55fb043dfac76651ba733e6b911c69001414712e3795013"
+    },
+    "metro/r3c0/terrain/terrain-low.glb": {
+      "bytes": 577536,
+      "sha256": "1c6e334c1165099be3d74085ef7f446aaf52128c3324c83f0c12b3d4c3811f27"
+    },
+    "metro/r3c0/terrain/terrain-mid.glb": {
+      "bytes": 1483484,
+      "sha256": "b78e22dc907a274beb068c8ba66d73dabb12e5d41c45b9b1f4cf6168119e9521"
+    },
+    "metro/r3c0/water/water.glb": {
+      "bytes": 14544,
+      "sha256": "acb526a3d1fa0dbd96b3107c79d73136de76c542ed91debef4e7f62dbfd896f1"
+    },
+    "metro/r3c1/buildings/low.glb": {
+      "bytes": 1051012,
+      "sha256": "b7fc9fcc067f1d2301e052691383edda43070328b8aaa68e86cb81e8b189eeca"
+    },
+    "metro/r3c1/roads/roads.glb": {
+      "bytes": 3373128,
+      "sha256": "106912e6b049c05aa08c908931c8a23cb4a385f0e5c664423d00a6aedbd6aafb"
+    },
+    "metro/r3c1/terrain/terrain-low.glb": {
+      "bytes": 617304,
+      "sha256": "caad3c03c14c1c57af81259ad4277ef60c677f34fce91935e3f48d3c176b10c5"
+    },
+    "metro/r3c1/terrain/terrain-mid.glb": {
+      "bytes": 1495684,
+      "sha256": "ae1f0ab4006f40b753742b5d69f03b60d4a00add959e0b0667c8b57b0c75886f"
+    },
+    "metro/r3c1/water/water.glb": {
+      "bytes": 22228,
+      "sha256": "aa3ef375a67916d12a2c81b48a1560199fb84b4e086d0a496c7584fd092a5b2a"
+    },
+    "metro/r3c2/buildings/low.glb": {
+      "bytes": 893576,
+      "sha256": "f023f70be40eefe44f2dab60e66984b9d088982aa38e5a379f5c666cc2db546b"
+    },
+    "metro/r3c2/roads/roads.glb": {
+      "bytes": 2921516,
+      "sha256": "0d26b0019f1afdfafb100cd829fe4b91c5a85c76e41a34a60c29d8172a0b855b"
+    },
+    "metro/r3c2/terrain/terrain-low.glb": {
+      "bytes": 709168,
+      "sha256": "0b75efc4b1b607ea2cb66382a1b94d7755568caa1529f51e75e22b9c39bc41f9"
+    },
+    "metro/r3c2/terrain/terrain-mid.glb": {
+      "bytes": 1647048,
+      "sha256": "db584e28c7670818fcc82f18af140c886d795d079ccb5241198edd122b4a7a5f"
+    },
+    "metro/r3c2/water/water.glb": {
+      "bytes": 32160,
+      "sha256": "36791fda9d1b382350a2ce69bd06c7ed16b9b66f37a6562d83d6fbb893fba1cf"
+    },
+    "metro/r3c3/buildings/low.glb": {
+      "bytes": 425072,
+      "sha256": "970458d47f37e722765cd0342ace4ca07f2e5c52187e59c5a097d19e4930dab9"
+    },
+    "metro/r3c3/roads/roads.glb": {
+      "bytes": 4045932,
+      "sha256": "8013f35e753ffdecae341e8d9cd6a05fb6a73b566d0998380a8d6cc3ec4c14c6"
+    },
+    "metro/r3c3/terrain/terrain-low.glb": {
+      "bytes": 757068,
+      "sha256": "4c396e393541d4d9c3ec1139bd0d187b2f14fa403ce85282b888283238495ab8"
+    },
+    "metro/r3c3/terrain/terrain-mid.glb": {
+      "bytes": 1702868,
+      "sha256": "dbeb62a445cbff528b63df0193870fbdb35f3a254865023ebc66c14ab27d4372"
+    },
+    "metro/r3c3/water/water.glb": {
+      "bytes": 39364,
+      "sha256": "936df28c5c5cfb0bb6b66d36108731dbe4218516cdf6f0eca3b77956884dab14"
+    },
+    "metro/r4c0/buildings/low.glb": {
+      "bytes": 817680,
+      "sha256": "fe9195da0004cce943ef5e4cb317e4fa365aa9b13fb909b1322842d014d51210"
+    },
+    "metro/r4c0/roads/roads.glb": {
+      "bytes": 1662124,
+      "sha256": "8af61a6027f95db4d013496f043dda1707885b1396189b5d0cbd72bb7d06fc1b"
+    },
+    "metro/r4c0/terrain/terrain-low.glb": {
+      "bytes": 516540,
+      "sha256": "fe1859cda90ed53301c66c121363b17fb939e472b0582312d012528cd792a109"
+    },
+    "metro/r4c0/terrain/terrain-mid.glb": {
+      "bytes": 1392776,
+      "sha256": "047cac82800bf26e659cb182b5738c4505fba089a9136efdab7bb7a7a8b74888"
+    },
+    "metro/r4c0/water/water.glb": {
+      "bytes": 11892,
+      "sha256": "a45e2fd1b0de8f05ff22d045eb254f2f81ec0fcb437bd0d45b4cb9adaa1485c4"
+    },
+    "metro/r4c1/buildings/low.glb": {
+      "bytes": 779568,
+      "sha256": "484d88de2f9039f0df1e6088569c5f0ce61f2f5a26cef49b248d7e92edf513e8"
+    },
+    "metro/r4c1/roads/roads.glb": {
+      "bytes": 4521336,
+      "sha256": "dc8504c7972e69a11a4b2e111eac47dd99bebebd42084160ce9530da4e39fd21"
+    },
+    "metro/r4c1/terrain/terrain-low.glb": {
+      "bytes": 825616,
+      "sha256": "b2234e2251a24f81607b70854152505d05d7a12d26a6c846b964d13d81880d39"
+    },
+    "metro/r4c1/terrain/terrain-mid.glb": {
+      "bytes": 1777504,
+      "sha256": "9ca4a442601b69f4c7a60d900ac44c9fbec030d0054fb4c756d3d10767c18cef"
+    },
+    "metro/r4c1/water/water.glb": {
+      "bytes": 47192,
+      "sha256": "e061d4e38a060e81e056cd5dd5124116e31fb49eb762b8c8f858d5af4144af3d"
+    },
+    "metro/r4c2/buildings/low.glb": {
+      "bytes": 417712,
+      "sha256": "29b5830711d2920d5b7febaa6a23d6fa0490872cd3029f30531fb207a17a8c9c"
+    },
+    "metro/r4c2/roads/roads.glb": {
+      "bytes": 5258132,
+      "sha256": "4875219c5bd2c81f5f718b1bbbafe2b92ba5e31cc045382b6840fab4afdfb142"
+    },
+    "metro/r4c2/terrain/terrain-low.glb": {
+      "bytes": 626600,
+      "sha256": "419c28f4160ef728618ed37c8efa23700e9aade1d38f703fed8c3f95eeb9b95e"
+    },
+    "metro/r4c2/terrain/terrain-mid.glb": {
+      "bytes": 1564348,
+      "sha256": "5c55dfb992e619a96763ea22153cf56bdd654356dd5927e400db6d42e769cc7d"
+    },
+    "metro/r4c2/water/water.glb": {
+      "bytes": 21972,
+      "sha256": "2a3b6d08ced1c8d36d874523b052e3e69d1f59ec0a8a6f6d449f96d975bffbae"
+    },
+    "metro/r4c3/buildings/low.glb": {
+      "bytes": 539576,
+      "sha256": "51ed1da4ad55aa627ac1710fb8ad5f9c69671e7784d31dda2a26f5c17d61ef06"
+    },
+    "metro/r4c3/roads/roads.glb": {
+      "bytes": 3748932,
+      "sha256": "16d02f133bd67b60cffb0117bf8d9b194096b1d050d21c8ba1fecba1cbf45836"
+    },
+    "metro/r4c3/terrain/terrain-low.glb": {
+      "bytes": 593340,
+      "sha256": "1a52152bf384b6c7f75531031616f33f14fadde91a6ff3b5fe5c4d28df81f437"
+    },
+    "metro/r4c3/terrain/terrain-mid.glb": {
+      "bytes": 1467680,
+      "sha256": "fa16edf43d5250235333d32047b6e7fcde79b94c913733ac33cf03e240044995"
+    },
+    "metro/r4c3/water/water.glb": {
+      "bytes": 22956,
+      "sha256": "68973989a8e18cddc5d3097b7458b1d958d731705252dd916947507455b5b0f4"
+    },
+    "metro/r5c0/buildings/low.glb": {
+      "bytes": 4623184,
+      "sha256": "88b22f7340664fe75b70198cb1047a12a961366eade17bd966e1fe66255924a8"
+    },
+    "metro/r5c0/buildings/mid.glb": {
+      "bytes": 4580080,
+      "sha256": "e138c803cab4d544fe2cf4678bbfc366995764ddedef2286a46f5cca2199233e"
+    },
+    "metro/r5c0/roads/roads.glb": {
+      "bytes": 2822732,
+      "sha256": "12b8ba74db04ee2db30b2d118a31d8869dca762b01d31a33487fd58a290cf340"
+    },
+    "metro/r5c0/terrain/terrain-low.glb": {
+      "bytes": 571580,
+      "sha256": "c68784cbb39887f3dfc2fb6d6e3224ff1fc639563a24db46f9ed8b8004f2a997"
+    },
+    "metro/r5c0/terrain/terrain-mid.glb": {
+      "bytes": 1449204,
+      "sha256": "bf79603e7a421ba9171779f04c745462a472adce672cee2a33b8d1f693696ea6"
+    },
+    "metro/r5c0/water/water.glb": {
+      "bytes": 18508,
+      "sha256": "159de98f6f9ecdeb6d79f99a0e0f2d5f6f97b77dbd81f4aecfd303cd5bdbe373"
+    },
+    "metro/r5c1/buildings/low.glb": {
+      "bytes": 2773560,
+      "sha256": "d824de8656f0347fb42145cc17ab2a8556f55b4db7167420895f2e0bd71ea187"
+    },
+    "metro/r5c1/roads/roads.glb": {
+      "bytes": 5984140,
+      "sha256": "01ff3a8996b23ff1f015a17d1d72ebeab19731b6dab21ed6be9aa85fa5a86834"
+    },
+    "metro/r5c1/terrain/terrain-low.glb": {
+      "bytes": 710396,
+      "sha256": "cf6df2b1d31099142406f0e44575095936cddba2cdbce1a0a79012c1754eda9a"
+    },
+    "metro/r5c1/terrain/terrain-mid.glb": {
+      "bytes": 1636644,
+      "sha256": "c2b3a5f9b134273a88570ab4585541d044d3111f8aa8f76b1bf5d00bd351c6c8"
+    },
+    "metro/r5c1/water/water.glb": {
+      "bytes": 34620,
+      "sha256": "1c97415423cfe53e21fffe58a50c4a953a23e8ba32f13f43d3a54715d06b61da"
+    },
+    "metro/r5c2/buildings/low.glb": {
+      "bytes": 2551604,
+      "sha256": "2249a969ceb48bd67ef6198b364f37b575ae1832751988e247eaf0bff881f573"
+    },
+    "metro/r5c2/roads/roads.glb": {
+      "bytes": 6766344,
+      "sha256": "be0cb1a427ef37b2032bb4f91c41a1f7d828dcebe2894be018edc299f1802917"
+    },
+    "metro/r5c2/terrain/terrain-low.glb": {
+      "bytes": 591080,
+      "sha256": "75db0d65d11c0a6610df2ec17ed6877aec3d90427f5b545d368962763c548d61"
+    },
+    "metro/r5c2/terrain/terrain-mid.glb": {
+      "bytes": 1494792,
+      "sha256": "947cbe5c88fbc03530c9aadc360d10a9c3868ccf7e35cdbdaa400f03d2d5f94e"
+    },
+    "metro/r5c2/water/water.glb": {
+      "bytes": 20524,
+      "sha256": "4cc92d6a7f9dea3cfd6615e8a347ef049afc3a160f349e8ddd68d22d1c4021a0"
+    },
+    "metro/r5c3/buildings/low.glb": {
+      "bytes": 3895120,
+      "sha256": "6a98f944f36c2e8b1f6808f48d0590611add369c3663dd73c9872c897eb000ee"
+    },
+    "metro/r5c3/buildings/mid.glb": {
+      "bytes": 3287952,
+      "sha256": "780eccf1be3972ba6682340bd5092793161cd3ab96b4c75ea2fe49aa17049cf7"
+    },
+    "metro/r5c3/roads/roads.glb": {
+      "bytes": 5089132,
+      "sha256": "e6ec98f6d16a95925595f97008cc18f08dfd0f1c0202cd23e102c8182f4cc25f"
+    },
+    "metro/r5c3/terrain/terrain-low.glb": {
+      "bytes": 710888,
+      "sha256": "8e69e51bd8a8b87a31f552c5af053f334e6762e5b095660b5e37488387cb0817"
+    },
+    "metro/r5c3/terrain/terrain-mid.glb": {
+      "bytes": 1530384,
+      "sha256": "42c95a3035c62c5b2f48720b3a6e64d7f3f92771e6a9c40ec9fe0943d733153a"
+    },
+    "metro/r5c3/water/water.glb": {
+      "bytes": 37560,
+      "sha256": "a4ad30f5ce62b11c81c877760929adea3a87264b50646c41b3fa1710c59ba7e0"
+    },
+    "metro/r6c0/buildings/low.glb": {
+      "bytes": 236848,
+      "sha256": "e1c61513474ac21bebb1aed95922742f558ca854333cd7b1e6012ff70511cd94"
+    },
+    "metro/r6c0/roads/roads.glb": {
+      "bytes": 3568328,
+      "sha256": "bb46aa63d3d47c38e084ecfe8519de8309d7bf58f55d440082c511a8ecc21ba5"
+    },
+    "metro/r6c0/terrain/terrain-low.glb": {
+      "bytes": 467376,
+      "sha256": "1b17b1e031d06149bf45a9f2ef9faa9c8c88e184048d177a8e30cad41af24154"
+    },
+    "metro/r6c0/terrain/terrain-mid.glb": {
+      "bytes": 1369688,
+      "sha256": "305c03cee0505c128ed72f944bdf7f4e457c8953a133d87628b243bd9f6f4b39"
+    },
+    "metro/r6c0/water/water.glb": {
+      "bytes": 5224,
+      "sha256": "fed56f2cc047f11641c866497c2128514ba7d4750be52532dbbf79086402e2c6"
+    },
+    "metro/r6c1/buildings/low.glb": {
+      "bytes": 3195424,
+      "sha256": "8ced69ee1f933284441d37259af1bd55d60076e90c6ff6c0917618d081f90a1a"
+    },
+    "metro/r6c1/roads/roads.glb": {
+      "bytes": 6443732,
+      "sha256": "735e822f388975b1fd7ef6dd86a3aba945f4605a7c8a04e8d53a640ba61fe7b2"
+    },
+    "metro/r6c1/terrain/terrain-low.glb": {
+      "bytes": 722792,
+      "sha256": "0fbfa1b1b34fcffc5260fb1f18d679d89bdcf214b7961992255980c11d2ee0b5"
+    },
+    "metro/r6c1/terrain/terrain-mid.glb": {
+      "bytes": 1640944,
+      "sha256": "678db1f5a98033d5751fb512c82559f6dc6c58d846c88cc076d9ca707be249ac"
+    },
+    "metro/r6c1/water/water.glb": {
+      "bytes": 35584,
+      "sha256": "0fcab5f5e66eae17cc908740290c12d0e23542d4be6e88108ece5b5eadc2bc3a"
+    },
+    "metro/r6c2/buildings/low.glb": {
+      "bytes": 4872348,
+      "sha256": "936cc6696d08aaa24a5ca2addbada7dfc4535f6aea91989905c807900515c217"
+    },
+    "metro/r6c2/roads/roads.glb": {
+      "bytes": 5918340,
+      "sha256": "1957ed775654e976e7865e3f46cb91aaed43ffc3c84f9718eb35cbe7b0a55a47"
+    },
+    "metro/r6c2/terrain/terrain-low.glb": {
+      "bytes": 659544,
+      "sha256": "960e291ca50d3a4b31e2343c728aa59866d096bd55dc3551ba6bba157346ae74"
+    },
+    "metro/r6c2/terrain/terrain-mid.glb": {
+      "bytes": 1483848,
+      "sha256": "8ec28947d1d8a53e0b675748f7b1dec812d00c683ca359f91c47bfa21d26b592"
+    },
+    "metro/r6c2/water/water.glb": {
+      "bytes": 29340,
+      "sha256": "14db54b9039bbe8195720d264479ea149ef528a10fcab0d890241c6c62c30a7d"
+    },
+    "metro/r6c3/buildings/low.glb": {
+      "bytes": 3715872,
+      "sha256": "ec07df401c7d12f0fe815648b1e726cd4ac29c996ce74411c484cc9052cdf6ef"
+    },
+    "metro/r6c3/buildings/mid.glb": {
+      "bytes": 3423960,
+      "sha256": "9f43a624b278f75de84c533ad80b18decbc47ab22a90ce5b122c69812f94b40d"
+    },
+    "metro/r6c3/roads/roads.glb": {
+      "bytes": 4695916,
+      "sha256": "d6a3726db8c4b6c25ea7f0220e7e172f51d22d6588303f66bda0524bffe13730"
+    },
+    "metro/r6c3/terrain/terrain-low.glb": {
+      "bytes": 527916,
+      "sha256": "e96083d9d2ff087a00c416ce71bca4b159055e385fbb418508d897173f817d5f"
+    },
+    "metro/r6c3/terrain/terrain-mid.glb": {
+      "bytes": 1383372,
+      "sha256": "49ff92e57dbe1e60d1f59e5785a44c7598bf3c571a96bda13d177ed80ac576c9"
+    },
+    "metro/r6c3/water/water.glb": {
+      "bytes": 13916,
+      "sha256": "ad12606baf41785d6e0610637a305402c06392895a687a4b37aa9df094f71fef"
+    },
+    "metro/r7c0/buildings/low.glb": {
+      "bytes": 610116,
+      "sha256": "61a6482fa18377fd48b776a3242dfb16ede29516010dc48a519394b7c51df695"
+    },
+    "metro/r7c0/roads/roads.glb": {
+      "bytes": 3773728,
+      "sha256": "2d8a28689fe347a1869b927fe9c174d5e4b84d2fea8ab4fb58a2b8cd95d630ad"
+    },
+    "metro/r7c0/terrain/terrain-low.glb": {
+      "bytes": 491388,
+      "sha256": "fb84cae91fd222cec52603173663467acbbe6061f520467cb9209fa9959db8af"
+    },
+    "metro/r7c0/terrain/terrain-mid.glb": {
+      "bytes": 1398092,
+      "sha256": "07ae180fc35514b96c5f4558b7436b6244c8b746a6166e4d5a7a1761dbef57c2"
+    },
+    "metro/r7c0/water/water.glb": {
+      "bytes": 7840,
+      "sha256": "2d42cb16d19a6e8924c2fcb4771254849f12b71c4ad103a8f4ecb94dc500385f"
+    },
+    "metro/r7c1/buildings/low.glb": {
+      "bytes": 2747476,
+      "sha256": "3b3894c4ceb7df6306fcb2783f9cab5ff11b2fcdf1b0dfbc050fcb3ed559e09b"
+    },
+    "metro/r7c1/buildings/mid.glb": {
+      "bytes": 2421564,
+      "sha256": "2ba1b870367834e4764966a090ca0846b289158cf0efbf40d132531bb64f0808"
+    },
+    "metro/r7c1/roads/roads.glb": {
+      "bytes": 4882736,
+      "sha256": "0a6106883dfad30c1aad08bd2345d851a6c0339cbad92cb3d80ad63a3fe4e4d8"
+    },
+    "metro/r7c1/terrain/terrain-low.glb": {
+      "bytes": 996488,
+      "sha256": "c3bf802b641df67019f0fe375d7a16cc9d46277638e3c2cf4a71cbbf00a31be7"
+    },
+    "metro/r7c1/terrain/terrain-mid.glb": {
+      "bytes": 1902252,
+      "sha256": "846d31f7eef4c3d06434827b67b4a2ceaf2fe8c156aea3a63325de934c0cfff2"
+    },
+    "metro/r7c1/water/water.glb": {
+      "bytes": 73448,
+      "sha256": "51150987db564d92c0e46ccea2d7c1c32bf3887f272997cb1cf95d85d57fac7b"
+    },
+    "metro/r7c2/buildings/low.glb": {
+      "bytes": 3174208,
+      "sha256": "c4d5ee96c6bab2b1f7a19606c281bcb5e03fefe700c2b6eae0c582b563b34b97"
+    },
+    "metro/r7c2/buildings/mid.glb": {
+      "bytes": 2755704,
+      "sha256": "3e7af547db09fdd04eb006b23ea15a048f3dd57a5672a16aa330f35225afbf21"
+    },
+    "metro/r7c2/roads/roads.glb": {
+      "bytes": 3705132,
+      "sha256": "5af905dad29c95a69cc142ada2b523c87348598d07640a85c43d644f06e5eecb"
+    },
+    "metro/r7c2/terrain/terrain-low.glb": {
+      "bytes": 734256,
+      "sha256": "95e4ea9a2e454bd0f4b66d50b9ed42d8042c551601cf924bb6d1f0ec9e22a394"
+    },
+    "metro/r7c2/terrain/terrain-mid.glb": {
+      "bytes": 1506160,
+      "sha256": "bcb096d49988e235cfd3eb9724cc328eb6cf0d08dc135812db09802770fe932e"
+    },
+    "metro/r7c2/water/water.glb": {
+      "bytes": 41332,
+      "sha256": "c87afc6e498f31b37aacaf53c6a90498da2869460df301f3c5210431e839d5e5"
+    },
+    "metro/r7c3/buildings/low.glb": {
+      "bytes": 138344,
+      "sha256": "f3f54a63c54ec8007b6c3e8a141e2e9a6f979542ace20bec812864b61b3b0e74"
+    },
+    "metro/r7c3/roads/roads.glb": {
+      "bytes": 1787916,
+      "sha256": "092e687dae619ac513895897cec080ead801dbe3999f88d69ec50269f5c632da"
+    },
+    "metro/r7c3/terrain/terrain-low.glb": {
+      "bytes": 448280,
+      "sha256": "b3c1dd18508a11fde94f36b00dcbd35c463832773e69e57e5907eb628330f151"
+    },
+    "metro/r7c3/terrain/terrain-mid.glb": {
+      "bytes": 1351088,
+      "sha256": "14d868750ccddeacf5b7845d7508d4be12e06790d4588c650dc5b3ecab15b9fc"
+    },
+    "metro/r7c3/water/water.glb": {
+      "bytes": 2604,
+      "sha256": "7854f7d8d185acbedbc5ef50850a28333c8aff34707f8a4ccdb101544bef0dd6"
+    },
+    "metro/r8c0/buildings/low.glb": {
+      "bytes": 175572,
+      "sha256": "4549f2e5a05355b7060cf52ac9c22938c965ac20629bc21e403652bee3ee2c47"
+    },
+    "metro/r8c0/roads/roads.glb": {
+      "bytes": 3044920,
+      "sha256": "9c3468f7a2f61f711f22ad37827e81a8be9aa0b7c49549698ee93c2b513185be"
+    },
+    "metro/r8c0/terrain/terrain-low.glb": {
+      "bytes": 447316,
+      "sha256": "4d1edaa274b4ccb180fe7e3547d74d72247fa88276c3f9bd8feabdcb0b687bbb"
+    },
+    "metro/r8c0/terrain/terrain-mid.glb": {
+      "bytes": 1347084,
+      "sha256": "f7859ed7088327bcacbe443e77b7a26cbb2b32775eb459e5e641c528c74108f7"
+    },
+    "metro/r8c0/water/water.glb": {
+      "bytes": 2996,
+      "sha256": "ced28241ad3066d5e749962b91c40af146e50e755d1f8e511c5d407ac67f5c05"
+    },
+    "metro/r8c1/buildings/low.glb": {
+      "bytes": 1193360,
+      "sha256": "47dbf330c9692d38d61398c991dcb01cd89e289fd43434e7cd7854a5e8e168a0"
+    },
+    "metro/r8c1/buildings/mid.glb": {
+      "bytes": 1043016,
+      "sha256": "d58a0fa106e50ce32e5a049c367e815744abc913a44287aa393f0c1336120a6a"
+    },
+    "metro/r8c1/roads/roads.glb": {
+      "bytes": 3702732,
+      "sha256": "a0c20ee97792762ea6d193b36b494680afe9880f50dbefe318a495b76a4ce61b"
+    },
+    "metro/r8c1/terrain/terrain-low.glb": {
+      "bytes": 728396,
+      "sha256": "d3a9eba9e22f9ce6d4ac840f3449d15bf43e64ce18feb0571385cd1254a2a0e9"
+    },
+    "metro/r8c1/terrain/terrain-mid.glb": {
+      "bytes": 1584560,
+      "sha256": "90e1ce61f9978186ec96f4a15ffa86fffe91808e743bffe968b5a1052bb8cdbe"
+    },
+    "metro/r8c1/water/water.glb": {
+      "bytes": 38640,
+      "sha256": "e61cbf0b1bcc76043f4794c1a3a07199c1e759521e1a5679199dbefeb2610d9c"
+    },
+    "metro/r8c2/buildings/low.glb": {
+      "bytes": 1408516,
+      "sha256": "6d595d433828ae27b52a18443adec1476f24803173cc874a510d18e1b56b3ed9"
+    },
+    "metro/r8c2/roads/roads.glb": {
+      "bytes": 3095936,
+      "sha256": "930c05466dfba94fec3685edb6ed757164dd04019aef6bd7b1f4f6277a0c3625"
+    },
+    "metro/r8c2/terrain/terrain-low.glb": {
+      "bytes": 616352,
+      "sha256": "ede0292de71faf6dce865e4e56e03d28c16dc768600a9e16d1baa1ac9b01af8e"
+    },
+    "metro/r8c2/terrain/terrain-mid.glb": {
+      "bytes": 1550616,
+      "sha256": "8c030fcf0652733f2bf64b5e61637b54dd2d7cbc3cdea491df78fecaa66e386d"
+    },
+    "metro/r8c2/water/water.glb": {
+      "bytes": 20672,
+      "sha256": "1405a14bc573042270b41f3873510adcdbb9890a9d54d2fd606a0b8e36d20fad"
+    },
+    "metro/r8c3/buildings/low.glb": {
+      "bytes": 5384,
+      "sha256": "8885d3dccf558a1291d6ef69f3609f6cefd1d9b9ec839eedf3c6c05261f624a5"
+    },
+    "metro/r8c3/roads/roads.glb": {
+      "bytes": 1413112,
+      "sha256": "ac176f46144e5f4aef92393d36d0a70c03fb9a7fbd318ada358edb373471a3d5"
+    },
+    "metro/r8c3/terrain/terrain-low.glb": {
+      "bytes": 520240,
+      "sha256": "42da295e8813b6820aed1f14df1bd6936327dc662c42b0ea21a3b12e91a01f7c"
+    },
+    "metro/r8c3/terrain/terrain-mid.glb": {
+      "bytes": 1449596,
+      "sha256": "e39e18ada0b0e88a425fddea113c637c48426b30427b0c40583649837c02684d"
+    },
+    "metro/r8c3/water/water.glb": {
+      "bytes": 8876,
+      "sha256": "b864c1089d8a9a78f696be03dc2b94f4ce9940b2d472705a2ddf636fde5c5787"
+    },
+    "metro/r9c0/buildings/low.glb": {
+      "bytes": 382248,
+      "sha256": "494daa5de57731461f9ed49896a76852bbd5e5f14b31691a25c3a8f84d5c035d"
+    },
+    "metro/r9c0/roads/roads.glb": {
+      "bytes": 2744932,
+      "sha256": "528a35071d028d23d754429b18a9836d3329e115fdb127b1e3c3a8273c8c042d"
+    },
+    "metro/r9c0/terrain/terrain-low.glb": {
+      "bytes": 508556,
+      "sha256": "bd3da3b0da62b0d8bd75b5e82ebd6d356659b6dfca01e17945658bc338c4d7ef"
+    },
+    "metro/r9c0/terrain/terrain-mid.glb": {
+      "bytes": 1377820,
+      "sha256": "85eea402ade2daeec7a98b54c38dc08e14aa13177c6c92d008640ef3e4d40017"
+    },
+    "metro/r9c0/water/water.glb": {
+      "bytes": 12292,
+      "sha256": "de6f46671d1e071315b4c1f8c3ea5a66bf75ae177dab3e441a24a8c568b5d44a"
+    },
+    "metro/r9c1/buildings/low.glb": {
+      "bytes": 1713868,
+      "sha256": "9f36c0afa076b438d948b81b3f6fdb7d82426a99ef4e3440d9791be99d331d86"
+    },
+    "metro/r9c1/buildings/mid.glb": {
+      "bytes": 1194716,
+      "sha256": "7c7e69a06c52f0d64c7e1fe49024724c983f3062369d5cf615fc69454396ed8c"
+    },
+    "metro/r9c1/roads/roads.glb": {
+      "bytes": 2680136,
+      "sha256": "99baf7c4d2c259f8b0b50f3d0f015dae6e2371433494e73bac2a40fe2bb303e2"
+    },
+    "metro/r9c1/terrain/terrain-low.glb": {
+      "bytes": 592280,
+      "sha256": "dfdb24cb9d0009998e521b0308cfb4fd12ef4778c24898c955bd9719bb7cd81f"
+    },
+    "metro/r9c1/terrain/terrain-mid.glb": {
+      "bytes": 1410868,
+      "sha256": "84f0275a3e17679e22ecad83fc5ae42e3e4008ae3aece34ce7e723177617a9ac"
+    },
+    "metro/r9c1/water/water.glb": {
+      "bytes": 21236,
+      "sha256": "c08addb25e4690923de72e45134927fe45e8bae5c702144de646e8301db3896b"
+    },
+    "metro/r9c2/buildings/low.glb": {
+      "bytes": 1415568,
+      "sha256": "55eeb91d7ce69f46b9fb1d63d206adb8a289b76f18129c8b4a00bbab0930b44b"
+    },
+    "metro/r9c2/roads/roads.glb": {
+      "bytes": 2823932,
+      "sha256": "fece169d6162872078f95327f424ed6efd0f0792318d32a27a77ba3bce80cf96"
+    },
+    "metro/r9c2/terrain/terrain-low.glb": {
+      "bytes": 594744,
+      "sha256": "6f8c381b5e8628510885e92f6341077625290bf912edd7a501439882f05f7bcd"
+    },
+    "metro/r9c2/terrain/terrain-mid.glb": {
+      "bytes": 1407280,
+      "sha256": "42038c43e117ee18cec27c857460a8aba073d89a67f15223ba0c693a954200e5"
+    },
+    "metro/r9c2/water/water.glb": {
+      "bytes": 23424,
+      "sha256": "5147909d7fa4d3001e53c504b29e9c66429aa350811da6af845e01259f8ad3a9"
+    },
+    "metro/r9c3/buildings/low.glb": {
+      "bytes": 12464,
+      "sha256": "f02a0af67b0dd303bd9995b025345f7f3a643db016d4c9eb8d45e2f2ab11b6c7"
+    },
+    "metro/r9c3/roads/roads.glb": {
+      "bytes": 1882132,
+      "sha256": "9dc2fbde1d053e508550a689fba8bf95d5aa6c26536ff94da000fc3c8727036a"
+    },
+    "metro/r9c3/terrain/terrain-low.glb": {
+      "bytes": 485672,
+      "sha256": "d52fde29b02baea8c890c81a939fa087d096cbfa50302f04a0311f017b4c6843"
+    },
+    "metro/r9c3/terrain/terrain-mid.glb": {
+      "bytes": 1399832,
+      "sha256": "8b0fc591bf5e9fd5bdd7e931455f5b2b5e75576eef0c9c34df0f57a7fa965848"
+    },
+    "metro/r9c3/water/water.glb": {
+      "bytes": 5900,
+      "sha256": "9df1c95882b245b4f1e1467b3a3cf1ee78438252ef02123e434defbabcc85a06"
+    }
+  }
+}

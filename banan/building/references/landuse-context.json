@@ -1,0 +1,206 @@
+{
+  "usage": "用途来自地图真实面状要素；仅用于背景风格分类，逐栋外观未测量。主馆建成鸟瞰示住宅浅暖色竖带和深灰屋顶。精模单独核对照片。",
+  "osmSnapshot": "2026-12-30T21:21:26Z",
+  "osmLicense": "ODbL-1.0",
+  "matching": "Building centroid inside smallest typed landuse/amenity polygon",
+  "contextMappings": {
+    "civic": 7,
+    "academic": 36,
+    "commercial": 15,
+    "residential": 223
+  },
+  "contexts": [
+    {
+      "osmId": "way/1240687224",
+      "name": "",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/1240687224"
+    },
+    {
+      "osmId": "way/1333113108",
+      "name": "品行天下",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113108"
+    },
+    {
+      "osmId": "way/1333113135",
+      "name": "大江幼儿园(黄溪街)",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/1333113135"
+    },
+    {
+      "osmId": "way/1333113112",
+      "name": "鱼洞绸厂家属区",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113112"
+    },
+    {
+      "osmId": "way/1222962484",
+      "name": "大江便民菜市场",
+      "style": "commercial",
+      "source": "https://www.openstreetmap.org/way/1222962484"
+    },
+    {
+      "osmId": "way/1333113109",
+      "name": "和达·阳光家园",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113109"
+    },
+    {
+      "osmId": "way/1333113116",
+      "name": "",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113116"
+    },
+    {
+      "osmId": "way/1333113107",
+      "name": "恒泰苑",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113107"
+    },
+    {
+      "osmId": "way/1222962485",
+      "name": "大江厂二组团",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1222962485"
+    },
+    {
+      "osmId": "way/1333113114",
+      "name": "鱼洞万泉街小区",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113114"
+    },
+    {
+      "osmId": "way/1333113111",
+      "name": "重庆市护士学校",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/1333113111"
+    },
+    {
+      "osmId": "way/1333113133",
+      "name": "大江商业广场",
+      "style": "commercial",
+      "source": "https://www.openstreetmap.org/way/1333113133"
+    },
+    {
+      "osmId": "way/1222970270",
+      "name": "华熙文体中心",
+      "style": "civic",
+      "source": "https://www.openstreetmap.org/way/1222970270"
+    },
+    {
+      "osmId": "way/863661963",
+      "name": "大江小学",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/863661963"
+    },
+    {
+      "osmId": "way/1222962472",
+      "name": "巴南区计算机专修学校",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/1222962472"
+    },
+    {
+      "osmId": "way/1222962488",
+      "name": "假日·滨江花园·童话森林B区",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1222962488"
+    },
+    {
+      "osmId": "relation/8769212",
+      "name": "巴南区体育场",
+      "style": "civic",
+      "source": "https://www.openstreetmap.org/relation/8769212"
+    },
+    {
+      "osmId": "way/1222962487",
+      "name": "假日·滨江花园·童话森林A区",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1222962487"
+    },
+    {
+      "osmId": "way/1222962486",
+      "name": "重庆大江医院",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/1222962486"
+    },
+    {
+      "osmId": "way/1333113134",
+      "name": "大江四组团",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113134"
+    },
+    {
+      "osmId": "way/1333113130",
+      "name": "",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113130"
+    },
+    {
+      "osmId": "way/1452657474",
+      "name": "万友·康馨苑",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1452657474"
+    },
+    {
+      "osmId": "way/248442426",
+      "name": "假日·滨江花园·樱花苑",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/248442426"
+    },
+    {
+      "osmId": "way/1222962483",
+      "name": "大江滨江花园西区",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1222962483"
+    },
+    {
+      "osmId": "way/1452657472",
+      "name": "假日·滨江花园·鹭岛纯水岸",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1452657472"
+    },
+    {
+      "osmId": "way/863661954",
+      "name": "重庆市鱼洞中学",
+      "style": "academic",
+      "source": "https://www.openstreetmap.org/way/863661954"
+    },
+    {
+      "osmId": "way/1333113136",
+      "name": "鱼洞港务局",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113136"
+    },
+    {
+      "osmId": "way/1333113113",
+      "name": "优跃城",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113113"
+    },
+    {
+      "osmId": "way/1333113115",
+      "name": "兰苑",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/1333113115"
+    },
+    {
+      "osmId": "way/248442437",
+      "name": "大江厂一组团",
+      "style": "residential",
+      "source": "https://www.openstreetmap.org/way/248442437"
+    },
+    {
+      "osmId": "way/1222970268",
+      "name": "华熙文体中心",
+      "style": "commercial",
+      "source": "https://www.openstreetmap.org/way/1222970268"
+    },
+    {
+      "osmId": "way/1222970267",
+      "name": "巴南区体育中心",
+      "style": "civic",
+      "source": "https://www.openstreetmap.org/way/1222970267"
+    }
+  ]
+}

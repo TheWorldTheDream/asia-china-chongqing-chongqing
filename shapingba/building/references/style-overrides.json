@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "generatedAt": "2026-12-31T14:13:16Z",
+  "summary": {
+    "totalOverrides": 21,
+    "byArchetype": {
+      "industrial_depot": 1,
+      "civic_arena_hub": 2,
+      "jiangnan_heritage": 3,
+      "modern_curtain_tower": 2,
+      "academic_campus": 13
+    }
+  },
+  "overrides": {
+    "584308338": {
+      "osmId": "584308338",
+      "name": "磁器口",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "reference": "ciqikou-station",
+      "heightM": 18,
+      "heightSource": "Station exterior photo proportional estimate",
+      "rationale": "高架地铁站房银灰金属曲面屋顶、分块灰石外墙与底层玻璃、站房楼梯。"
+    },
+    "1197396157": {
+      "osmId": "1197396157",
+      "name": "重庆1949大剧院",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "theater-reference",
+      "heightM": 26,
+      "heightSource": "Architectural design team: main hall height 26 m",
+      "rationale": "高机位剧院平顶圆角椭圆形主厅、周边螺旋坡道与阶梯式广场；红色上部内环，灰白折翼屋面与深色顶环。"
+    },
+    "1295736517": {
+      "osmId": "1295736517",
+      "name": "大雄宝殿",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched",
+      "reference": "baolun-front",
+      "heightM": 12.35,
+      "heightSource": "Approximate photo proportion of main hall",
+      "rationale": "寺院前广场正视大雄宝殿，青灰小瓦重檐、木柱斗拱、三门开敞、石台与七阶左右台阶；上层屋面飞檐及脊饰。"
+    },
+    "1295736518": {
+      "osmId": "1295736518",
+      "name": "药师殿",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched",
+      "reference": "baolun-front",
+      "heightM": 8.5,
+      "heightSource": "Adjacent temple hall; architectural typology estimate rather than measured height",
+      "rationale": "寺院前广场正视大雄宝殿，青灰小瓦重檐、木柱斗拱、三门开敞、石台与七阶左右台阶；上层屋面飞檐及脊饰。"
+    },
+    "1317400942": {
+      "osmId": "1317400942",
+      "name": "文昌阁",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched_hip",
+      "rationale": "Cultural/heritage or lakeside pavilion typology -> Jiangnan whitewashed wall + dark clay-tile roof"
+    },
+    "1465788575": {
+      "osmId": "1465788575",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1465788576": {
+      "osmId": "1465788576",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1465788585": {
+      "osmId": "1465788585",
+      "name": "重庆抗战教育博物馆",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched",
+      "reference": "museum-reference",
+      "heightM": 13.71,
+      "heightSource": "Photo proportions and slope estimate; height unmeasured",
+      "rationale": "两层砖木混合主楼，灰砖或灰色墙面、纵向深色细格窗、墙体竖向窄凸带，双坡屋面及翘角、前方石台与雕饰栏杆、侧面下山阶梯。"
+    },
+    "1465788586": {
+      "osmId": "1465788586",
+      "name": "仁寿桥",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "renshou-heritage-record",
+      "heightM": 3.4,
+      "heightSource": "Low massing estimate for documented stone arch bridge",
+      "rationale": "清宣统二年建单拱石桥，桥长36米，宽4米、拱跨5米。位置由文物名录与OSM确定。文字参考，非独立实景图像。"
+    },
+    "1465800778": {
+      "osmId": "1465800778",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800779": {
+      "osmId": "1465800779",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800780": {
+      "osmId": "1465800780",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800781": {
+      "osmId": "1465800781",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800782": {
+      "osmId": "1465800782",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800783": {
+      "osmId": "1465800783",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800784": {
+      "osmId": "1465800784",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800785": {
+      "osmId": "1465800785",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800786": {
+      "osmId": "1465800786",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800787": {
+      "osmId": "1465800787",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800788": {
+      "osmId": "1465800788",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "1465800789": {
+      "osmId": "1465800789",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    }
+  }
+}

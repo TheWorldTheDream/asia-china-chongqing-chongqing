@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/beibei",
+  "landmarks": [
+    {
+      "id": "swu-central-library",
+      "name": "西南大学中心图书馆",
+      "nameEn": "Southwest University Central Library",
+      "category": "civic",
+      "file": "landmarks/swu-central-library.glb",
+      "lon": 106.42048167,
+      "lat": 29.82309089,
+      "baseAltM": 250.69,
+      "yawDeg": -33.7,
+      "scale": 1,
+      "replacesOsmIds": [
+        350242168
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 64.8,
+      "floors": 15,
+      "description": "竖排馆名旁是错层叠合的白色遮阳框。阅览翼沿弧形展开，与塔楼之间以玻璃顶连接。",
+      "descriptionEn": "White offset sunshades frame the tower beside a curved reading wing and glazed roof.",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_chongqing_beibei_landmarks.py",
+      "focusYawDeg": -8,
+      "focusDistanceM": 189,
+      "focusPitchDeg": 23,
+      "stats": {
+        "vertices": 82830,
+        "triangles": 42686,
+        "primitives": 11,
+        "textures": 19,
+        "bytes": 3177680
+      }
+    },
+    {
+      "id": "swu-hongwen-library",
+      "name": "西南大学弘文图书馆 A 栋",
+      "nameEn": "Hongwen Library A, Southwest University",
+      "category": "civic",
+      "file": "landmarks/swu-hongwen-library.glb",
+      "lon": 106.42581619,
+      "lat": 29.82728692,
+      "baseAltM": 257.38,
+      "yawDeg": 15.78,
+      "scale": 1,
+      "replacesOsmIds": [
+        843421780
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 17.2,
+      "floors": 4,
+      "description": "白色纵向窗墩夹着浅蓝色窗间墙。三开间入口前立有银色弯带与圆球组成的雕塑。",
+      "descriptionEn": "A slender white frame, pale blue spandrels and a silver sculpture mark the three-bay entrance.",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_chongqing_beibei_landmarks.py",
+      "focusYawDeg": 19,
+      "focusDistanceM": 92,
+      "focusPitchDeg": 19,
+      "stats": {
+        "vertices": 80566,
+        "triangles": 41344,
+        "primitives": 12,
+        "textures": 19,
+        "bytes": 3090232
+      }
+    },
+    {
+      "id": "tin-ka-ping-education-college",
+      "name": "西南大学田家炳教育书院",
+      "nameEn": "Tin Ka Ping Education Building, Southwest University",
+      "category": "civic",
+      "file": "landmarks/tin-ka-ping-education-college.glb",
+      "lon": 106.42471393,
+      "lat": 29.82686407,
+      "baseAltM": 252.72,
+      "yawDeg": 34.65,
+      "scale": 1,
+      "replacesOsmIds": [
+        368605817
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 35.6,
+      "floors": 9,
+      "description": "两侧楼翼围合中庭，遮阳盒在浅色墙面上投下层层阴影。青绿色长肋从高门廊上方垂落。",
+      "descriptionEn": "Projecting window hoods, turquoise blades and a tall entrance loggia articulate the recess between the two wings.",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_chongqing_beibei_landmarks.py",
+      "focusYawDeg": 111,
+      "focusDistanceM": 104,
+      "focusPitchDeg": 19,
+      "stats": {
+        "vertices": 110522,
+        "triangles": 55972,
+        "primitives": 12,
+        "textures": 19,
+        "bytes": 4224516
+      }
+    }
+  ]
+}

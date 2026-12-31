@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500113-moonlight-pavilion",
+  "slug": "moonlight-pavilion",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "adcode": "500113",
+  "name": "华熙LIVE展示中心（月光电竞）",
+  "nameEn": "Bloomage LIVE Exhibition Pavilion (Moonlight E-sports)",
+  "category": "commercial_pavilion",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5026218,
+    "lat": 29.3808837,
+    "baseAltM": 204.167,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1442743351
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "华熙LIVE展示中心（月光电竞）",
+    "officialNameEn": "Bloomage LIVE Exhibition Pavilion (Moonlight E-sports)",
+    "architect": "原建筑设计单位未确认",
+    "architecturalHeightM": 11.5,
+    "heightNote": "11.5m由已见鸟瞰中的邻近场馆比例估计。",
+    "floors": "两层，场馆协会参观报道确认原展示中心为圆柱两层、总面积2235㎡",
+    "structuralSystem": "近圆形平屋顶、深色外壁和竖向细金属线条、下层玻璃。",
+    "keyFeaturesVerified": [
+      "直径约39.4m实际圆形轮廓",
+      "暗色圆顶",
+      "连续环形灯带及独立竖肋"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza"
+    ],
+    "referenceSources": [
+      "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "https://www.openstreetmap.org/way/1442743351",
+      "https://www.sohu.com/a/317612024_503564"
+    ],
+    "photoReferences": [
+      {
+        "title": "本色营造 · 体育场南侧圆形建筑夜景",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "鸟瞰显示圆形亭的完整暗屋面、竖向金属肋、两层连续环形灯带，下部玻璃。",
+        "viewHeightEvidence": "高位鸟瞰，实际高度未知。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+      },
+      {
+        "title": "本色营造 · 建成体育中心夜间鸟瞰",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+        "viewHeightEvidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+      }
+    ],
+    "nightLighting": {
+      "signature": "环形青绿及紫色灯带依实际鸟瞰色彩近似。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "场馆协会报道原展示中心2层，圆柱形2235㎡；同一位置现行OSM标注月光电竞，运营变更未另行核实。",
+      "OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。",
+      "照片只读取外观事实，不将照片复制、嵌入或贴图。"
+    ],
+    "coordinateAudit": {
+      "centroidWGS84": [
+        106.5026218,
+        29.3808837
+      ],
+      "baseAltM": 204.167,
+      "altitudeSource": "Copernicus DEM slope-aware height field",
+      "replacesOsmIds": [
+        1442743351
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/moonlight-pavilion.glb",
+    "regionPath": "asia/china/chongqing/chongqing/banan/landmarks/moonlight-pavilion.glb",
+    "sha256": "04fe2f575daa1227d5f1edaccb3335e2a6e1b5a683fb580506b76d5f2af2ac2e",
+    "bytes": 388316,
+    "vertices": 9218,
+    "triangles": 4736,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_secondary",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_chongqing_banan_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500103-raffles-city",
+  "slug": "raffles-city",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/yuzhong",
+  "adcode": "500103",
+  "name": "重庆来福士广场",
+  "nameEn": "Raffles City Chongqing",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5834826,
+    "lat": 29.5677634,
+    "baseAltM": 195.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      661717188,
+      661717190,
+      661717191,
+      748910916,
+      748910917,
+      748910918,
+      748910919,
+      748910920,
+      748910921,
+      1307164454
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "重庆来福士广场",
+    "officialNameEn": "Raffles City Chongqing",
+    "architect": "Safdie Architects / Moshe Safdie",
+    "structuralEngineer": "Arup",
+    "architecturalHeightM": 354.5,
+    "floors": 79,
+    "structuralSystem": "八座带微弯轮廓的钢筋混凝土塔楼，水晶空中长廊支承在四座塔楼上，另两条支廊连接两座更高的北塔。",
+    "keyFeaturesVerified": [
+      "CTBUH记录两座北塔354.5m，四座支承塔约256m，两端塔约228m。开发商文件说明长廊约300m×32.5m×26.5m、位于约250m层，四塔支承并连接两座高塔。",
+      "设计方高位实拍显示八塔扇形平面、银白竖肋和蓝灰幕墙、玻璃椭圆廊体与横向钢肋、地面坡地裙房露台及植被。",
+      "近景 CC0 照片可见密集弧形廊体钢肋、真实竖向立面框架。夜间设计方高位实景显示暖光窗口和竖向灯带。"
+    ],
+    "modelAssumptions": [
+      "采用2026-12-30 OSM的八塔边界、商场外围轮廓与水晶廊交接位置。商场地下外围用于坡地挡土，五层裙房和退台屋顶近似其外部体量，未复刻内部。",
+      "底座采用估计的公开塔楼入口标高195.0m EGM2008。裙房最低侧185.0m由GLO-30过滤地形的外围低点推定（外围约185–231m），因此当地裙房基础下沉至约182.2m，模型相对入口基准为−12.8m并达到实际低侧地面以下2.8m，高塔模型本体高354.5m。四塔统一延伸至250m层长廊，官方高度256m对应屋顶上部构造。",
+      "弧度、楼层分格、裙房各层标高、连桥端点的细部由高位/近景实拍估计，长廊采用四顶中心拟合弧线、公开长宽高，未取得施工测量数据。",
+      "高位照片GPS标高与地形差约98.3m但基准未知，不能作为经验证低空飞行照片。其他设计方高位照片相机AGL未公布。"
+    ],
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush"
+    ],
+    "nightLighting": {
+      "signature": "银白立面框架间的暖竖灯、长廊肋条及两端连廊照明，少量窗部发光，参考设计方实景。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_primary"
+      ]
+    },
+    "referenceSources": [
+      "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2020/jun/CapitaLand-opens-250-metre-high-glass-bottom-Exploration-Deck-at-RCCQ.html",
+      "https://www.skyscrapercenter.com/complex/398",
+      "https://www.arup.com/en-us/projects/raffles-city-chongqing/",
+      "https://www.archdaily.com/943495/raffles-city-chongqing-safdie-architects",
+      "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10868&d=1",
+      "https://www.openstreetmap.org/way/661717188",
+      "https://www.openstreetmap.org/way/661717190",
+      "https://www.openstreetmap.org/way/661717191",
+      "https://www.openstreetmap.org/way/748910916",
+      "https://www.openstreetmap.org/way/748910917",
+      "https://www.openstreetmap.org/way/748910918",
+      "https://www.openstreetmap.org/way/748910919",
+      "https://www.openstreetmap.org/way/748910920",
+      "https://www.openstreetmap.org/way/748910921",
+      "https://www.openstreetmap.org/way/1307164454"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Crystal_sky_bridge_of_Raffles_City_Chongqing%2C_close_view.jpg",
+        "author": "Deepak-nsk",
+        "license": "CC0-1.0",
+        "observation": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。",
+        "cameraView": "有 EXIF 的高位照相视点；经纬度 106.581007,29.566369，GPS altitude 325.588m above sea level，DTM 227.295m。两者名义差98.293m，GPS基准和楼层未确证，不能认证≤100m AGL或航拍。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Raffles_City_Chongqing_from_Yangtze_River.jpg",
+        "author": "Junyi Lou",
+        "license": "CC BY-SA 4.0",
+        "observation": "2019年从长江游船看朝天门，北侧两座超高塔与沿弧排列的六座浅色框玻璃塔、半岛坡地入口和裙房。",
+        "cameraView": "长江游船，镜头离水面高度未知。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "url": "https://www.archdaily.com/943495/raffles-city-chongqing-safdie-architects",
+        "author": "Safdie Architects / ArchDaily project photographer (see credited project page)",
+        "license": "Reference-only (rights retained, no image redistribution)",
+        "observation": "高位斜俯拍，八座塔沿扇形布置；两座354m塔在水晶廊的江岸侧，四座同高支撑塔沿弧形成完整框架，两端塔明显较矮。可见裙房的阶梯、圆弧屋面中庭和植被。",
+        "cameraView": "高位实拍，飞行或邻楼视角及离地高度未公布。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "url": "https://www.archdaily.com/943495/raffles-city-chongqing-safdie-architects",
+        "author": "Safdie Architects / project photographer (see credited project page)",
+        "license": "Reference-only (rights retained, no image redistribution)",
+        "observation": "高位侧视展示水晶廊贯穿四座较矮弧形塔，密集银色外肋；北侧两座高塔外轮廓竖直收束，银色屋面框架围绕深色机房。",
+        "cameraView": "俯视高位实拍，AGL未知。",
+        "cameraHeightAGLM": null
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/raffles-city.glb",
+    "regionPath": "asia/china/chongqing/chongqing/yuzhong/landmarks/raffles-city.glb",
+    "sha256": "63a9bf9534e014fa9d067ee5d9e764cd1bfaefa7f0f28473ff5cfef17687e268",
+    "bytes": 5270224,
+    "vertices": 124125,
+    "triangles": 96368,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_led_accent_primary",
+      "mat_glass_clear_structural",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_yuzhong_raffles.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

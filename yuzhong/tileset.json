@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.859963108,
+        0.515901874,
+        1.860311543,
+        0.51620329,
+        -30.0,
+        663.9200000000001
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.9584247303,
+      -0.2853454685,
+      0.0,
+      0.0,
+      0.1407968192,
+      -0.4729114998,
+      0.8697878874,
+      0.0,
+      -0.2481900322,
+      0.8336262214,
+      0.493425811,
+      0.0,
+      -1584281.644,
+      5321320.5568,
+      3128619.9561,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.859963108,
+            0.515901874,
+            1.860311543,
+            0.51620329,
+            -30.0,
+            663.9200000000001
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859963108,
+            0.515901874,
+            1.860311543,
+            0.51620329,
+            -30.0,
+            663.9200000000001
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859963108,
+            0.515901874,
+            1.860311543,
+            0.51620329,
+            -30.0,
+            663.9200000000001
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859963108,
+            0.515901874,
+            1.860311543,
+            0.51620329,
+            -30.0,
+            663.9200000000001
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.859963108,
+                0.515901874,
+                1.860311543,
+                0.51620329,
+                -30.0,
+                663.9200000000001
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.860185188,
+                0.516007312,
+                1.860280211,
+                0.516102336,
+                -20.0,
+                579.5
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              385.928,
+              195.464,
+              195.0,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/raffles-city.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.860069233,
+                0.515986159,
+                1.860111897,
+                0.516028822,
+                -20.0,
+                286.0
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -403.225,
+              -105.148,
+              192.0,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hongyadong.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.859963108,
+                0.515980276,
+                1.860186122,
+                0.51620329,
+                -20.0,
+                368.0
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -491.785,
+              430.19,
+              156.0,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/qiansimen-bridge.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

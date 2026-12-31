@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-500108-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/chongqing/chongqing/nanan",
+  "adcode": "500108",
+  "name": "重庆市南岸区（南滨路 · 龙门浩） 86 栋开源矢量三维化建筑群",
+  "nameEn": "Nan'an District, Chongqing (Nanbin Road · Longmenhao) 86 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    106.584,
+    29.553,
+    106.599,
+    29.5658
+  ],
+  "buildingCounts": {
+    "lod1Total": 86,
+    "lod2WithLandmarkCutouts": 84,
+    "landmarkCutoutsExcluded": 2,
+    "heightInferenceBreakdown": {
+      "osm": 7,
+      "dsm": 6,
+      "typology": 73
+    },
+    "maxInferredHeightM": 71.1
+  },
+  "sourceLineage": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik 2026-12-30T21:21:26Z. Complete OSM building polygons, surface roads, Yangtze water and channel within the selected representative extent. Sparse source coverage, especially the renovated historic street."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Ground model uses a local terrain filter with halo and the DSM's 168-metre water datum, not a survey DTM or seasonal tide gauge."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric 3D models. Every reference image is linked for visual analysis only."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "316b6436edfed5ae04466889542e8f5b2079a137a9305812f9bbba377228ad26",
+      "bytes": 108632,
+      "vertices": 2135,
+      "triangles": 1109,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "230f5ed61f3b153c73c12679172a599a076c674c800a1a6fe47c5aa10c327de0",
+      "bytes": 297580,
+      "vertices": 7351,
+      "triangles": 3703,
+      "primitives": 10,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T14:35:04Z"
+}

@@ -1,0 +1,206 @@
+{
+  "usage": "开放许可照片及公开可访问的建筑图册仅用于事实与造型观察；原照片不嵌入资产或分发。高位图均不具备可证明≤100m AGL的元数据。",
+  "photos": {
+    "baolun-front": {
+      "title": "File:20250521 Baolun Si.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250521_Baolun_Si.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/20250521_Baolun_Si.jpg/960px-20250521_Baolun_Si.jpg",
+      "observation": "寺院前广场正视大雄宝殿，青灰小瓦重檐、木柱斗拱、三门开敞、石台与七阶左右台阶；上层屋面飞檐及脊饰。",
+      "cameraHeightAGLM": null,
+      "date": "2025-05-21",
+      "cameraLocation": [
+        106.447838,
+        29.584421
+      ],
+      "viewpoint": "ground-level courtyard",
+      "heightEvidence": "Commons EXIF 显示海拔0米，与实测地势冲突；AGL未知。"
+    },
+    "ciqikou-roofs": {
+      "title": "File:Ciqikou image 31.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "TarnishedPath",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ciqikou_image_31.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Ciqikou_image_31.jpg/960px-Ciqikou_image_31.jpg",
+      "observation": "高位照片可见灰瓦连续双坡屋面、穿斗木架与白色填充、现代窗洞及背景高层。",
+      "cameraHeightAGLM": null,
+      "date": "2025-09-11",
+      "viewpoint": "elevated street or platform",
+      "heightEvidence": "拍摄高度、机型与地面高差均无明确证据。"
+    },
+    "ciqikou-street": {
+      "title": "File:Street in the Old Town of Ciqikou.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Willi Weasel",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Street_in_the_Old_Town_of_Ciqikou.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Street_in_the_Old_Town_of_Ciqikou.jpg/960px-Street_in_the_Old_Town_of_Ciqikou.jpg",
+      "observation": "旧街双侧深灰瓦屋檐、木质门扇与栏杆、石板路、窄铺面与街巷高差。",
+      "cameraHeightAGLM": null,
+      "date": "2024-05-20",
+      "viewpoint": "pedestrian street",
+      "heightEvidence": "AGL未知。"
+    },
+    "ciqikou-station": {
+      "title": "File:The Station Building of Ciqikou Station in Chongqing 2024.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Kmchang28",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Station_Building_of_Ciqikou_Station_in_Chongqing_2024.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/The_Station_Building_of_Ciqikou_Station_in_Chongqing_2024.jpg/960px-The_Station_Building_of_Ciqikou_Station_in_Chongqing_2024.jpg",
+      "observation": "高架地铁站房银灰金属曲面屋顶、分块灰石外墙与底层玻璃、站房楼梯。",
+      "cameraHeightAGLM": null,
+      "date": "2024-05-02",
+      "cameraLocation": [
+        106.442619,
+        29.580042
+      ],
+      "viewpoint": "street level facing south",
+      "heightEvidence": "AGL未知。"
+    },
+    "ciqikou-river": {
+      "title": "File:重庆磁器口古镇远眺.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Xiumuzidiao",
+      "license": "CC BY 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87%E8%BF%9C%E7%9C%BA.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%E9%87%8D%E5%BA%86%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87%E8%BF%9C%E7%9C%BA.jpg/960px-%E9%87%8D%E5%BA%86%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87%E8%BF%9C%E7%9C%BA.jpg",
+      "observation": "从江面回望岸线，近岸层级堤坎，与古镇建筑、现代道路高架及山体共同构成背景。",
+      "cameraHeightAGLM": null,
+      "date": "2024-05-02",
+      "viewpoint": "river level",
+      "heightEvidence": "AGL未知。"
+    },
+    "theater-reference": {
+      "title": "设计团队高位实景图册 006, 007, 013",
+      "artistHtml": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+      "license": "Publicly viewable; rights retained by owner; reference only",
+      "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+      "observation": "高机位剧院平顶圆角椭圆形主厅、周边螺旋坡道与阶梯式广场；红色上部内环，灰白折翼屋面与深色顶环。",
+      "cameraHeightAGLM": null,
+      "viewpoint": "elevated aerial/terrace view, camera platform unspecified",
+      "heightEvidence": "图册未给离地高度；不能认定低于100米。"
+    },
+    "museum-reference": {
+      "title": "四川省立教育学院旧址照片",
+      "artistHtml": "李波主编《重庆抗战遗址遗迹图文集》，重庆大学出版社；华龙网刊载",
+      "license": "Publicly viewable; rights retained by owner; reference only",
+      "source": "https://www.cqnews.net/1/detail/1286113481953042432/app/content_1286113481953042432.html",
+      "observation": "两层砖木混合主楼，灰砖或灰色墙面、纵向深色细格窗、墙体竖向窄凸带，双坡屋面及翘角、前方石台与雕饰栏杆、侧面下山阶梯。",
+      "cameraHeightAGLM": null,
+      "viewpoint": "lower terrace looking upward",
+      "heightEvidence": "AGL未知；图文集照片无飞行元数据。"
+    },
+    "renshou-heritage-record": {
+      "title": "仁寿桥历史构造信息",
+      "source": "https://www.sohu.com/a/272669327_563335",
+      "observation": "清宣统二年建单拱石桥，桥长36米，宽4米、拱跨5米。位置由文物名录与OSM确定。文字参考，非独立实景图像。"
+    }
+  },
+  "externalReferencePhotos": {
+    "theater-high": {
+      "title": "设计团队高位实景图册 006, 007, 013",
+      "artistHtml": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+      "license": "Publicly viewable; rights retained by owner; reference only",
+      "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+      "observation": "高机位剧院平顶圆角椭圆形主厅、周边螺旋坡道与阶梯式广场；红色上部内环，灰白折翼屋面与深色顶环。",
+      "cameraHeightAGLM": null,
+      "viewpoint": "elevated aerial/terrace view, camera platform unspecified",
+      "heightEvidence": "图册未给离地高度；不能认定低于100米。"
+    },
+    "theater-night": {
+      "title": "设计团队夜景图册 002, 018, 017, 029",
+      "artistHtml": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+      "license": "Publicly viewable; rights retained by owner; reference only",
+      "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+      "observation": "暖白色 GRC 斜面、发暗红光的椭圆主厅幕墙、暖金色折翼木纹檐底和幕墙黑色结构件；下部入口满深玻璃。",
+      "cameraHeightAGLM": null,
+      "viewpoint": "ground or raised plaza",
+      "heightEvidence": "AGL未知。"
+    },
+    "museum-front": {
+      "title": "四川省立教育学院旧址照片",
+      "artistHtml": "李波主编《重庆抗战遗址遗迹图文集》，重庆大学出版社；华龙网刊载",
+      "license": "Publicly viewable; rights retained by owner; reference only",
+      "source": "https://www.cqnews.net/1/detail/1286113481953042432/app/content_1286113481953042432.html",
+      "observation": "两层砖木混合主楼，灰砖或灰色墙面、纵向深色细格窗、墙体竖向窄凸带，双坡屋面及翘角、前方石台与雕饰栏杆、侧面下山阶梯。",
+      "cameraHeightAGLM": null,
+      "viewpoint": "lower terrace looking upward",
+      "heightEvidence": "AGL未知；图文集照片无飞行元数据。"
+    }
+  },
+  "landmarkViews": {
+    "baolun-temple-main-hall": [
+      "baolun-front"
+    ]
+  },
+  "landmarkExternalViews": {
+    "chongqing-1949-theater": [
+      "theater-high",
+      "theater-night"
+    ],
+    "war-education-museum": [
+      "museum-front"
+    ]
+  },
+  "overrides": {
+    "1295736518": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched",
+      "reference": "baolun-front",
+      "heightM": 8.5,
+      "heightSource": "Adjacent temple hall; architectural typology estimate rather than measured height",
+      "rationale": "相邻寺院药师殿使用同片传统屋面及木构风格；并非独立照片观察。"
+    },
+    "1295736517": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched",
+      "reference": "baolun-front",
+      "heightM": 12.35,
+      "heightSource": "Approximate photo proportion of main hall"
+    },
+    "584308338": {
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "reference": "ciqikou-station",
+      "heightM": 18,
+      "heightSource": "Station exterior photo proportional estimate"
+    },
+    "1197396157": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "theater-reference",
+      "heightM": 26,
+      "heightSource": "Architectural design team: main hall height 26 m"
+    },
+    "1465788585": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "roofShape": "pitched",
+      "reference": "museum-reference",
+      "heightM": 13.71,
+      "heightSource": "Photo proportions and slope estimate; height unmeasured"
+    },
+    "1465788586": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "renshou-heritage-record",
+      "heightM": 3.4,
+      "heightSource": "Low massing estimate for documented stone arch bridge"
+    }
+  }
+}

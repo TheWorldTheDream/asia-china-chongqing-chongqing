@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500113-banan-gymnasium",
+  "slug": "banan-gymnasium",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "adcode": "500113",
+  "name": "巴南区体育馆（旧篮球馆）",
+  "nameEn": "Historic Banan Gymnasium",
+  "category": "sports_hall",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5021257,
+    "lat": 29.3799244,
+    "baseAltM": 205.824,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      630291539
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "巴南区体育馆（旧篮球馆）",
+    "officialNameEn": "Historic Banan Gymnasium",
+    "architect": "本色营造负责景观更新；原建筑设计单位未核实",
+    "architecturalHeightM": 21.66,
+    "heightNote": "屋面约21.66m按实体照片与实际99×76.5米轮廓估算。",
+    "floors": "原有体量保留；准确总层数未知",
+    "structuralSystem": "低层体育大厅、檐口外包深灰弧形竖肋及柱廊、南向雨棚和彩色开放台阶。",
+    "keyFeaturesVerified": [
+      "八九十年代原场馆的更新",
+      "银灰弧形竖向金属肋",
+      "南面挑檐雨棚与圆柱",
+      "彩色台阶与宽梯"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "sports_surface"
+    ],
+    "referenceSources": [
+      "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "https://app.cqrb.cn/dichan/2022-09-09/1275518_pc.html"
+    ],
+    "photoReferences": [
+      {
+        "title": "本色营造 · HI-PARK南向篮球馆出入口",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "旧篮球馆朝篮球公园侧可见厚实弧形纵向银灰肋板，开敞柱廊、长条入口雨棚、彩色台阶护栏和室外篮球场。",
+        "viewHeightEvidence": "地面人视照片，站立视角，具体高度未公布。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-22.jpg"
+      },
+      {
+        "title": "本色营造 · 夜间篮球场及老馆",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "高位近景显示银灰肋板下缘卷曲、体育馆玻璃底层、宽台阶及亮白檐边。",
+        "viewHeightEvidence": "从对侧低层平台拍摄的视角，具体相机高度未公开。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-23.jpg"
+      },
+      {
+        "title": "本色营造 · 建成体育中心夜间鸟瞰",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+        "viewHeightEvidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+      }
+    ],
+    "nightLighting": {
+      "signature": "连续暖白檐边灯、入口照明。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "外观模型，无室内比赛空间；真实历史场馆独立于另外的M空间。",
+      "OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。",
+      "照片只读取外观事实，不将照片复制、嵌入或贴图。"
+    ],
+    "coordinateAudit": {
+      "centroidWGS84": [
+        106.5021257,
+        29.3799244
+      ],
+      "baseAltM": 205.824,
+      "altitudeSource": "Copernicus DEM slope-aware height field",
+      "replacesOsmIds": [
+        630291539
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/banan-gymnasium.glb",
+    "regionPath": "asia/china/chongqing/chongqing/banan/landmarks/banan-gymnasium.glb",
+    "sha256": "48f57e1096e441530197a0ab18bd8ffc6db65d2869747aaf2097239e135bafc4",
+    "bytes": 992568,
+    "vertices": 25295,
+    "triangles": 13160,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "sports_surface",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_chongqing_banan_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

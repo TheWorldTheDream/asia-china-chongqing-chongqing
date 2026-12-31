@@ -1,0 +1,1277 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/chongqing/chongqing/yuzhong",
+  "generatedAt": "2026-12-31T14:12:05Z",
+  "summary": {
+    "totalOverrides": 138,
+    "byArchetype": {
+      "modern_curtain_tower": 37,
+      "commercial_mall": 7,
+      "civic_arena_hub": 2,
+      "industrial_depot": 1,
+      "residential_balcony_tower": 90,
+      "jiangnan_heritage": 1
+    }
+  },
+  "overrides": {
+    "230583760": {
+      "osmId": "230583760",
+      "name": "凯悦解放碑",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "230583762": {
+      "osmId": "230583762",
+      "name": "朝天门广场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "412612144": {
+      "osmId": "412612144",
+      "name": "重庆时代广场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "412612145": {
+      "osmId": "412612145",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612146": {
+      "osmId": "412612146",
+      "name": "扬子岛酒店",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612147": {
+      "osmId": "412612147",
+      "name": "重庆大都会广场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "412612148": {
+      "osmId": "412612148",
+      "name": "半岛国际大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612149": {
+      "osmId": "412612149",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612150": {
+      "osmId": "412612150",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612151": {
+      "osmId": "412612151",
+      "name": "解放碑威斯汀酒店",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612152": {
+      "osmId": "412612152",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612153": {
+      "osmId": "412612153",
+      "name": "重庆百货",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612154": {
+      "osmId": "412612154",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612155": {
+      "osmId": "412612155",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "412612156": {
+      "osmId": "412612156",
+      "name": "重庆国泰艺术中心",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "439938678": {
+      "osmId": "439938678",
+      "name": "金渝大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "464928512": {
+      "osmId": "464928512",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "486221616": {
+      "osmId": "486221616",
+      "name": "海韵大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "486221629": {
+      "osmId": "486221629",
+      "name": "重庆大剧院",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_shell_ptfe_perforated",
+      "roofShape": "curved_canopy",
+      "rationale": "Major arena / museum / rail hub -> wide glazed concourse + white spatial diagrid shell roof"
+    },
+    "584370214": {
+      "osmId": "584370214",
+      "name": "新华路",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "589752618": {
+      "osmId": "589752618",
+      "name": "抗战胜利纪功碑暨人民解放纪念碑",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "661717188": {
+      "osmId": "661717188",
+      "name": "水晶连廊",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "661717190": {
+      "osmId": "661717190",
+      "name": "T2塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "661717191": {
+      "osmId": "661717191",
+      "name": "T3S塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748910914": {
+      "osmId": "748910914",
+      "name": "基良广场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "748910916": {
+      "osmId": "748910916",
+      "name": "T3N塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748910917": {
+      "osmId": "748910917",
+      "name": "T4N塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748910918": {
+      "osmId": "748910918",
+      "name": "T4S塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748910919": {
+      "osmId": "748910919",
+      "name": "T5塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748910920": {
+      "osmId": "748910920",
+      "name": "T1塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748910921": {
+      "osmId": "748910921",
+      "name": "T6塔楼",
+      "reference": "raffles5",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。"
+    },
+    "748940001": {
+      "osmId": "748940001",
+      "name": "庆隆海客瀛洲",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "748940002": {
+      "osmId": "748940002",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "809271248": {
+      "osmId": "809271248",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11151253": {
+      "osmId": "11151253",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809273588": {
+      "osmId": "809273588",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809273591": {
+      "osmId": "809273591",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809273592": {
+      "osmId": "809273592",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713441": {
+      "osmId": "809713441",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713447": {
+      "osmId": "809713447",
+      "name": "重庆国泰广场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "809713449": {
+      "osmId": "809713449",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713452": {
+      "osmId": "809713452",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713453": {
+      "osmId": "809713453",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713456": {
+      "osmId": "809713456",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713457": {
+      "osmId": "809713457",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713458": {
+      "osmId": "809713458",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713460": {
+      "osmId": "809713460",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713461": {
+      "osmId": "809713461",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713462": {
+      "osmId": "809713462",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713463": {
+      "osmId": "809713463",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713464": {
+      "osmId": "809713464",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713465": {
+      "osmId": "809713465",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713466": {
+      "osmId": "809713466",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713467": {
+      "osmId": "809713467",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713468": {
+      "osmId": "809713468",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713470": {
+      "osmId": "809713470",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713471": {
+      "osmId": "809713471",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713472": {
+      "osmId": "809713472",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713473": {
+      "osmId": "809713473",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713474": {
+      "osmId": "809713474",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713475": {
+      "osmId": "809713475",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713476": {
+      "osmId": "809713476",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713477": {
+      "osmId": "809713477",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713478": {
+      "osmId": "809713478",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713479": {
+      "osmId": "809713479",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713480": {
+      "osmId": "809713480",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11154724": {
+      "osmId": "11154724",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713482": {
+      "osmId": "809713482",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713483": {
+      "osmId": "809713483",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713484": {
+      "osmId": "809713484",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713485": {
+      "osmId": "809713485",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713486": {
+      "osmId": "809713486",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713487": {
+      "osmId": "809713487",
+      "name": "地王广场",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "809713497": {
+      "osmId": "809713497",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713509": {
+      "osmId": "809713509",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713518": {
+      "osmId": "809713518",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713519": {
+      "osmId": "809713519",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713520": {
+      "osmId": "809713520",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713521": {
+      "osmId": "809713521",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713522": {
+      "osmId": "809713522",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713523": {
+      "osmId": "809713523",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713524": {
+      "osmId": "809713524",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713525": {
+      "osmId": "809713525",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713526": {
+      "osmId": "809713526",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713527": {
+      "osmId": "809713527",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713528": {
+      "osmId": "809713528",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713529": {
+      "osmId": "809713529",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713530": {
+      "osmId": "809713530",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713531": {
+      "osmId": "809713531",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713534": {
+      "osmId": "809713534",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713535": {
+      "osmId": "809713535",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713537": {
+      "osmId": "809713537",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713538": {
+      "osmId": "809713538",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713539": {
+      "osmId": "809713539",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713540": {
+      "osmId": "809713540",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "809713541": {
+      "osmId": "809713541",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032660": {
+      "osmId": "810032660",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032661": {
+      "osmId": "810032661",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032662": {
+      "osmId": "810032662",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032663": {
+      "osmId": "810032663",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032664": {
+      "osmId": "810032664",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032667": {
+      "osmId": "810032667",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032673": {
+      "osmId": "810032673",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032674": {
+      "osmId": "810032674",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032675": {
+      "osmId": "810032675",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032676": {
+      "osmId": "810032676",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032677": {
+      "osmId": "810032677",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032679": {
+      "osmId": "810032679",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "810032680": {
+      "osmId": "810032680",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11821432": {
+      "osmId": "11821432",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11821433": {
+      "osmId": "11821433",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11821434": {
+      "osmId": "11821434",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11821435": {
+      "osmId": "11821435",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "11821436": {
+      "osmId": "11821436",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "870022295": {
+      "osmId": "870022295",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "870022297": {
+      "osmId": "870022297",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "870022299": {
+      "osmId": "870022299",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "870022300": {
+      "osmId": "870022300",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "923828983": {
+      "osmId": "923828983",
+      "name": "中国人寿大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "923828996": {
+      "osmId": "923828996",
+      "name": "泛华大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "939578294": {
+      "osmId": "939578294",
+      "name": "洪崖洞",
+      "reference": "hongya4",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofShape": "gable",
+      "roofMaterial": "mat_roof_clay_tile_jiangnan",
+      "rationale": "2018年白天高位实景，灰瓦斜屋顶、白墙深木柱、木廊、底层拱券、青色垂直电梯及两层道路清晰可辨。"
+    },
+    "950180120": {
+      "osmId": "950180120",
+      "name": "烟草大厦",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "950181639": {
+      "osmId": "950181639",
+      "name": "时代天骄",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "966988452": {
+      "osmId": "966988452",
+      "name": "东水门",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1128460274": {
+      "osmId": "1128460274",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1128460275": {
+      "osmId": "1128460275",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1128462224": {
+      "osmId": "1128462224",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1128467252": {
+      "osmId": "1128467252",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1128467253": {
+      "osmId": "1128467253",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1179975775": {
+      "osmId": "1179975775",
+      "name": "解放碑时尚文化城",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1278748727": {
+      "osmId": "1278748727",
+      "name": "重庆嘉陵江索道博物馆",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_shell_ptfe_perforated",
+      "roofShape": "curved_canopy",
+      "rationale": "Major arena / museum / rail hub -> wide glazed concourse + white spatial diagrid shell roof"
+    },
+    "1307164454": {
+      "osmId": "1307164454",
+      "name": "重庆来福士广场",
+      "reference": "rafflesAerial",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "stepped_parapet",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "高位斜俯拍，八座塔沿扇形布置；两座354m塔在水晶廊的江岸侧，四座同高支撑塔沿弧形成完整框架，两端塔明显较矮。可见裙房的阶梯、圆弧屋面中庭和植被。"
+    },
+    "1309512032": {
+      "osmId": "1309512032",
+      "name": "大雄宝殿",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1309512033": {
+      "osmId": "1309512033",
+      "name": "复星国际中心",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1314075403": {
+      "osmId": "1314075403",
+      "name": "重庆环球金融中心",
+      "reference": "wfc",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "parapet_penthouse",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "rationale": "2019年长江北岸高位实景，重庆环球金融中心为冷蓝灰玻璃，阳光反射呈银灰，三段深色水平设备带、上部切角玻璃冠，非金色幕墙。"
+    },
+    "1375053754": {
+      "osmId": "1375053754",
+      "name": "国民参政会旧址",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1479510814": {
+      "osmId": "1479510814",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1479516695": {
+      "osmId": "1479516695",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    }
+  }
+}

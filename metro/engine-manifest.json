@@ -1,0 +1,5750 @@
+{
+  "schemaVersion": "theworld.metro-engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing",
+  "buildId": "metro-d0b297838895",
+  "name": "重庆中心城区 · 两江四岸",
+  "nameEn": "Chongqing Urban Core",
+  "wgs84Origin": {
+    "lon": 106.50999999999999,
+    "lat": 29.61,
+    "altM": 0
+  },
+  "bounds": [
+    106.41,
+    29.37,
+    106.61,
+    29.85
+  ],
+  "waterLevelM": 168.0,
+  "ogc3DTileset": "tileset.json",
+  "ogc3DTilesetLow": "tileset-low.json",
+  "coordinateConventions": {
+    "sourceGlb": "Right-handed glTF meters (+X East, +Y Up, -Z North).",
+    "unity": "Left-handed glTFast meters (-X East, +Y Up, -Z North).",
+    "unreal": "Left-handed UE5 centimeters (+X North, +Y East, +Z Up).",
+    "placement": "All positions are relative to the city origin. Apply translation and axis scale on the parent, then rotate its child GLB locally (T S R). Landmark positions already include the district offset.",
+    "verticalDatum": "EGM2008 orthometric",
+    "ecef": "One tangent plane at the city origin. Origin altitude used directly, without a geoid correction or Earth curvature within the scene.",
+    "water": "waterLevelM is a reflection reference. Preserve each GLB's river gradient and individual lake elevations. Per-tile waterElevationRangeM is absolute in the vertical datum."
+  },
+  "loadPolicy": {
+    "selection": "Choose one complete tier. All file paths resolve from this directory.",
+    "low": "Context terrain.low, water and buildings.low across the entire city.",
+    "high": "Context terrain.mid, water, roads and buildings.mid outside district cores, plus all districtLayers buildings.mid and all landmarks.",
+    "streaming": "For native high-tier streaming, a district's buildings.low may stand in while its buildings.mid and landmarks load. Swap them together. Both static tilesets contain complete tiers without temporary district meshes."
+  },
+  "contextTiles": [
+    {
+      "id": "r0c0",
+      "bounds": [
+        106.41,
+        29.802,
+        106.46,
+        29.85
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.826,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c0/terrain/terrain-low.glb",
+          "mid": "r0c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c0/buildings/low.glb",
+          "mid": "r0c0/buildings/mid.glb"
+        },
+        "water": "r0c0/water/water.glb",
+        "roads": "r0c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -23942.709
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2394270.93,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999967352418,
+          1.00214328928,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        174.0,
+        253.1628
+      ]
+    },
+    {
+      "id": "r0c1",
+      "bounds": [
+        106.46,
+        29.802,
+        106.50999999999999,
+        29.85
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.826,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c1/terrain/terrain-low.glb",
+          "mid": "r0c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c1/buildings/low.glb",
+          "mid": "r0c1/buildings/low.glb"
+        },
+        "water": "r0c1/water/water.glb",
+        "roads": "r0c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -23942.709
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2394270.93,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999967352418,
+          1.00214328928,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        173.5,
+        659.5343
+      ]
+    },
+    {
+      "id": "r0c2",
+      "bounds": [
+        106.50999999999999,
+        29.802,
+        106.56,
+        29.85
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.826,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c2/terrain/terrain-low.glb",
+          "mid": "r0c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c2/buildings/low.glb",
+          "mid": "r0c2/buildings/low.glb"
+        },
+        "water": "r0c2/water/water.glb",
+        "roads": "r0c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -23942.709
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2394270.93,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999967352418,
+          1.00214328928,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        299.2895,
+        331.5
+      ]
+    },
+    {
+      "id": "r0c3",
+      "bounds": [
+        106.56,
+        29.802,
+        106.61,
+        29.85
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.826,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c3/terrain/terrain-low.glb",
+          "mid": "r0c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c3/buildings/low.glb",
+          "mid": "r0c3/buildings/low.glb"
+        },
+        "water": "r0c3/water/water.glb",
+        "roads": "r0c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -23942.709
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00214328928,
+          1,
+          0.999967352418
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2394270.93,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999967352418,
+          1.00214328928,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        336.1203,
+        342.2086
+      ]
+    },
+    {
+      "id": "r1c0",
+      "bounds": [
+        106.41,
+        29.754,
+        106.46,
+        29.802
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.778,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c0/terrain/terrain-low.glb",
+          "mid": "r1c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c0/buildings/low.glb",
+          "mid": "r1c0/buildings/low.glb"
+        },
+        "water": "r1c0/water/water.glb",
+        "roads": "r1c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -18622.107
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1862210.72,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999974619954,
+          1.001664978559,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        184.5415,
+        279.9115
+      ]
+    },
+    {
+      "id": "r1c1",
+      "bounds": [
+        106.46,
+        29.754,
+        106.50999999999999,
+        29.802
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.778,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c1/terrain/terrain-low.glb",
+          "mid": "r1c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c1/buildings/low.glb",
+          "mid": "r1c1/buildings/low.glb"
+        },
+        "water": "r1c1/water/water.glb",
+        "roads": "r1c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -18622.107
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1862210.72,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999974619954,
+          1.001664978559,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        173.5,
+        344.3895
+      ]
+    },
+    {
+      "id": "r1c2",
+      "bounds": [
+        106.50999999999999,
+        29.754,
+        106.56,
+        29.802
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.778,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c2/terrain/terrain-low.glb",
+          "mid": "r1c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c2/buildings/low.glb",
+          "mid": "r1c2/buildings/low.glb"
+        },
+        "water": "r1c2/water/water.glb",
+        "roads": "r1c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -18622.107
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1862210.72,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999974619954,
+          1.001664978559,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        173.5,
+        308.6851
+      ]
+    },
+    {
+      "id": "r1c3",
+      "bounds": [
+        106.56,
+        29.754,
+        106.61,
+        29.802
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.778,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c3/terrain/terrain-low.glb",
+          "mid": "r1c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c3/buildings/low.glb",
+          "mid": "r1c3/buildings/low.glb"
+        },
+        "water": "r1c3/water/water.glb",
+        "roads": "r1c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -18622.107
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001664978559,
+          1,
+          0.999974619954
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1862210.72,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999974619954,
+          1.001664978559,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        202.2419,
+        365.0944
+      ]
+    },
+    {
+      "id": "r2c0",
+      "bounds": [
+        106.41,
+        29.706000000000003,
+        106.46,
+        29.754
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.730000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c0/terrain/terrain-low.glb",
+          "mid": "r2c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c0/buildings/low.glb",
+          "mid": "r2c0/buildings/low.glb"
+        },
+        "water": "r2c0/water/water.glb",
+        "roads": "r2c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -13301.505
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1330150.52,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999981880354,
+          1.001187826477,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        194.0,
+        554.9233
+      ]
+    },
+    {
+      "id": "r2c1",
+      "bounds": [
+        106.46,
+        29.706000000000003,
+        106.50999999999999,
+        29.754
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.730000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c1/terrain/terrain-low.glb",
+          "mid": "r2c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c1/buildings/low.glb",
+          "mid": "r2c1/buildings/low.glb"
+        },
+        "water": "r2c1/water/water.glb",
+        "roads": "r2c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -13301.505
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1330150.52,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999981880354,
+          1.001187826477,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        172.3722,
+        357.0
+      ]
+    },
+    {
+      "id": "r2c2",
+      "bounds": [
+        106.50999999999999,
+        29.706000000000003,
+        106.56,
+        29.754
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.730000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c2/terrain/terrain-low.glb",
+          "mid": "r2c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c2/buildings/low.glb",
+          "mid": "r2c2/buildings/low.glb"
+        },
+        "water": "r2c2/water/water.glb",
+        "roads": "r2c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -13301.505
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1330150.52,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999981880354,
+          1.001187826477,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        172.3625,
+        344.1905
+      ]
+    },
+    {
+      "id": "r2c3",
+      "bounds": [
+        106.56,
+        29.706000000000003,
+        106.61,
+        29.754
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.730000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c3/terrain/terrain-low.glb",
+          "mid": "r2c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c3/buildings/low.glb",
+          "mid": "r2c3/buildings/low.glb"
+        },
+        "water": "r2c3/water/water.glb",
+        "roads": "r2c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -13301.505
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.001187826477,
+          1,
+          0.999981880354
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          1330150.52,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999981880354,
+          1.001187826477,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        268.2161,
+        426.7824
+      ]
+    },
+    {
+      "id": "r3c0",
+      "bounds": [
+        106.41,
+        29.658,
+        106.46,
+        29.706000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.682000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c0/terrain/terrain-low.glb",
+          "mid": "r3c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c0/buildings/low.glb",
+          "mid": "r3c0/buildings/low.glb"
+        },
+        "water": "r3c0/water/water.glb",
+        "roads": "r3c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -7980.903
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          798090.31,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999989133598,
+          1.000711830697,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        170.0,
+        535.5
+      ]
+    },
+    {
+      "id": "r3c1",
+      "bounds": [
+        106.46,
+        29.658,
+        106.50999999999999,
+        29.706000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.682000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c1/terrain/terrain-low.glb",
+          "mid": "r3c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c1/buildings/low.glb",
+          "mid": "r3c1/buildings/low.glb"
+        },
+        "water": "r3c1/water/water.glb",
+        "roads": "r3c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -7980.903
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          798090.31,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999989133598,
+          1.000711830697,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        170.0,
+        335.1331
+      ]
+    },
+    {
+      "id": "r3c2",
+      "bounds": [
+        106.50999999999999,
+        29.658,
+        106.56,
+        29.706000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.682000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c2/terrain/terrain-low.glb",
+          "mid": "r3c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c2/buildings/low.glb",
+          "mid": "r3c2/buildings/low.glb"
+        },
+        "water": "r3c2/water/water.glb",
+        "roads": "r3c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -7980.903
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          798090.31,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999989133598,
+          1.000711830697,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        172.0,
+        379.0
+      ]
+    },
+    {
+      "id": "r3c3",
+      "bounds": [
+        106.56,
+        29.658,
+        106.61,
+        29.706000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.682000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c3/terrain/terrain-low.glb",
+          "mid": "r3c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c3/buildings/low.glb",
+          "mid": "r3c3/buildings/low.glb"
+        },
+        "water": "r3c3/water/water.glb",
+        "roads": "r3c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -7980.903
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000711830697,
+          1,
+          0.999989133598
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          798090.31,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999989133598,
+          1.000711830697,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        258.5,
+        407.9598
+      ]
+    },
+    {
+      "id": "r4c0",
+      "bounds": [
+        106.41,
+        29.61,
+        106.46,
+        29.658
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.634,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c0/terrain/terrain-low.glb",
+          "mid": "r4c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c0/buildings/low.glb",
+          "mid": "r4c0/buildings/low.glb"
+        },
+        "water": "r4c0/water/water.glb",
+        "roads": "r4c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -2660.301
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          266030.1,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999996379664,
+          1.00023698889,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.5,
+        511.5
+      ]
+    },
+    {
+      "id": "r4c1",
+      "bounds": [
+        106.46,
+        29.61,
+        106.50999999999999,
+        29.658
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.634,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c1/terrain/terrain-low.glb",
+          "mid": "r4c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c1/buildings/low.glb",
+          "mid": "r4c1/buildings/low.glb"
+        },
+        "water": "r4c1/water/water.glb",
+        "roads": "r4c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -2660.301
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          266030.1,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999996379664,
+          1.00023698889,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.7286,
+        314.0124
+      ]
+    },
+    {
+      "id": "r4c2",
+      "bounds": [
+        106.50999999999999,
+        29.61,
+        106.56,
+        29.658
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.634,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c2/terrain/terrain-low.glb",
+          "mid": "r4c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c2/buildings/low.glb",
+          "mid": "r4c2/buildings/low.glb"
+        },
+        "water": "r4c2/water/water.glb",
+        "roads": "r4c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          -2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          -2660.301
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          266030.1,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999996379664,
+          1.00023698889,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        275.0,
+        419.0
+      ]
+    },
+    {
+      "id": "r4c3",
+      "bounds": [
+        106.56,
+        29.61,
+        106.61,
+        29.658
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.634,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c3/terrain/terrain-low.glb",
+          "mid": "r4c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c3/buildings/low.glb",
+          "mid": "r4c3/buildings/low.glb"
+        },
+        "water": "r4c3/water/water.glb",
+        "roads": "r4c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          -2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          -2660.301
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00023698889,
+          1,
+          0.999996379664
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          266030.1,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999996379664,
+          1.00023698889,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        307.5
+      ]
+    },
+    {
+      "id": "r5c0",
+      "bounds": [
+        106.41,
+        29.562,
+        106.46,
+        29.61
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.586,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c0/terrain/terrain-low.glb",
+          "mid": "r5c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c0/buildings/low.glb",
+          "mid": "r5c0/buildings/mid.glb"
+        },
+        "water": "r5c0/water/water.glb",
+        "roads": "r5c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          2660.301
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          -2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -266030.1,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003618534,
+          0.999763298733,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        566.0289
+      ]
+    },
+    {
+      "id": "r5c1",
+      "bounds": [
+        106.46,
+        29.562,
+        106.50999999999999,
+        29.61
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.586,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c1/terrain/terrain-low.glb",
+          "mid": "r5c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c1/buildings/low.glb",
+          "mid": "r5c1/buildings/low.glb"
+        },
+        "water": "r5c1/water/water.glb",
+        "roads": "r5c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          2660.301
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          -2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -266030.1,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003618534,
+          0.999763298733,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        385.3817
+      ]
+    },
+    {
+      "id": "r5c2",
+      "bounds": [
+        106.50999999999999,
+        29.562,
+        106.56,
+        29.61
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.586,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c2/terrain/terrain-low.glb",
+          "mid": "r5c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c2/buildings/low.glb",
+          "mid": "r5c2/buildings/low.glb"
+        },
+        "water": "r5c2/water/water.glb",
+        "roads": "r5c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          2660.301
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          -2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -266030.1,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003618534,
+          0.999763298733,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        289.8001
+      ]
+    },
+    {
+      "id": "r5c3",
+      "bounds": [
+        106.56,
+        29.562,
+        106.61,
+        29.61
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.586,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c3/terrain/terrain-low.glb",
+          "mid": "r5c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c3/buildings/low.glb",
+          "mid": "r5c3/buildings/mid.glb"
+        },
+        "water": "r5c3/water/water.glb",
+        "roads": "r5c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          2660.301
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          2660.301
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          -2660.301
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999763298733,
+          1,
+          1.000003618534
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -266030.1,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003618534,
+          0.999763298733,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        436.5435
+      ]
+    },
+    {
+      "id": "r6c0",
+      "bounds": [
+        106.41,
+        29.514000000000003,
+        106.46,
+        29.562
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.538000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r6c0/terrain/terrain-low.glb",
+          "mid": "r6c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r6c0/buildings/low.glb",
+          "mid": "r6c0/buildings/low.glb"
+        },
+        "water": "r6c0/water/water.glb",
+        "roads": "r6c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          7980.903
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          -7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -798090.31,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000010850185,
+          0.999290757914,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        252.8711,
+        374.8844
+      ]
+    },
+    {
+      "id": "r6c1",
+      "bounds": [
+        106.46,
+        29.514000000000003,
+        106.50999999999999,
+        29.562
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.538000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r6c1/terrain/terrain-low.glb",
+          "mid": "r6c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r6c1/buildings/low.glb",
+          "mid": "r6c1/buildings/low.glb"
+        },
+        "water": "r6c1/water/water.glb",
+        "roads": "r6c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          7980.903
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          -7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -798090.31,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000010850185,
+          0.999290757914,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        379.4985
+      ]
+    },
+    {
+      "id": "r6c2",
+      "bounds": [
+        106.50999999999999,
+        29.514000000000003,
+        106.56,
+        29.562
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.538000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r6c2/terrain/terrain-low.glb",
+          "mid": "r6c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r6c2/buildings/low.glb",
+          "mid": "r6c2/buildings/low.glb"
+        },
+        "water": "r6c2/water/water.glb",
+        "roads": "r6c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          7980.903
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          -7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -798090.31,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000010850185,
+          0.999290757914,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        358.7807
+      ]
+    },
+    {
+      "id": "r6c3",
+      "bounds": [
+        106.56,
+        29.514000000000003,
+        106.61,
+        29.562
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.538000000000004,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r6c3/terrain/terrain-low.glb",
+          "mid": "r6c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r6c3/buildings/low.glb",
+          "mid": "r6c3/buildings/mid.glb"
+        },
+        "water": "r6c3/water/water.glb",
+        "roads": "r6c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          7980.903
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          7980.903
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          -7980.903
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999290757914,
+          1,
+          1.000010850185
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -798090.31,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000010850185,
+          0.999290757914,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        435.0
+      ]
+    },
+    {
+      "id": "r7c0",
+      "bounds": [
+        106.41,
+        29.466,
+        106.46,
+        29.514000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.490000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r7c0/terrain/terrain-low.glb",
+          "mid": "r7c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r7c0/buildings/low.glb",
+          "mid": "r7c0/buildings/low.glb"
+        },
+        "water": "r7c0/water/water.glb",
+        "roads": "r7c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          13301.505
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          -13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1330150.52,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018074599,
+          0.998819364127,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        283.0,
+        331.1714
+      ]
+    },
+    {
+      "id": "r7c1",
+      "bounds": [
+        106.46,
+        29.466,
+        106.50999999999999,
+        29.514000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.490000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r7c1/terrain/terrain-low.glb",
+          "mid": "r7c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r7c1/buildings/low.glb",
+          "mid": "r7c1/buildings/mid.glb"
+        },
+        "water": "r7c1/water/water.glb",
+        "roads": "r7c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          13301.505
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          -13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1330150.52,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018074599,
+          0.998819364127,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        169.5,
+        335.3546
+      ]
+    },
+    {
+      "id": "r7c2",
+      "bounds": [
+        106.50999999999999,
+        29.466,
+        106.56,
+        29.514000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.490000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r7c2/terrain/terrain-low.glb",
+          "mid": "r7c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r7c2/buildings/low.glb",
+          "mid": "r7c2/buildings/mid.glb"
+        },
+        "water": "r7c2/water/water.glb",
+        "roads": "r7c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          13301.505
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          -13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1330150.52,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018074599,
+          0.998819364127,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        168.0,
+        299.2819
+      ]
+    },
+    {
+      "id": "r7c3",
+      "bounds": [
+        106.56,
+        29.466,
+        106.61,
+        29.514000000000003
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.490000000000002,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r7c3/terrain/terrain-low.glb",
+          "mid": "r7c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r7c3/buildings/low.glb",
+          "mid": "r7c3/buildings/low.glb"
+        },
+        "water": "r7c3/water/water.glb",
+        "roads": "r7c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          13301.505
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          13301.505
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          -13301.505
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998819364127,
+          1,
+          1.000018074599
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1330150.52,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018074599,
+          0.998819364127,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        315.5,
+        389.1221
+      ]
+    },
+    {
+      "id": "r8c0",
+      "bounds": [
+        106.41,
+        29.418,
+        106.46,
+        29.466
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.442,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r8c0/terrain/terrain-low.glb",
+          "mid": "r8c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r8c0/buildings/low.glb",
+          "mid": "r8c0/buildings/low.glb"
+        },
+        "water": "r8c0/water/water.glb",
+        "roads": "r8c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          18622.107
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          -18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1862210.72,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000025291754,
+          0.998349115075,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        266.5657,
+        273.5
+      ]
+    },
+    {
+      "id": "r8c1",
+      "bounds": [
+        106.46,
+        29.418,
+        106.50999999999999,
+        29.466
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.442,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r8c1/terrain/terrain-low.glb",
+          "mid": "r8c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r8c1/buildings/low.glb",
+          "mid": "r8c1/buildings/mid.glb"
+        },
+        "water": "r8c1/water/water.glb",
+        "roads": "r8c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          18622.107
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          -18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1862210.72,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000025291754,
+          0.998349115075,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        170.0,
+        283.0
+      ]
+    },
+    {
+      "id": "r8c2",
+      "bounds": [
+        106.50999999999999,
+        29.418,
+        106.56,
+        29.466
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.442,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r8c2/terrain/terrain-low.glb",
+          "mid": "r8c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r8c2/buildings/low.glb",
+          "mid": "r8c2/buildings/low.glb"
+        },
+        "water": "r8c2/water/water.glb",
+        "roads": "r8c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          18622.107
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          -18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1862210.72,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000025291754,
+          0.998349115075,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        170.5,
+        234.3932
+      ]
+    },
+    {
+      "id": "r8c3",
+      "bounds": [
+        106.56,
+        29.418,
+        106.61,
+        29.466
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.442,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r8c3/terrain/terrain-low.glb",
+          "mid": "r8c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r8c3/buildings/low.glb",
+          "mid": "r8c3/buildings/low.glb"
+        },
+        "water": "r8c3/water/water.glb",
+        "roads": "r8c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          18622.107
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          18622.107
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          -18622.107
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998349115075,
+          1,
+          1.000025291754
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1862210.72,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000025291754,
+          0.998349115075,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        248.7321,
+        273.7352
+      ]
+    },
+    {
+      "id": "r9c0",
+      "bounds": [
+        106.41,
+        29.37,
+        106.46,
+        29.418
+      ],
+      "wgs84Origin": {
+        "lon": 106.435,
+        "lat": 29.394,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r9c0/terrain/terrain-low.glb",
+          "mid": "r9c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r9c0/buildings/low.glb",
+          "mid": "r9c0/buildings/low.glb"
+        },
+        "water": "r9c0/water/water.glb",
+        "roads": "r9c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unity": {
+        "positionM": [
+          7264.604,
+          0.0,
+          23942.709
+        ],
+        "worldEnuPositionM": [
+          -7264.604,
+          0.0,
+          -23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2394270.93,
+          -726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003250163,
+          0.997880008469,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        173.0,
+        439.6191
+      ]
+    },
+    {
+      "id": "r9c1",
+      "bounds": [
+        106.46,
+        29.37,
+        106.50999999999999,
+        29.418
+      ],
+      "wgs84Origin": {
+        "lon": 106.48499999999999,
+        "lat": 29.394,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r9c1/terrain/terrain-low.glb",
+          "mid": "r9c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r9c1/buildings/low.glb",
+          "mid": "r9c1/buildings/mid.glb"
+        },
+        "water": "r9c1/water/water.glb",
+        "roads": "r9c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2421.535,
+          0.0,
+          23942.709
+        ],
+        "worldEnuPositionM": [
+          -2421.535,
+          0.0,
+          -23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2394270.93,
+          -242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003250163,
+          0.997880008469,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        172.0,
+        311.4928
+      ]
+    },
+    {
+      "id": "r9c2",
+      "bounds": [
+        106.50999999999999,
+        29.37,
+        106.56,
+        29.418
+      ],
+      "wgs84Origin": {
+        "lon": 106.535,
+        "lat": 29.394,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r9c2/terrain/terrain-low.glb",
+          "mid": "r9c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r9c2/buildings/low.glb",
+          "mid": "r9c2/buildings/low.glb"
+        },
+        "water": "r9c2/water/water.glb",
+        "roads": "r9c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2421.535,
+          0.0,
+          23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2421.535,
+          0.0,
+          23942.709
+        ],
+        "worldEnuPositionM": [
+          2421.535,
+          0.0,
+          -23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2394270.93,
+          242153.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003250163,
+          0.997880008469,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        171.0,
+        310.1555
+      ]
+    },
+    {
+      "id": "r9c3",
+      "bounds": [
+        106.56,
+        29.37,
+        106.61,
+        29.418
+      ],
+      "wgs84Origin": {
+        "lon": 106.58500000000001,
+        "lat": 29.394,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r9c3/terrain/terrain-low.glb",
+          "mid": "r9c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r9c3/buildings/low.glb",
+          "mid": "r9c3/buildings/low.glb"
+        },
+        "water": "r9c3/water/water.glb",
+        "roads": "r9c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          7264.604,
+          0.0,
+          23942.709
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7264.604,
+          0.0,
+          23942.709
+        ],
+        "worldEnuPositionM": [
+          7264.604,
+          0.0,
+          -23942.709
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997880008469,
+          1,
+          1.00003250163
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2394270.93,
+          726460.38,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003250163,
+          0.997880008469,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        253.9937,
+        272.8342
+      ]
+    }
+  ],
+  "districtLayers": [
+    {
+      "id": "asia/china/chongqing/chongqing/liangjiang",
+      "bounds": [
+        106.563,
+        29.57,
+        106.584,
+        29.583
+      ],
+      "wgs84Origin": {
+        "lon": 106.5735,
+        "lat": 29.5765,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../liangjiang/buildings/mid.glb",
+          "low": "../liangjiang/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          6150.698,
+          0.0,
+          3713.337
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6150.698,
+          0.0,
+          3713.337
+        ],
+        "worldEnuPositionM": [
+          6150.698,
+          0.0,
+          -3713.337
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371333.69,
+          615069.79,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005050372,
+          0.999669683876,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/nanan",
+      "bounds": [
+        106.584,
+        29.553,
+        106.599,
+        29.5658
+      ],
+      "wgs84Origin": {
+        "lon": 106.5915,
+        "lat": 29.5594,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../nanan/buildings/mid.glb",
+          "low": "../nanan/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          7894.203,
+          0.0,
+          5608.801
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7894.203,
+          0.0,
+          5608.801
+        ],
+        "worldEnuPositionM": [
+          7894.203,
+          0.0,
+          -5608.801
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -560880.13,
+          789420.28,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000007626967,
+          0.999501290529,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/yuzhong",
+      "bounds": [
+        106.571,
+        29.559,
+        106.588,
+        29.573
+      ],
+      "wgs84Origin": {
+        "lon": 106.5795,
+        "lat": 29.566,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "districts/yuzhong-mid.glb",
+          "low": "districts/yuzhong-low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          6731.866,
+          0.0,
+          4877.219
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6731.866,
+          0.0,
+          4877.219
+        ],
+        "worldEnuPositionM": [
+          6731.866,
+          0.0,
+          -4877.219
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -487721.86,
+          673186.62,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0000066326,
+          0.999566267181,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/banan",
+      "bounds": [
+        106.5011,
+        29.37835,
+        106.5054,
+        29.4005
+      ],
+      "wgs84Origin": {
+        "lon": 106.50325,
+        "lat": 29.389425,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../banan/buildings/mid.glb",
+          "low": "../banan/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -653.814,
+          0.0,
+          24449.829
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unity": {
+        "positionM": [
+          653.814,
+          0.0,
+          24449.829
+        ],
+        "worldEnuPositionM": [
+          -653.814,
+          0.0,
+          -24449.829
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2444982.92,
+          -65381.43,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003318844,
+          0.997835356297,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/beibei",
+      "bounds": [
+        106.419,
+        29.8216,
+        106.4314,
+        29.845
+      ],
+      "wgs84Origin": {
+        "lon": 106.4252,
+        "lat": 29.8333,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../beibei/buildings/mid.glb",
+          "low": "../beibei/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -8213.845,
+          0.0,
+          -24751.884
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unity": {
+        "positionM": [
+          8213.845,
+          0.0,
+          -24751.884
+        ],
+        "worldEnuPositionM": [
+          -8213.845,
+          0.0,
+          24751.884
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2475188.42,
+          -821384.54,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999966246523,
+          1.00221613402,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/dadukou",
+      "bounds": [
+        106.4855,
+        29.457,
+        106.498,
+        29.477
+      ],
+      "wgs84Origin": {
+        "lon": 106.49175,
+        "lat": 29.467,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../dadukou/buildings/mid.glb",
+          "low": "../dadukou/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -1767.72,
+          0.0,
+          15850.96
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unity": {
+        "positionM": [
+          1767.72,
+          0.0,
+          15850.96
+        ],
+        "worldEnuPositionM": [
+          -1767.72,
+          0.0,
+          -15850.96
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1585096.03,
+          -176772.03,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000021533726,
+          0.998593893754,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/jiulongpo",
+      "bounds": [
+        106.537,
+        29.4821,
+        106.551,
+        29.4905
+      ],
+      "wgs84Origin": {
+        "lon": 106.544,
+        "lat": 29.4863,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../jiulongpo/buildings/mid.glb",
+          "low": "../jiulongpo/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          3293.287,
+          0.0,
+          13711.635
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3293.287,
+          0.0,
+          13711.635
+        ],
+        "worldEnuPositionM": [
+          3293.287,
+          0.0,
+          -13711.635
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1371163.49,
+          329328.71,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018631179,
+          0.998783075073,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/shapingba",
+      "bounds": [
+        106.437,
+        29.575,
+        106.458,
+        29.59
+      ],
+      "wgs84Origin": {
+        "lon": 106.4475,
+        "lat": 29.5825,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../shapingba/buildings/mid.glb",
+          "low": "../shapingba/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -6053.837,
+          0.0,
+          3048.262
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unity": {
+        "positionM": [
+          6053.837,
+          0.0,
+          3048.262
+        ],
+        "worldEnuPositionM": [
+          -6053.837,
+          0.0,
+          -3048.262
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -304826.16,
+          -605383.65,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000004146086,
+          0.999728803812,
+          1
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "chongqing-grand-theatre",
+      "districtId": "asia/china/chongqing/chongqing/liangjiang",
+      "file": "../liangjiang/landmarks/chongqing-grand-theatre.glb",
+      "name": "重庆大剧院",
+      "nameEn": "Chongqing Grand Theatre",
+      "wgs84": {
+        "lon": 106.5775198,
+        "lat": 29.5727303,
+        "baseAltM": 198.978
+      },
+      "threejs": {
+        "positionM": [
+          6540.061,
+          198.978,
+          4131.193
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6540.061,
+          198.978,
+          4131.193
+        ],
+        "worldEnuPositionM": [
+          6540.061,
+          198.978,
+          -4131.193
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -413119.26,
+          654006.13,
+          19897.8
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005050372,
+          0.999669683876,
+          1
+        ]
+      }
+    },
+    {
+      "id": "chongqing-science-museum",
+      "districtId": "asia/china/chongqing/chongqing/liangjiang",
+      "file": "../liangjiang/landmarks/chongqing-science-museum.glb",
+      "name": "重庆科技馆",
+      "nameEn": "Chongqing Science and Technology Museum",
+      "wgs84": {
+        "lon": 106.5738778,
+        "lat": 29.5734612,
+        "baseAltM": 226.985
+      },
+      "threejs": {
+        "positionM": [
+          6187.292,
+          226.985,
+          4050.175
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6187.292,
+          226.985,
+          4050.175
+        ],
+        "worldEnuPositionM": [
+          6187.292,
+          226.985,
+          -4050.175
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -405017.53,
+          618729.21,
+          22698.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005050372,
+          0.999669683876,
+          1
+        ]
+      }
+    },
+    {
+      "id": "chongqing-ifs",
+      "districtId": "asia/china/chongqing/chongqing/liangjiang",
+      "file": "../liangjiang/landmarks/chongqing-ifs.glb",
+      "name": "重庆国金中心 IFS",
+      "nameEn": "Chongqing International Finance Square",
+      "wgs84": {
+        "lon": 106.56922467776195,
+        "lat": 29.578729543574262,
+        "baseAltM": 233.956
+      },
+      "threejs": {
+        "positionM": [
+          5736.584,
+          233.956,
+          3466.201
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -5736.584,
+          233.956,
+          3466.201
+        ],
+        "worldEnuPositionM": [
+          5736.584,
+          233.956,
+          -3466.201
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999669683876,
+          1,
+          1.000005050372
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -346620.11,
+          573658.43,
+          23395.6
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005050372,
+          0.999669683876,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dongshuimen-bridge",
+      "districtId": "asia/china/chongqing/chongqing/nanan",
+      "file": "../nanan/landmarks/dongshuimen-bridge.glb",
+      "name": "东水门长江大桥",
+      "nameEn": "Dongshuimen Yangtze River Bridge",
+      "wgs84": {
+        "lon": 106.5870195,
+        "lat": 29.560615,
+        "baseAltM": 157.79
+      },
+      "threejs": {
+        "positionM": [
+          7460.215,
+          157.79,
+          5474.124
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7460.215,
+          157.79,
+          5474.124
+        ],
+        "worldEnuPositionM": [
+          7460.215,
+          157.79,
+          -5474.124
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -547412.36,
+          746021.54,
+          15779.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000007626967,
+          0.999501290529,
+          1
+        ]
+      }
+    },
+    {
+      "id": "baoen-pagoda",
+      "districtId": "asia/china/chongqing/chongqing/nanan",
+      "file": "../nanan/landmarks/baoen-pagoda.glb",
+      "name": "觉林寺报恩塔",
+      "nameEn": "Juelin Temple Baoen Pagoda",
+      "wgs84": {
+        "lon": 106.5950167,
+        "lat": 29.5638781,
+        "baseAltM": 231.18
+      },
+      "threejs": {
+        "positionM": [
+          8234.835,
+          231.18,
+          5112.422
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -8234.835,
+          231.18,
+          5112.422
+        ],
+        "worldEnuPositionM": [
+          8234.835,
+          231.18,
+          -5112.422
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -511242.24,
+          823483.52,
+          23118.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000007626967,
+          0.999501290529,
+          1
+        ]
+      }
+    },
+    {
+      "id": "yangtze-cableway-south",
+      "districtId": "asia/china/chongqing/chongqing/nanan",
+      "file": "../nanan/landmarks/yangtze-cableway-south.glb",
+      "name": "长江索道南站",
+      "nameEn": "Yangtze River Cableway South Station",
+      "wgs84": {
+        "lon": 106.5898241,
+        "lat": 29.5555702,
+        "baseAltM": 210.4
+      },
+      "threejs": {
+        "positionM": [
+          7731.873,
+          210.4,
+          6033.319
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7731.873,
+          210.4,
+          6033.319
+        ],
+        "worldEnuPositionM": [
+          7731.873,
+          210.4,
+          -6033.319
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999501290529,
+          1,
+          1.000007626967
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -603331.89,
+          773187.28,
+          21040.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000007626967,
+          0.999501290529,
+          1
+        ]
+      }
+    },
+    {
+      "id": "raffles-city",
+      "districtId": "asia/china/chongqing/chongqing/yuzhong",
+      "file": "../yuzhong/landmarks/raffles-city.glb",
+      "name": "重庆来福士广场",
+      "nameEn": "Raffles City Chongqing",
+      "wgs84": {
+        "lon": 106.5834826,
+        "lat": 29.5677634,
+        "baseAltM": 195.0
+      },
+      "threejs": {
+        "positionM": [
+          7117.626,
+          195.0,
+          4681.753
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -7117.626,
+          195.0,
+          4681.753
+        ],
+        "worldEnuPositionM": [
+          7117.626,
+          195.0,
+          -4681.753
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -468175.29,
+          711762.63,
+          19500.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0000066326,
+          0.999566267181,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hongyadong",
+      "districtId": "asia/china/chongqing/chongqing/yuzhong",
+      "file": "../yuzhong/landmarks/hongyadong.glb",
+      "name": "洪崖洞",
+      "nameEn": "Hongyadong",
+      "wgs84": {
+        "lon": 106.5753389,
+        "lat": 29.5650514,
+        "baseAltM": 192.0
+      },
+      "threejs": {
+        "positionM": [
+          6328.816,
+          192.0,
+          4982.367
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6328.816,
+          192.0,
+          4982.367
+        ],
+        "worldEnuPositionM": [
+          6328.816,
+          192.0,
+          -4982.367
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -498236.7,
+          632881.63,
+          19200.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0000066326,
+          0.999566267181,
+          1
+        ]
+      }
+    },
+    {
+      "id": "qiansimen-bridge",
+      "districtId": "asia/china/chongqing/chongqing/yuzhong",
+      "file": "../yuzhong/landmarks/qiansimen-bridge.glb",
+      "name": "千厮门嘉陵江大桥",
+      "nameEn": "Qiansimen Jialing River Bridge",
+      "wgs84": {
+        "lon": 106.574425,
+        "lat": 29.569881,
+        "baseAltM": 156.0
+      },
+      "threejs": {
+        "positionM": [
+          6240.295,
+          156.0,
+          4447.026
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -6240.295,
+          156.0,
+          4447.026
+        ],
+        "worldEnuPositionM": [
+          6240.295,
+          156.0,
+          -4447.026
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999566267181,
+          1,
+          1.0000066326
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -444702.57,
+          624029.47,
+          15600.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.0000066326,
+          0.999566267181,
+          1
+        ]
+      }
+    },
+    {
+      "id": "huaxi-main-arena",
+      "districtId": "asia/china/chongqing/chongqing/banan",
+      "file": "../banan/landmarks/huaxi-main-arena.glb",
+      "name": "华熙文体中心（华熙生物·润百颜中心）",
+      "nameEn": "Bloomage LIVE Yudong Main Arena",
+      "wgs84": {
+        "lon": 106.5042437,
+        "lat": 29.3815535,
+        "baseAltM": 195.421
+      },
+      "threejs": {
+        "positionM": [
+          -557.563,
+          195.421,
+          25322.353
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unity": {
+        "positionM": [
+          557.563,
+          195.421,
+          25322.353
+        ],
+        "worldEnuPositionM": [
+          -557.563,
+          195.421,
+          -25322.353
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2532235.25,
+          -55756.32,
+          19542.1
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003318844,
+          0.997835356297,
+          1
+        ]
+      }
+    },
+    {
+      "id": "banan-stadium",
+      "districtId": "asia/china/chongqing/chongqing/banan",
+      "file": "../banan/landmarks/banan-stadium.glb",
+      "name": "巴南区体育场（HI-ZONE）",
+      "nameEn": "Banan District HI-ZONE Stadium",
+      "wgs84": {
+        "lon": 106.5021904,
+        "lat": 29.382265,
+        "baseAltM": 204.365
+      },
+      "threejs": {
+        "positionM": [
+          -756.449,
+          204.365,
+          25243.486
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unity": {
+        "positionM": [
+          756.449,
+          204.365,
+          25243.486
+        ],
+        "worldEnuPositionM": [
+          -756.449,
+          204.365,
+          -25243.486
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2524348.57,
+          -75644.87,
+          20436.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003318844,
+          0.997835356297,
+          1
+        ]
+      }
+    },
+    {
+      "id": "banan-gymnasium",
+      "districtId": "asia/china/chongqing/chongqing/banan",
+      "file": "../banan/landmarks/banan-gymnasium.glb",
+      "name": "巴南区体育馆（旧篮球馆）",
+      "nameEn": "Historic Banan Gymnasium",
+      "wgs84": {
+        "lon": 106.5021257,
+        "lat": 29.3799244,
+        "baseAltM": 205.824
+      },
+      "threejs": {
+        "positionM": [
+          -762.716,
+          205.824,
+          25502.932
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unity": {
+        "positionM": [
+          762.716,
+          205.824,
+          25502.932
+        ],
+        "worldEnuPositionM": [
+          -762.716,
+          205.824,
+          -25502.932
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2550293.15,
+          -76271.56,
+          20582.4
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003318844,
+          0.997835356297,
+          1
+        ]
+      }
+    },
+    {
+      "id": "yudong-station",
+      "districtId": "asia/china/chongqing/chongqing/banan",
+      "file": "../banan/landmarks/yudong-station.glb",
+      "name": "轨道交通鱼洞站",
+      "nameEn": "Yudong Monorail Station",
+      "wgs84": {
+        "lon": 106.5020117,
+        "lat": 29.3787842,
+        "baseAltM": 204.653
+      },
+      "threejs": {
+        "positionM": [
+          -773.758,
+          204.653,
+          25629.318
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unity": {
+        "positionM": [
+          773.758,
+          204.653,
+          25629.318
+        ],
+        "worldEnuPositionM": [
+          -773.758,
+          204.653,
+          -25629.318
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2562931.8,
+          -77375.78,
+          20465.3
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003318844,
+          0.997835356297,
+          1
+        ]
+      }
+    },
+    {
+      "id": "moonlight-pavilion",
+      "districtId": "asia/china/chongqing/chongqing/banan",
+      "file": "../banan/landmarks/moonlight-pavilion.glb",
+      "name": "华熙LIVE展示中心（月光电竞）",
+      "nameEn": "Bloomage LIVE Exhibition Pavilion (Moonlight E-sports)",
+      "wgs84": {
+        "lon": 106.5026218,
+        "lat": 29.3808837,
+        "baseAltM": 204.167
+      },
+      "threejs": {
+        "positionM": [
+          -714.663,
+          204.167,
+          25396.597
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unity": {
+        "positionM": [
+          714.663,
+          204.167,
+          25396.597
+        ],
+        "worldEnuPositionM": [
+          -714.663,
+          204.167,
+          -25396.597
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.997835356297,
+          1,
+          1.00003318844
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -2539659.71,
+          -71466.27,
+          20416.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00003318844,
+          0.997835356297,
+          1
+        ]
+      }
+    },
+    {
+      "id": "swu-central-library",
+      "districtId": "asia/china/chongqing/chongqing/beibei",
+      "file": "../beibei/landmarks/swu-central-library.glb",
+      "name": "西南大学中心图书馆",
+      "nameEn": "Southwest University Central Library",
+      "wgs84": {
+        "lon": 106.42048167,
+        "lat": 29.82309089,
+        "baseAltM": 250.69
+      },
+      "threejs": {
+        "positionM": [
+          -8670.869,
+          250.69,
+          -23620.246
+        ],
+        "rotationYDeg": -33.7,
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unity": {
+        "positionM": [
+          8670.869,
+          250.69,
+          -23620.246
+        ],
+        "worldEnuPositionM": [
+          -8670.869,
+          250.69,
+          23620.246
+        ],
+        "rotationEulerDeg": [
+          0,
+          33.7,
+          0
+        ],
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2362024.65,
+          -867086.93,
+          25069.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          33.7,
+          0
+        ],
+        "scale": [
+          0.999966246523,
+          1.00221613402,
+          1
+        ]
+      }
+    },
+    {
+      "id": "swu-hongwen-library",
+      "districtId": "asia/china/chongqing/chongqing/beibei",
+      "file": "../beibei/landmarks/swu-hongwen-library.glb",
+      "name": "西南大学弘文图书馆 A 栋",
+      "nameEn": "Hongwen Library A, Southwest University",
+      "wgs84": {
+        "lon": 106.42581619,
+        "lat": 29.82728692,
+        "baseAltM": 257.38
+      },
+      "threejs": {
+        "positionM": [
+          -8154.16,
+          257.38,
+          -24085.359
+        ],
+        "rotationYDeg": 15.78,
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unity": {
+        "positionM": [
+          8154.16,
+          257.38,
+          -24085.359
+        ],
+        "worldEnuPositionM": [
+          -8154.16,
+          257.38,
+          24085.359
+        ],
+        "rotationEulerDeg": [
+          0,
+          -15.78,
+          0
+        ],
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2408535.91,
+          -815416.03,
+          25738.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          -15.78,
+          0
+        ],
+        "scale": [
+          0.999966246523,
+          1.00221613402,
+          1
+        ]
+      }
+    },
+    {
+      "id": "tin-ka-ping-education-college",
+      "districtId": "asia/china/chongqing/chongqing/beibei",
+      "file": "../beibei/landmarks/tin-ka-ping-education-college.glb",
+      "name": "西南大学田家炳教育书院",
+      "nameEn": "Tin Ka Ping Education Building, Southwest University",
+      "wgs84": {
+        "lon": 106.42471393,
+        "lat": 29.82686407,
+        "baseAltM": 252.72
+      },
+      "threejs": {
+        "positionM": [
+          -8260.927,
+          252.72,
+          -24038.488
+        ],
+        "rotationYDeg": 34.65,
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unity": {
+        "positionM": [
+          8260.927,
+          252.72,
+          -24038.488
+        ],
+        "worldEnuPositionM": [
+          -8260.927,
+          252.72,
+          24038.488
+        ],
+        "rotationEulerDeg": [
+          0,
+          -34.65,
+          0
+        ],
+        "scale": [
+          1.00221613402,
+          1,
+          0.999966246523
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          2403848.79,
+          -826092.68,
+          25272.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          -34.65,
+          0
+        ],
+        "scale": [
+          0.999966246523,
+          1.00221613402,
+          1
+        ]
+      }
+    },
+    {
+      "id": "industrial-museum",
+      "districtId": "asia/china/chongqing/chongqing/dadukou",
+      "file": "../dadukou/landmarks/industrial-museum.glb",
+      "name": "重庆工业博物馆主展馆",
+      "nameEn": "Chongqing Industrial Museum Main Hall",
+      "wgs84": {
+        "lon": 106.4882314,
+        "lat": 29.4728358,
+        "baseAltM": 209.25
+      },
+      "threejs": {
+        "positionM": [
+          -2108.537,
+          209.25,
+          15204.086
+        ],
+        "rotationYDeg": -35.72,
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2108.537,
+          209.25,
+          15204.086
+        ],
+        "worldEnuPositionM": [
+          -2108.537,
+          209.25,
+          -15204.086
+        ],
+        "rotationEulerDeg": [
+          0,
+          35.72,
+          0
+        ],
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1520408.6,
+          -210853.67,
+          20925.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          35.72,
+          0
+        ],
+        "scale": [
+          1.000021533726,
+          0.998593893754,
+          1
+        ]
+      }
+    },
+    {
+      "id": "steel-migration-workshop",
+      "districtId": "asia/china/chongqing/chongqing/dadukou",
+      "file": "../dadukou/landmarks/steel-migration-workshop.glb",
+      "name": "钢迁会生产车间旧址与原重钢型钢厂",
+      "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+      "wgs84": {
+        "lon": 106.4886021,
+        "lat": 29.4731476,
+        "baseAltM": 210.22
+      },
+      "threejs": {
+        "positionM": [
+          -2072.63,
+          210.22,
+          15169.524
+        ],
+        "rotationYDeg": -35.72,
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2072.63,
+          210.22,
+          15169.524
+        ],
+        "worldEnuPositionM": [
+          -2072.63,
+          210.22,
+          -15169.524
+        ],
+        "rotationEulerDeg": [
+          0,
+          35.72,
+          0
+        ],
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1516952.42,
+          -207263.02,
+          21022.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          35.72,
+          0
+        ],
+        "scale": [
+          1.000021533726,
+          0.998593893754,
+          1
+        ]
+      }
+    },
+    {
+      "id": "steelworks-gasholder",
+      "districtId": "asia/china/chongqing/chongqing/dadukou",
+      "file": "../dadukou/landmarks/steelworks-gasholder.glb",
+      "name": "原重钢动力厂煤气柜",
+      "nameEn": "Former Chongqing Steel Gas Holder",
+      "wgs84": {
+        "lon": 106.4893031,
+        "lat": 29.475155,
+        "baseAltM": 215.92
+      },
+      "threejs": {
+        "positionM": [
+          -2004.73,
+          215.92,
+          14947.012
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2004.73,
+          215.92,
+          14947.012
+        ],
+        "worldEnuPositionM": [
+          -2004.73,
+          215.92,
+          -14947.012
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1494701.22,
+          -200473.04,
+          21592.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000021533726,
+          0.998593893754,
+          1
+        ]
+      }
+    },
+    {
+      "id": "guo-xuanchang-gallery",
+      "districtId": "asia/china/chongqing/chongqing/dadukou",
+      "file": "../dadukou/landmarks/guo-xuanchang-gallery.glb",
+      "name": "郭选昌雕塑艺术馆",
+      "nameEn": "Guo Xuanchang Sculpture Museum",
+      "wgs84": {
+        "lon": 106.489777,
+        "lat": 29.4585934,
+        "baseAltM": 228.18
+      },
+      "threejs": {
+        "positionM": [
+          -1958.828,
+          228.18,
+          16782.797
+        ],
+        "rotationYDeg": -36.35,
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unity": {
+        "positionM": [
+          1958.828,
+          228.18,
+          16782.797
+        ],
+        "worldEnuPositionM": [
+          -1958.828,
+          228.18,
+          -16782.797
+        ],
+        "rotationEulerDeg": [
+          0,
+          36.35,
+          0
+        ],
+        "scale": [
+          0.998593893754,
+          1,
+          1.000021533726
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1678279.73,
+          -195882.78,
+          22818.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          36.35,
+          0
+        ],
+        "scale": [
+          1.000021533726,
+          0.998593893754,
+          1
+        ]
+      }
+    },
+    {
+      "id": "power-chimney-northeast",
+      "districtId": "asia/china/chongqing/chongqing/jiulongpo",
+      "file": "../jiulongpo/landmarks/power-chimney-northeast.glb",
+      "name": "原重庆发电厂东北烟囱（双子塔）",
+      "nameEn": "Former Chongqing Power Plant Northeast Chimney",
+      "wgs84": {
+        "lon": 106.5397061,
+        "lat": 29.4840918,
+        "baseAltM": 210.4
+      },
+      "threejs": {
+        "positionM": [
+          2877.374,
+          210.4,
+          13956.405
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2877.374,
+          210.4,
+          13956.405
+        ],
+        "worldEnuPositionM": [
+          2877.374,
+          210.4,
+          -13956.405
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1395640.48,
+          287737.4,
+          21040.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018631179,
+          0.998783075073,
+          1
+        ]
+      }
+    },
+    {
+      "id": "power-chimney-southwest",
+      "districtId": "asia/china/chongqing/chongqing/jiulongpo",
+      "file": "../jiulongpo/landmarks/power-chimney-southwest.glb",
+      "name": "原重庆发电厂西南烟囱（双子塔）",
+      "nameEn": "Former Chongqing Power Plant Southwest Chimney",
+      "wgs84": {
+        "lon": 106.5382431,
+        "lat": 29.4828795,
+        "baseAltM": 208.69
+      },
+      "threejs": {
+        "positionM": [
+          2735.666,
+          208.69,
+          14090.783
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2735.666,
+          208.69,
+          14090.783
+        ],
+        "worldEnuPositionM": [
+          2735.666,
+          208.69,
+          -14090.783
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1409078.32,
+          273566.58,
+          20869.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018631179,
+          0.998783075073,
+          1
+        ]
+      }
+    },
+    {
+      "id": "former-power-station",
+      "districtId": "asia/china/chongqing/chongqing/jiulongpo",
+      "file": "../jiulongpo/landmarks/former-power-station.glb",
+      "name": "原重庆发电厂厂房（重庆美术公园工业遗存）",
+      "nameEn": "Former Chongqing Power Station Industrial Halls",
+      "wgs84": {
+        "lon": 106.53895,
+        "lat": 29.48479,
+        "baseAltM": 213.58
+      },
+      "threejs": {
+        "positionM": [
+          2804.137,
+          213.58,
+          13879.012
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2804.137,
+          213.58,
+          13879.012
+        ],
+        "worldEnuPositionM": [
+          2804.137,
+          213.58,
+          -13879.012
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1387901.22,
+          280413.71,
+          21358.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018631179,
+          0.998783075073,
+          1
+        ]
+      }
+    },
+    {
+      "id": "chongqing-museum-contemporary-art",
+      "districtId": "asia/china/chongqing/chongqing/jiulongpo",
+      "file": "../jiulongpo/landmarks/chongqing-museum-contemporary-art.glb",
+      "name": "重庆当代美术馆（四川美术学院黄桷坪陈列馆）",
+      "nameEn": "Chongqing Museum of Contemporary Art, Huangjueping",
+      "wgs84": {
+        "lon": 106.5379575,
+        "lat": 29.4898039,
+        "baseAltM": 238.44
+      },
+      "threejs": {
+        "positionM": [
+          2708.002,
+          238.44,
+          13323.242
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2708.002,
+          238.44,
+          13323.242
+        ],
+        "worldEnuPositionM": [
+          2708.002,
+          238.44,
+          -13323.242
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.998783075073,
+          1,
+          1.000018631179
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -1332324.21,
+          270800.21,
+          23844.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000018631179,
+          0.998783075073,
+          1
+        ]
+      }
+    },
+    {
+      "id": "baolun-temple-main-hall",
+      "districtId": "asia/china/chongqing/chongqing/shapingba",
+      "file": "../shapingba/landmarks/baolun-temple-main-hall.glb",
+      "name": "宝轮寺大雄宝殿",
+      "nameEn": "Baolun Temple Main Hall",
+      "wgs84": {
+        "lon": 106.4476945,
+        "lat": 29.5842547,
+        "baseAltM": 195.754
+      },
+      "threejs": {
+        "positionM": [
+          -6034.997,
+          195.754,
+          2853.76
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unity": {
+        "positionM": [
+          6034.997,
+          195.754,
+          2853.76
+        ],
+        "worldEnuPositionM": [
+          -6034.997,
+          195.754,
+          -2853.76
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -285376.03,
+          -603499.7,
+          19575.4
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000004146086,
+          0.999728803812,
+          1
+        ]
+      }
+    },
+    {
+      "id": "chongqing-1949-theater",
+      "districtId": "asia/china/chongqing/chongqing/shapingba",
+      "file": "../shapingba/landmarks/chongqing-1949-theater.glb",
+      "name": "重庆1949大剧院",
+      "nameEn": "Chongqing 1949 Grand Theater",
+      "wgs84": {
+        "lon": 106.4432024,
+        "lat": 29.5838028,
+        "baseAltM": 188.094
+      },
+      "threejs": {
+        "positionM": [
+          -6470.108,
+          188.094,
+          2903.852
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unity": {
+        "positionM": [
+          6470.108,
+          188.094,
+          2903.852
+        ],
+        "worldEnuPositionM": [
+          -6470.108,
+          188.094,
+          -2903.852
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -290385.16,
+          -647010.8,
+          18809.4
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000004146086,
+          0.999728803812,
+          1
+        ]
+      }
+    },
+    {
+      "id": "war-education-museum",
+      "districtId": "asia/china/chongqing/chongqing/shapingba",
+      "file": "../shapingba/landmarks/war-education-museum.glb",
+      "name": "重庆抗战教育博物馆",
+      "nameEn": "Chongqing War of Resistance Education Museum",
+      "wgs84": {
+        "lon": 106.4479885,
+        "lat": 29.5790001,
+        "baseAltM": 191.203
+      },
+      "threejs": {
+        "positionM": [
+          -6006.52,
+          191.203,
+          3436.211
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unity": {
+        "positionM": [
+          6006.52,
+          191.203,
+          3436.211
+        ],
+        "worldEnuPositionM": [
+          -6006.52,
+          191.203,
+          -3436.211
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999728803812,
+          1,
+          1.000004146086
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -343621.11,
+          -600651.97,
+          19120.3
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000004146086,
+          0.999728803812,
+          1
+        ]
+      }
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik Chongqing, 2026-12-30T21:21:26Z. Whole building footprints and tags, roads, water polygons and Yangtze River centerline. Derived database under ODbL 1.0."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "312dc6fc5582647c8554fd75f07d9787cb3b61d2a1de1444a8ec3a5b086fd813",
+      "notes": "Overture buildings, partition 00466, [106.41,29.37,106.61,29.85]. Only East Asian Buildings within 250 m of district views or 300 m of the Yangtze and Jialing river polygons supplement OSM. Exclude overlaps of at least 20% of the smaller footprint, retain GERS IDs, simplify at 1.5 m. The merged database remains ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Parametric geometry. See each district's building/ directory for photo credits."
+    }
+  ],
+  "streaming": {
+    "radiusM": 7200,
+    "districtRadiusM": 5600,
+    "maxTiles": 10,
+    "maxDistricts": 4
+  },
+  "riverProfiles": "river-profiles.json"
+}

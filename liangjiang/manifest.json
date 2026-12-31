@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-79459b9ae927",
+  "id": "asia/china/chongqing/chongqing/liangjiang",
+  "adcode": "500157",
+  "name": "重庆市两江新区（江北嘴 · 两江交汇）",
+  "nameEn": "Liangjiang New Area, Chongqing (Jiangbeizui · River Confluence)",
+  "description": "江北嘴连续滨江核心片区。重庆大剧院、科技馆与国金中心五塔群，保留坡地高差和两江岸线。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 106.5735,
+    "lat": 29.5765,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.563,
+    29.57,
+    106.584,
+    29.583
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "江北嘴 · 两江交汇天际线",
+      "lon": 106.5846,
+      "lat": 29.5693,
+      "altM": 425,
+      "headingDeg": 308,
+      "pitchDeg": -12,
+      "distanceM": 1650
+    },
+    "drone": {
+      "name": "大剧院 · 低空巡飞",
+      "lon": 106.5792,
+      "lat": 29.5737,
+      "altM": 270,
+      "headingDeg": 295,
+      "pitchDeg": -13,
+      "endLon": 106.5756,
+      "endLat": 29.5748,
+      "endAltM": 278
+    },
+    "drive": {
+      "name": "汇川门路 · 金融城巡驾",
+      "lon": 106.56952797,
+      "lat": 29.576804396173163,
+      "altM": 247.59,
+      "headingDeg": 270.1,
+      "pitchDeg": -3,
+      "endLon": 106.56846727,
+      "endLat": 29.576805846173166,
+      "endAltM": 247.73
+    },
+    "walk": {
+      "name": "金沙门路 · 科技馆广场",
+      "lon": 106.57444,
+      "lat": 29.57335,
+      "altM": 221.66,
+      "headingDeg": 46,
+      "pitchDeg": 1,
+      "endLon": 106.5748,
+      "endLat": 29.57363,
+      "endAltM": 221.07
+    },
+    "cruise": {
+      "name": "长江 · 江北嘴水岸",
+      "lon": 106.5838,
+      "lat": 29.57559,
+      "altM": 168,
+      "headingDeg": 293,
+      "pitchDeg": 8,
+      "endLon": 106.58,
+      "endLat": 29.57968,
+      "endAltM": 168
+    },
+    "rafting": {
+      "name": "长江 · 北向",
+      "lon": 106.5813517,
+      "lat": 29.5778613,
+      "altM": 168,
+      "headingDeg": 329,
+      "pitchDeg": 2,
+      "endLon": 106.57898,
+      "endLat": 29.58107,
+      "endAltM": 168
+    }
+  },
+  "stats": {
+    "buildingsCount": 109,
+    "buildingsMidCount": 105,
+    "landmarkCutouts": 4,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 12,
+      "dsm": 12,
+      "typology": 85
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 28,
+      "financial_gold_tower": 8,
+      "residential_balcony_tower": 46,
+      "jiangnan_heritage": 3,
+      "industrial_depot": 1,
+      "civic_arena_hub": 3,
+      "commercial_mall": 15,
+      "academic_campus": 1
+    },
+    "maxBuildingHeightM": 301.2,
+    "elevationRangeM": [
+      167.744,
+      263.165
+    ],
+    "bytes": {
+      "terrainLow": 322048,
+      "terrainMid": 1154748,
+      "water": 10732,
+      "roads": 710092,
+      "buildingsLow": 249904,
+      "buildingsMid": 589520
+    },
+    "triangles": {
+      "terrainLow": 6652,
+      "terrainMid": 28919,
+      "water": 208,
+      "roads": 7068,
+      "buildingsLow": 2725,
+      "buildingsMid": 7689
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik Chongqing, 2026-12-30T21:21:26Z. WGS84 footprints, roads, water, named river channels and IFS tower parts."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original procedural landmark geometry, open photo observations; photos not packaged."
+    }
+  ],
+  "waterLevelM": 168,
+  "lighting": {
+    "glassGain": 0.13,
+    "facadeGain": 0.56,
+    "roadGain": 0.21
+  },
+  "roadDecks": {
+    "千厮门大桥": {
+      "start": [
+        106.57643,
+        29.56525,
+        232.88
+      ],
+      "end": [
+        106.57319,
+        29.57262,
+        229.68
+      ],
+      "source": "Copernicus两岸接点DSM推算桥面，与渝中共享同一绝对高程线"
+    }
+  }
+}

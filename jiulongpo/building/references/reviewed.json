@@ -1,0 +1,127 @@
+{
+  "usage": "历史Commons照片与政府、学校、照明承建方的公开照片用于建筑外观事实考证。原影像不打包分发，所有模型由原创几何生成。",
+  "photos": {
+    "historic-street": {
+      "title": "File:Grafitti Street, Tuyajie, Jiulongpo, Huangjueping, Chongqing, People's Republic of China.jpg",
+      "discoveryMode": "visualReview",
+      "artistHtml": "Davidmcbride",
+      "license": "CC BY-SA 3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Grafitti_Street%2C_Tuyajie%2C_Jiulongpo%2C_Huangjueping%2C_Chongqing%2C_People%27s_Republic_of_China.jpg",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Grafitti_Street%2C_Tuyajie%2C_Jiulongpo%2C_Huangjueping%2C_Chongqing%2C_People%27s_Republic_of_China.jpg",
+      "observation": "2007年夜间地面全景：连续街沿多层住宅，矩形窗、平檐、沿街小店和玻璃橱窗、暖色招牌，局部有彩绘。仅参考街道尺度与建筑基底，不复刻壁画和商业招牌。",
+      "date": "2007-03-21",
+      "viewpoint": "地面街道全景",
+      "cameraHeightAGLM": null,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "externalReferencePhotos": {
+    "pair-dawn": {
+      "title": "照明工程图册，DJI_20250320064137_0017_D",
+      "source": "https://sdj.alighting.com/Project/show/2641.html",
+      "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540717_DJI_20250320064137_0017_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+      "observation": "双塔为细长锥形混凝土圆筒，顶部较细，共有五层以上环形平台。高段呈蓝白格栅发光，低段红色泛光；厂房屋顶为连续灰色长条屋面及两组方钢架锅炉房。",
+      "viewpoint": "DJI航拍，向长江方向；离地高度未知",
+      "date": "2025-03-20",
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    },
+    "pair-night": {
+      "title": "照明工程图册，DJI_20250319192705_0044_D",
+      "source": "https://sdj.alighting.com/Project/show/2641.html",
+      "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540030_DJI_20250319192705_0044_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+      "observation": "双塔与厂区夜间相互映照，环向平台及顶部为独立发光段，近处锅炉房钢构和楼层轮廓灯可见。",
+      "viewpoint": "DJI 夜间高位，朝厂区；离地高度未知",
+      "date": "2025-03-19",
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    },
+    "factory-front": {
+      "title": "照明工程图册，DJI_20250320063538_0003_D",
+      "source": "https://sdj.alighting.com/Project/show/2641.html",
+      "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540706_DJI_20250320063538_0003_D.jpg",
+      "observation": "低位斜视厂房：横向带窗的矩形机房、两组开放式方钢架和锅炉弯管、高位斜廊、平台横纵杆及独立屋盖。轮廓红色 LED 包绕钢梁及窗檐。",
+      "viewpoint": "DJI斜视，屋顶及侧立面清晰；离地高度未知",
+      "date": "2025-03-20",
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    },
+    "factory-roof": {
+      "title": "照明工程图册，DJI_20250319191906_0018_D",
+      "source": "https://sdj.alighting.com/Project/show/2641.html",
+      "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540687_DJI_20250319191906_0018_D.jpg",
+      "observation": "厂区钢结构近景：独立钢架、多个高位设备管及层间平台，在钢架外沿和班台有明亮连续灯线。",
+      "viewpoint": "DJI高位斜视，离地高度未知",
+      "date": "2025-03-19",
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    },
+    "pair-ground": {
+      "title": "重庆市政府公开报道照片",
+      "source": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+      "imageUrl": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/W020240124423867721190.jpg",
+      "observation": "低角度夜景，细长筒体、环向维护层与上部发光节段；两座原发电厂烟囱改造为双子塔。",
+      "viewpoint": "地面或平台仰拍，离地高度未知",
+      "date": "2024-01-24",
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    },
+    "museum-front": {
+      "title": "九龙坡区政府历史建筑报道照片",
+      "source": "https://www.cqjlp.gov.cn/zwxx/qxdt/202605/t20260519_15687510_jinglao.html",
+      "imageUrl": "https://imgcdnlc.cqliving.com/prod/res/33/202605/1779182963357_63.png?image_process=resize,w_1440",
+      "observation": "红褐色面砖、方形高耸中庭体量、低展厅平檐、深凹狭长窗及凹入玻璃门厅。门厅前有宽灰石阶梯，分段水平砖饰及深色顶收边。",
+      "viewpoint": "地面入口正视",
+      "date": "2026-05-19",
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    },
+    "museum-atrium": {
+      "title": "四川美术学院当代美术馆官网横幅",
+      "source": "https://www.scfai.edu.cn/museum/zqddmsg/gywm.htm",
+      "imageUrl": "https://www.scfai.edu.cn/museum/images/cqddmsg_banner2.png",
+      "observation": "通高中庭的内部照片有开敞上部采光。外部天窗形式未给出，模型采用低矮平顶天窗近似。",
+      "viewpoint": "馆内仰视，离地高度未知",
+      "date": null,
+      "artistHtml": "原发布方及其摄影者",
+      "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+    }
+  },
+  "landmarkViews": {},
+  "landmarkExternalViews": {
+    "power-chimney-northeast": [
+      "pair-dawn",
+      "pair-night",
+      "pair-ground"
+    ],
+    "power-chimney-southwest": [
+      "pair-dawn",
+      "pair-night",
+      "pair-ground"
+    ],
+    "former-power-station": [
+      "factory-front",
+      "factory-roof",
+      "pair-dawn"
+    ],
+    "chongqing-museum-contemporary-art": [
+      "museum-front",
+      "museum-atrium"
+    ]
+  },
+  "overrides": {}
+}

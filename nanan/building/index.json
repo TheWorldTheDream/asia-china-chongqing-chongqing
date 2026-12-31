@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/chongqing/chongqing/nanan",
+  "adcode": "500108",
+  "name": "重庆市南岸区（南滨路 · 龙门浩）",
+  "nameEn": "Nan'an District, Chongqing (Nanbin Road · Longmenhao)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 86
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-500108-dongshuimen-bridge",
+      "slug": "dongshuimen-bridge",
+      "tier": "LoD3-Hero",
+      "name": "东水门长江大桥",
+      "nameEn": "Dongshuimen Yangtze River Bridge",
+      "lon": 106.5870195,
+      "lat": 29.560615,
+      "heightM": 172.61,
+      "triangles": 36868,
+      "bytes": 2667732,
+      "sha256": "5f935a0e5a2211829c59564c61e2af38cd3c72de29d94646f40b93c1df15259f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/dongshuimen-bridge.json",
+      "glbFile": "landmarks/dongshuimen-bridge.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500108-baoen-pagoda",
+      "slug": "baoen-pagoda",
+      "tier": "LoD3-Hero",
+      "name": "觉林寺报恩塔",
+      "nameEn": "Juelin Temple Baoen Pagoda",
+      "lon": 106.5950167,
+      "lat": 29.5638781,
+      "heightM": 45,
+      "triangles": 36604,
+      "bytes": 2231440,
+      "sha256": "122409bb8dd178ff8794a2918881ccf86e626e05b6aa3d24f3802a4bce5e8355",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/baoen-pagoda.json",
+      "glbFile": "landmarks/baoen-pagoda.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500108-yangtze-cableway-south",
+      "slug": "yangtze-cableway-south",
+      "tier": "LoD3-Hero",
+      "name": "长江索道南站",
+      "nameEn": "Yangtze River Cableway South Station",
+      "lon": 106.5898241,
+      "lat": 29.5555702,
+      "heightM": 56.6,
+      "triangles": 27238,
+      "bytes": 1993988,
+      "sha256": "9030d4ce425db7d6b2509a8903546c7539448a6c398b87fc707460d03ca69d87",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/yangtze-cableway-south.json",
+      "glbFile": "landmarks/yangtze-cableway-south.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-500108-osm-dsm-urban-buildings",
+      "buildingsCount": 86,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-e22291d76124",
+  "id": "asia/china/chongqing/chongqing/beibei",
+  "adcode": "500109",
+  "name": "重庆市北碚区（西南大学北区 · 嘉陵江岸）",
+  "nameEn": "Beibei, Chongqing (Southwest University · Jialing River)",
+  "description": "从西南大学中心图书馆，经弘文楼、田家炳教育书院和文星湾，沿山坡到嘉陵江。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 106.4252,
+    "lat": 29.8333,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.419,
+    29.8216,
+    106.4314,
+    29.845
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "俯瞰西南大学中心图书馆与北区校园",
+      "lon": 106.41978,
+      "lat": 29.82166,
+      "altM": 372,
+      "headingDeg": 25,
+      "pitchDeg": -25,
+      "distanceM": 308
+    },
+    "drone": {
+      "name": "北区林荫坡道 · 飞向中心图书馆",
+      "lon": 106.4248,
+      "lat": 29.82675,
+      "altM": 340,
+      "headingDeg": 226,
+      "pitchDeg": -8,
+      "endLon": 106.42156,
+      "endLat": 29.824,
+      "endAltM": 314
+    },
+    "walk": {
+      "name": "田家炳教育书院前的校园路",
+      "lon": 106.425235,
+      "lat": 29.82676,
+      "altM": 254.1,
+      "headingDeg": 329,
+      "pitchDeg": 7,
+      "endLon": 106.425025,
+      "endLat": 29.827065,
+      "endAltM": 253.25
+    },
+    "drive": {
+      "name": "协和路 · 沿山前行",
+      "lon": 106.419121,
+      "lat": 29.840928,
+      "altM": 224.8,
+      "headingDeg": 38,
+      "pitchDeg": -6,
+      "endLon": 106.420119,
+      "endLat": 29.842031,
+      "endAltM": 224.8
+    },
+    "cruise": {
+      "name": "嘉陵江 · 沿北碚江岸向东南",
+      "lon": 106.426679,
+      "lat": 29.8437595,
+      "altM": 174.0,
+      "headingDeg": 210,
+      "pitchDeg": -4,
+      "endLon": 106.4298297,
+      "endLat": 29.8406136,
+      "endAltM": 174.0
+    },
+    "rafting": {
+      "name": "嘉陵江 · 沿北碚江岸向东南",
+      "lon": 106.426679,
+      "lat": 29.8437595,
+      "altM": 174.0,
+      "headingDeg": 139,
+      "pitchDeg": 2,
+      "endLon": 106.4298297,
+      "endLat": 29.8406136,
+      "endAltM": 174.0
+    }
+  },
+  "stats": {
+    "buildingsCount": 284,
+    "buildingsMidCount": 281,
+    "landmarkCutouts": 3,
+    "landmarksCount": 3,
+    "heightSources": {
+      "osm": 61,
+      "dsm": 30,
+      "typology": 190,
+      "reference": 3
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 164,
+      "modern_curtain_tower": 30,
+      "academic_campus": 78,
+      "jiangnan_heritage": 6,
+      "commercial_mall": 1,
+      "civic_arena_hub": 1,
+      "tech_headquarters": 1
+    },
+    "maxBuildingHeightM": 83.6,
+    "elevationRangeM": [
+      174.0,
+      280.436
+    ],
+    "bytes": {
+      "terrainLow": 276472,
+      "terrainMid": 1242752,
+      "water": 2220,
+      "roads": 525300,
+      "buildingsLow": 531668,
+      "buildingsMid": 1383348
+    },
+    "triangles": {
+      "terrainLow": 6704,
+      "terrainMid": 33484,
+      "water": 22,
+      "roads": 5220,
+      "buildingsLow": 5726,
+      "buildingsMid": 18486
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik 2026-12-30T21:21:26Z. Jialing banks, channels, roads and building outlines in WGS84."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/theworld-3d/theworld",
+      "notes": "Parametric SWU landmarks. University and Commons photographs were used for visual comparison only."
+    }
+  ],
+  "waterLevelM": 174.0,
+  "lighting": {
+    "glassGain": 0.055,
+    "facadeGain": 0.5,
+    "roadGain": 0.22
+  },
+  "maxShipOffsetM": 12,
+  "roadDecks": {
+    "102262180": {
+      "altM": 218.5,
+      "source": "Estimate from GLO-30 approach samples 218.4 and 217.3 m near 106.423 E, 29.843 N."
+    },
+    "182503540": {
+      "altM": 218.5,
+      "source": "Estimate from GLO-30 approach samples 218.4 and 217.3 m near 106.423 E, 29.843 N."
+    }
+  }
+}

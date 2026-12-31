@@ -1,0 +1,161 @@
+{
+  "usage": "照片仅用于目视核对和参数估计，所有提交几何独立生成。航拍高度没有公开数据，地面照片和设计剖面另作佐证。未使用 Mapillary 私有凭据。",
+  "photos": {
+    "arena-government": {
+      "title": "重庆市巴南区政府 · 华熙LIVE",
+      "descriptionUrl": "https://www.cqbn.gov.cn/zjbn/yybn/ajjq/202509/t20250904_14967169.html",
+      "artistHtml": "重庆市巴南区人民政府",
+      "license": "Public project photography, observation only; images not distributed",
+      "discoveryMode": "architectProjectPhotoReview",
+      "observation": "夜景正面显示中央暗色圆角屋盖、深浅银铝板包覆、红紫色动态灯带、大型外部屏幕及台阶。",
+      "viewHeightEvidence": "高位鸟瞰/宣传影像，具体机位高度与拍摄方式未公开。",
+      "imageUrl": "https://www.cqbn.gov.cn/zjbn/yybn/ajjq/202509/W020260615595887180373.png"
+    },
+    "campus-aerial": {
+      "title": "本色营造 · 建成体育中心夜间鸟瞰",
+      "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+      "license": "Public project photography, observation only; images not distributed",
+      "discoveryMode": "architectProjectPhotoReview",
+      "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+      "viewHeightEvidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+      "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+    },
+    "stadium-se": {
+      "title": "UD都市建筑 · 体育场东南鸟瞰",
+      "descriptionUrl": "https://www.archdaily.com/zh/940100/zhong-qing-ba-nan-ti-yu-chang-wai-li-mian-gai-zao-du-shi-jia-gou",
+      "artistHtml": "金伟琦 Jin Weiqi",
+      "license": "Public project photography, observation only; images not distributed",
+      "discoveryMode": "architectProjectPhotoReview",
+      "observation": "东南侧架空银灰穿孔铝板围护，层叠弧形轮廓，下层玻璃商铺与红黄蓝色外凸体盒，彩色座椅区。设计发布还提供平面及剖面。",
+      "viewHeightEvidence": "项目原图标示小鸟瞰，未标具体机位高度；仅凭照片不能确认低于100米。"
+    },
+    "gym-south": {
+      "title": "本色营造 · HI-PARK南向篮球馆出入口",
+      "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+      "license": "Public project photography, observation only; images not distributed",
+      "discoveryMode": "architectProjectPhotoReview",
+      "observation": "旧篮球馆朝篮球公园侧可见厚实弧形纵向银灰肋板，开敞柱廊、长条入口雨棚、彩色台阶护栏和室外篮球场。",
+      "viewHeightEvidence": "地面人视照片，站立视角，具体高度未公布。",
+      "imageUrl": "https://i.mooool.com/img/2021/12/a-22.jpg"
+    },
+    "gym-night": {
+      "title": "本色营造 · 夜间篮球场及老馆",
+      "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+      "license": "Public project photography, observation only; images not distributed",
+      "discoveryMode": "architectProjectPhotoReview",
+      "observation": "高位近景显示银灰肋板下缘卷曲、体育馆玻璃底层、宽台阶及亮白檐边。",
+      "viewHeightEvidence": "从对侧低层平台拍摄的视角，具体相机高度未公开。",
+      "imageUrl": "https://i.mooool.com/img/2021/12/a-23.jpg"
+    },
+    "pavilion": {
+      "title": "本色营造 · 体育场南侧圆形建筑夜景",
+      "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+      "license": "Public project photography, observation only; images not distributed",
+      "discoveryMode": "architectProjectPhotoReview",
+      "observation": "鸟瞰显示圆形亭的完整暗屋面、竖向金属肋、两层连续环形灯带，下部玻璃。",
+      "viewHeightEvidence": "高位鸟瞰，实际高度未知。",
+      "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+    },
+    "station-south": {
+      "title": "File:鱼洞外观南.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:鱼洞外观南.jpg",
+      "artistHtml": "重庆轨交18",
+      "license": "CC-BY-SA-3.0 (reference only, no image distributed)",
+      "discoveryMode": "visualReview",
+      "observation": "南侧外观2026-08-09，长条褐色竖拼板、银灰上层檐口、上层开放廊柱、底部深色玻璃及柱廊，远景住宅为暖浅色竖向框带。",
+      "viewHeightEvidence": "地面或过街步行设施，未记录绝对机位高度。"
+    }
+  },
+  "landmarkViews": {
+    "yudong-station": [
+      "station-south"
+    ]
+  },
+  "projectPhotoReferences": {
+    "huaxi-main-arena": [
+      "arena-government",
+      "campus-aerial"
+    ],
+    "banan-stadium": [
+      "stadium-se",
+      "campus-aerial"
+    ],
+    "banan-gymnasium": [
+      "gym-south",
+      "gym-night",
+      "campus-aerial"
+    ],
+    "yudong-station": [
+      "station-south",
+      "campus-aerial"
+    ],
+    "moonlight-pavilion": [
+      "pavilion",
+      "campus-aerial"
+    ]
+  },
+  "overrides": {
+    "8769212": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "stepped_parapet",
+      "reference": "stadium-se"
+    },
+    "1222970270": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "stepped_parapet",
+      "reference": "arena-government"
+    },
+    "16686343": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "stepped_parapet",
+      "reference": "arena-government"
+    },
+    "630291539": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "stepped_parapet",
+      "reference": "gym-south"
+    },
+    "630291542": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "stepped_parapet",
+      "reference": "station-south"
+    },
+    "1442743351": {
+      "reference": "pavilion",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "stepped_parapet",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1240687219": {
+      "reference": "campus-aerial",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "skylight_atrium",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 16.2,
+      "heightSource": "https://m.winshang.com/news672418.html — 3 above-ground storeys, nominal 5.4 m each, model height estimated from project photos."
+    }
+  },
+  "heightEvidence": {
+    "aerialAGL": "unknown",
+    "dronePreviewEndpointAGLM": [
+      85,
+      74
+    ]
+  }
+}

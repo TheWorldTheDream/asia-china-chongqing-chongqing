@@ -1,0 +1,263 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.859416674,
+        0.514552376,
+        1.859665771,
+        0.514715118,
+        -30.0,
+        480.4
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.958601344,
+      -0.2847515816,
+      0.0,
+      0.0,
+      0.1401591236,
+      -0.4718383777,
+      0.8704734145,
+      0.0,
+      -0.2478686815,
+      0.8344369851,
+      0.4922154352,
+      0.0,
+      -1582224.0243,
+      5326474.6339,
+      3120932.9542,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.859416674,
+            0.514552376,
+            1.859665771,
+            0.514715118,
+            -30.0,
+            480.4
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859416674,
+            0.514552376,
+            1.859665771,
+            0.514715118,
+            -30.0,
+            480.4
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859416674,
+            0.514552376,
+            1.859665771,
+            0.514715118,
+            -30.0,
+            480.4
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859416674,
+            0.514552376,
+            1.859665771,
+            0.514715118,
+            -30.0,
+            480.4
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.859416674,
+                0.514552376,
+                1.859665771,
+                0.514715118,
+                -30.0,
+                480.4
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.859447712,
+                0.514573535,
+                1.8594896,
+                0.514615423,
+                -20.0,
+                480.4
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -416.42,
+              -244.765,
+              210.4,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/power-chimney-northeast.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.859422177,
+                0.514552376,
+                1.859464065,
+                0.514594264,
+                -20.0,
+                478.69
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -558.301,
+              -379.141,
+              208.69,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/power-chimney-southwest.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.859416674,
+                0.51456788,
+                1.859494244,
+                0.51464545,
+                -20.0,
+                292.64
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -489.746,
+              -167.374,
+              213.58,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/former-power-station.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.859417193,
+                0.51467323,
+                1.859459081,
+                0.514715118,
+                -20.0,
+                287.51
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -585.998,
+              388.386,
+              238.44,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/chongqing-museum-contemporary-art.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

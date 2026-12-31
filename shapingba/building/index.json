@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "adcode": "500106",
+  "name": "重庆市沙坪坝区（磁器口 · 嘉陵江岸）",
+  "nameEn": "Shapingba, Chongqing (Ciqikou and Jialing Riverfront)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 28
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-500106-baolun-temple-main-hall",
+      "slug": "baolun-temple-main-hall",
+      "tier": "LoD3-Hero",
+      "name": "宝轮寺大雄宝殿",
+      "nameEn": "Baolun Temple Main Hall",
+      "lon": 106.4476945,
+      "lat": 29.5842547,
+      "heightM": null,
+      "triangles": 51510,
+      "bytes": 3686784,
+      "sha256": "441454b0f9005a92c4fb8768225c2386185ece8de5bb53a782dff87d0fa8ab2d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/baolun-temple-main-hall.json",
+      "glbFile": "landmarks/baolun-temple-main-hall.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500106-chongqing-1949-theater",
+      "slug": "chongqing-1949-theater",
+      "tier": "LoD3-Hero",
+      "name": "重庆1949大剧院",
+      "nameEn": "Chongqing 1949 Grand Theater",
+      "lon": 106.4432024,
+      "lat": 29.5838028,
+      "heightM": 26,
+      "triangles": 53324,
+      "bytes": 3996052,
+      "sha256": "b9ef19b35a3ebce227cc592bf41f854d0fa024f4174d3bda3ee3e9ccabecfd0a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/chongqing-1949-theater.json",
+      "glbFile": "landmarks/chongqing-1949-theater.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500106-war-education-museum",
+      "slug": "war-education-museum",
+      "tier": "LoD3-Hero",
+      "name": "重庆抗战教育博物馆",
+      "nameEn": "Chongqing War of Resistance Education Museum",
+      "lon": 106.4479885,
+      "lat": 29.5790001,
+      "heightM": null,
+      "triangles": 38496,
+      "bytes": 2863352,
+      "sha256": "8ff7778076c0180b04773a795c51d98f16fe76f009338e1022afd551e5a16eab",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/war-education-museum.json",
+      "glbFile": "landmarks/war-education-museum.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-500106-osm-dsm-urban-buildings",
+      "buildingsCount": 28,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "adcode": "500104",
+  "name": "重庆市大渡口区（重钢工业遗址 · 长江崖岸）",
+  "nameEn": "Dadukou, Chongqing (Former Steelworks and Yangtze Cliffs)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 4,
+    "batchBuildingsCount": 380
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-500104-industrial-museum",
+      "slug": "industrial-museum",
+      "tier": "LoD3-Hero",
+      "name": "重庆工业博物馆主展馆",
+      "nameEn": "Chongqing Industrial Museum Main Hall",
+      "lon": 106.4882314,
+      "lat": 29.4728358,
+      "heightM": 22.39,
+      "triangles": 27962,
+      "bytes": 2042096,
+      "sha256": "0dc731f955179a71c56369d9f089fecb559ac70de60064540cd881df5b51a136",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/industrial-museum.json",
+      "glbFile": "landmarks/industrial-museum.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-500104-steel-migration-workshop",
+      "slug": "steel-migration-workshop",
+      "tier": "LoD3-Hero",
+      "name": "钢迁会生产车间旧址与原重钢型钢厂",
+      "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+      "lon": 106.4886021,
+      "lat": 29.4731476,
+      "heightM": 65.33,
+      "triangles": 35632,
+      "bytes": 2486104,
+      "sha256": "170192b43a145abc08d19df5c8c1798063dcbe6be86c5f01f7e8c9c6280e52b9",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/steel-migration-workshop.json",
+      "glbFile": "landmarks/steel-migration-workshop.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-500104-steelworks-gasholder",
+      "slug": "steelworks-gasholder",
+      "tier": "LoD3-Hero",
+      "name": "原重钢动力厂煤气柜",
+      "nameEn": "Former Chongqing Steel Gas Holder",
+      "lon": 106.4893031,
+      "lat": 29.475155,
+      "heightM": 39.0,
+      "triangles": 40562,
+      "bytes": 2114028,
+      "sha256": "e6dde9ea171bf2cce42b86bcbf5d518ce543a29ecee4195131b03b6252f3f95d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/steelworks-gasholder.json",
+      "glbFile": "landmarks/steelworks-gasholder.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "buildingId": "cn-500104-guo-xuanchang-gallery",
+      "slug": "guo-xuanchang-gallery",
+      "tier": "LoD3-Hero",
+      "name": "郭选昌雕塑艺术馆",
+      "nameEn": "Guo Xuanchang Sculpture Museum",
+      "lon": 106.489777,
+      "lat": 29.4585934,
+      "heightM": 55.33,
+      "triangles": 26334,
+      "bytes": 1945768,
+      "sha256": "89d2f5bc99e33ca694b7a7ff70042d06506876d57d6e22823ee470bae4a727fd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/guo-xuanchang-gallery.json",
+      "glbFile": "landmarks/guo-xuanchang-gallery.glb",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-500104-osm-dsm-urban-buildings",
+      "buildingsCount": 380,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.857676096,
+        0.516181126,
+        1.858042615,
+        0.516442926,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.959079575,
+      -0.2831366611,
+      0.0,
+      0.0,
+      0.1397778512,
+      -0.4734748286,
+      0.8696457549,
+      0.0,
+      -0.2462285954,
+      0.834059481,
+      0.4936762714,
+      0.0,
+      -1571762.4264,
+      5324090.6137,
+      3130210.6225,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.857676096,
+            0.516181126,
+            1.858042615,
+            0.516442926,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.857676096,
+            0.516181126,
+            1.858042615,
+            0.516442926,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.857676096,
+            0.516181126,
+            1.858042615,
+            0.516442926,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.857676096,
+            0.516181126,
+            1.858042615,
+            0.516442926,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.857676096,
+                0.516181126,
+                1.858042615,
+                0.516442926,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.857841806,
+                0.516321707,
+                1.857883694,
+                0.516363595,
+                -20.0,
+                238.10399999999998
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              18.845,
+              194.5,
+              195.754,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/baolun-temple-main-hall.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.857763404,
+                0.51631382,
+                1.857805292,
+                0.516355708,
+                -20.0,
+                244.094
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -416.384,
+              144.409,
+              188.094,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/chongqing-1949-theater.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.857846937,
+                0.516229997,
+                1.857888825,
+                0.516271885,
+                -20.0,
+                234.913
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              47.33,
+              -387.948,
+              191.203,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/war-education-museum.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "landmarks": [
+    {
+      "id": "huaxi-main-arena",
+      "name": "华熙文体中心（华熙生物·润百颜中心）",
+      "nameEn": "Bloomage LIVE Yudong Main Arena",
+      "category": "arena",
+      "file": "landmarks/huaxi-main-arena.glb",
+      "lon": 106.5042437,
+      "lat": 29.3815535,
+      "baseAltM": 195.421,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        16686343,
+        1222970270
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 34.1,
+      "focusDistanceM": 360,
+      "focusYawDeg": 8,
+      "focusPitchDeg": 29,
+      "description": "大跨钢屋盖、玻璃内围护和穿孔银色铝板外壳，圆角周边平台。",
+      "author": "TheWorld contributors (Codex)",
+      "generator": "pipeline/build_chongqing_banan_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "sha256": "cb898cf48bdb5e13ad56d0203251f5731e1956e9cc8922c587ac1c928d92b28e",
+        "bytes": 1209764,
+        "vertices": 31439,
+        "triangles": 16006,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_led_accent_secondary",
+          "mat_led_accent_primary",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "banan-stadium",
+      "name": "巴南区体育场（HI-ZONE）",
+      "nameEn": "Banan District HI-ZONE Stadium",
+      "category": "stadium",
+      "file": "landmarks/banan-stadium.glb",
+      "lon": 106.5021904,
+      "lat": 29.382265,
+      "baseAltM": 204.365,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        8769212
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 31.625,
+      "focusDistanceM": 395,
+      "focusYawDeg": 18,
+      "focusPitchDeg": 37,
+      "description": "保留原露天椭圆形看台，东南侧张起银色穿孔铝板边界及架空循环走廊。",
+      "author": "TheWorld contributors (Codex)",
+      "generator": "pipeline/build_chongqing_banan_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "sha256": "a25a8a91a2f034e78cb91ff5f196b28a425a61b0531243af22838c34574cbc82",
+        "bytes": 2695444,
+        "vertices": 62161,
+        "triangles": 31214,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "sports_surface",
+          "mat_led_accent_secondary",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "banan-gymnasium",
+      "name": "巴南区体育馆（旧篮球馆）",
+      "nameEn": "Historic Banan Gymnasium",
+      "category": "sports_hall",
+      "file": "landmarks/banan-gymnasium.glb",
+      "lon": 106.5021257,
+      "lat": 29.3799244,
+      "baseAltM": 205.824,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        630291539
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 21.66,
+      "focusDistanceM": 260,
+      "focusYawDeg": 8,
+      "focusPitchDeg": 22,
+      "description": "低层体育大厅、檐口外包深灰弧形竖肋及柱廊、南向雨棚和彩色开放台阶。",
+      "author": "TheWorld contributors (Codex)",
+      "generator": "pipeline/build_chongqing_banan_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "sha256": "48f57e1096e441530197a0ab18bd8ffc6db65d2869747aaf2097239e135bafc4",
+        "bytes": 992568,
+        "vertices": 25295,
+        "triangles": 13160,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "sports_surface",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "yudong-station",
+      "name": "轨道交通鱼洞站",
+      "nameEn": "Yudong Monorail Station",
+      "category": "transit_station",
+      "file": "landmarks/yudong-station.glb",
+      "lon": 106.5020117,
+      "lat": 29.3787842,
+      "baseAltM": 204.653,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        630291542
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 18.52,
+      "focusDistanceM": 260,
+      "focusYawDeg": 12,
+      "focusPitchDeg": 23,
+      "description": "东西向双单轨高架换乘站，柱廊托起长条棕色站厅外皮和上层开放通风站台。",
+      "author": "TheWorld contributors (Codex)",
+      "generator": "pipeline/build_chongqing_banan_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "sha256": "988a77b0ea613fe215e991c00c3c2432167c3246c1e9bc8ca7b023a886738205",
+        "bytes": 544212,
+        "vertices": 12240,
+        "triangles": 6120,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "moonlight-pavilion",
+      "name": "华熙LIVE展示中心（月光电竞）",
+      "nameEn": "Bloomage LIVE Exhibition Pavilion (Moonlight E-sports)",
+      "category": "commercial_pavilion",
+      "file": "landmarks/moonlight-pavilion.glb",
+      "lon": 106.5026218,
+      "lat": 29.3808837,
+      "baseAltM": 204.167,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1442743351
+      ],
+      "cutoutRadiusM": 0,
+      "heightM": 11.5,
+      "focusDistanceM": 145,
+      "focusYawDeg": 28,
+      "focusPitchDeg": 30,
+      "description": "近圆形平屋顶、深色外壁和竖向细金属线条、下层玻璃。",
+      "author": "TheWorld contributors (Codex)",
+      "generator": "pipeline/build_chongqing_banan_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "sha256": "04fe2f575daa1227d5f1edaccb3335e2a6e1b5a683fb580506b76d5f2af2ac2e",
+        "bytes": 388316,
+        "vertices": 9218,
+        "triangles": 4736,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary",
+          "mat_led_accent_primary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sourceSHA256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "snapshotUTC": "2026-12-30T21:21:26Z",
+      "subsetSHA256": "2ce8fc0ceeafc3a138da2ab5ee727d8d25748f4157a93c48d450d9e79997b394",
+      "notes": "OSM 道路、水面、长江中心航道及已有建筑；补充 Overture 的 East Asian Buildings 实际轮廓去重后保留。"
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "fb9edd4e3fb4de612dde147323c8f7bb99113a5a457fa1fb6fd875ddd17806a1",
+      "notes": "Overture buildings, partition 00466, local subset [106.426,29.369,106.612,29.599]. Only East Asian Buildings added to Geofabrik OSM. Supplementary outlines retain GERS IDs. Prefer OSM where footprints substantially overlap. The merged vector database remains under ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "独立生成的建筑几何及材质。"
+    }
+  ]
+}

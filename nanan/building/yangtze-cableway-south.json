@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500108-yangtze-cableway-south",
+  "slug": "yangtze-cableway-south",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/nanan",
+  "adcode": "500108",
+  "name": "长江索道南站",
+  "nameEn": "Yangtze River Cableway South Station",
+  "category": "hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5898241,
+    "lat": 29.5555702,
+    "baseAltM": 210.4,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      584370215
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "长江索道南站",
+    "officialNameEn": "Yangtze River Cableway South Station",
+    "architecturalHeightM": 56.6,
+    "stationBuildingHeightApproxM": 22.8,
+    "structuralHeightM": null,
+    "floors": null,
+    "structuralSystem": "双承载双牵引单跨往复式大型客运索道、混凝土站房框架和开放式缆车索机口。",
+    "keyFeaturesVerified": [
+      "1987年通车、全长1166m，北站海拔约267m、南站225m、中间最低点215m。",
+      "OSM双线索道端点及南站实地约34×31m交通建筑轮廓；实拍矩形设备口、红色水平窗带与混凝土支承。",
+      "座舱实拍黄色浅色金属、玻璃窗、红色饰条和外露悬挂钢构。"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "nightLighting": {
+      "signature": "暖色站厅和座舱内透示意；灯位从开敞站口和窗格推测，未核实完整夜景灯光。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://csdqyfh.ijournals.cn/csdqyfh/article/pdf/230918#page=3",
+      "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%B1%9F%E7%B4%A2%E9%81%93",
+      "https://www.openstreetmap.org/way/584370215",
+      "https://www.openstreetmap.org/way/129498052",
+      "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG",
+      "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway_20180430_114902.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway.jpg"
+    ],
+    "modelingNotes": "模型按南站估算基底210.4m与OSM端点（投影长度约1176.2m）布置全长双线索道，基础插地2.6m。站房高度22.8m由DSM和照片近似推算；登记高度包括高位北端钢索。索曲线以三处报道海拔作参考，非测量实际索垂；车辆静止示意，颜色参考2012照片，设备铭牌、内部设施和北站实体建筑不在此模型范围。",
+    "visualReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG",
+        "author": "Limingqimonkey",
+        "license": "CC BY-SA 3.0",
+        "date": "2012-03-17",
+        "viewpoint": "elevatedCablewayApproach",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "沿索道方向高处实拍站房，摄影设备高度和座舱位置未知。",
+        "observation": "上部宽矩形开放式索机入口，巨型混凝土框架和裸露轮组，红色水平窗带、底部混凝土楼层构件及邻近山坡。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway_20180430_114902.jpg",
+        "author": "Qa003qa003",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-04-30",
+        "viewpoint": "elevatedNorthTerminal",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "新华路北站附近已记录坐标，拍摄高度未知。",
+        "observation": "四根载重索与牵引线顺坡高低落向南岸，沿江住宅天际线。",
+        "cameraLocation": {
+          "lon": 106.578992,
+          "lat": 29.560794
+        }
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway.jpg",
+        "author": "慕尼黑啤酒",
+        "license": "CC BY 3.0",
+        "date": "2012-03-27",
+        "viewpoint": "elevatedCablewayStation",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "高处俯向长江与缆车，具体离地高度未知。",
+        "observation": "黄白色四面玻璃座舱、红色饰条、黑色梯架与悬挂式滚轮总成，双承载钢索。"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/yangtze-cableway-south.glb",
+    "regionPath": "asia/china/chongqing/chongqing/nanan/landmarks/yangtze-cableway-south.glb",
+    "sha256": "9030d4ce425db7d6b2509a8903546c7539448a6c398b87fc707460d03ca69d87",
+    "bytes": 1993988,
+    "vertices": 51764,
+    "triangles": 27238,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "cableway_dark_steel",
+      "cableway_red_paint",
+      "cableway_yellow_paint",
+      "cableway_luminaire"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_nanan.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

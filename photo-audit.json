@@ -1,0 +1,2113 @@
+{
+  "schemaVersion": "theworld.city-photo-audit/v1",
+  "cityId": "asia/china/chongqing/chongqing",
+  "reviewedAt": "2026-12-31T14:21:14.738759+00:00",
+  "scope": "重庆八个中心区本轮核心区全部独立LoD3地标；对主要高位及工业街区实拍另作城市复核。",
+  "method": "汇编各区 building/references/reviewed.json 与 landmark architecturalAudit；保留来源、作者、许可、拍摄视角及高度证据。城市复核对两江新区、渝中来福士与大桥、九龙坡双塔及旧电厂、大渡口钢厂、沙坪坝三座做重点比较。其余记录为各区代理目视考证汇编。优先低于100米的已证明离地高度，但无可靠记录时明确未知。",
+  "summary": {
+    "districts": 8,
+    "heroLandmarks": 28,
+    "landmarksWithOpenVisualPhoto": 13,
+    "landmarksWithHighAngleOpenPhoto": 8,
+    "landmarksWithHighAngleVisualPhoto": 21,
+    "photoReferenceRecords": 68,
+    "openPhotoRecords": 28,
+    "publicReferenceOnlyPhotos": 40,
+    "knownDroneMslHeightPhotos": 1,
+    "nonzeroReportedGpsElevationPhotos": 10,
+    "confirmedDroneAtMost100mAGL": 0,
+    "notes": "计数是地标照片引用记录数，同一照片可服务不同建筑。相机海拔、相对起飞点高度、实际离地高度分别记录。AGL未知的高位、桥上、楼内及无人机照片不计为≤100米已认证实景。公开项目摄影只用形态事实，未复制影像。"
+  },
+  "districts": [
+    {
+      "district": "banan",
+      "name": "重庆市巴南区（鱼洞 · 华熙LIVE与长江滨岸）",
+      "adcode": "500113",
+      "landmarks": [
+        {
+          "id": "huaxi-main-arena",
+          "name": "华熙文体中心（华熙生物·润百颜中心）",
+          "tier": "LoD3-Hero",
+          "dossier": "banan/building/huaxi-main-arena.json",
+          "photos": [
+            {
+              "source": "https://www.cqbn.gov.cn/zjbn/yybn/ajjq/202509/t20250904_14967169.html",
+              "sourceImage": "https://www.cqbn.gov.cn/zjbn/yybn/ajjq/202509/W020260615595887180373.png",
+              "title": "重庆市巴南区政府 · 华熙LIVE",
+              "author": "重庆市巴南区人民政府",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰/宣传影像，具体机位高度与拍摄方式未公开。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "夜景正面显示中央暗色圆角屋盖、深浅银铝板包覆、红紫色动态灯带、大型外部屏幕及台阶。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰/宣传影像，具体机位高度与拍摄方式未公开。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-1.jpg",
+              "title": "本色营造 · 建成体育中心夜间鸟瞰",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "圆角长跨结构、玻璃退入铝板外层",
+            "外部巨型LED屏",
+            "大跨度钢架屋盖",
+            "七层结构"
+          ],
+          "remainingFidelityWork": "主馆与OSM合并裙房按真实同心偏移轮廓，外皮离散铝板及空隙为独立几何；阶梯层位与外墙细分依照片比例推算。 OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。 照片只读取外观事实，不将照片复制、嵌入或贴图。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "banan-stadium",
+          "name": "巴南区体育场（HI-ZONE）",
+          "tier": "LoD3-Hero",
+          "dossier": "banan/building/banan-stadium.json",
+          "photos": [
+            {
+              "source": "https://www.archdaily.com/zh/940100/zhong-qing-ba-nan-ti-yu-chang-wai-li-mian-gai-zao-du-shi-jia-gou",
+              "sourceImage": null,
+              "title": "UD都市建筑 · 体育场东南鸟瞰",
+              "author": "金伟琦 Jin Weiqi",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "项目原图标示小鸟瞰，未标具体机位高度；仅凭照片不能确认低于100米。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "东南侧架空银灰穿孔铝板围护，层叠弧形轮廓，下层玻璃商铺与红黄蓝色外凸体盒，彩色座椅区。设计发布还提供平面及剖面。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "项目原图标示小鸟瞰，未标具体机位高度；仅凭照片不能确认低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-1.jpg",
+              "title": "本色营造 · 建成体育中心夜间鸟瞰",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "体育场露天椭圆看台",
+            "400米环形跑道和草地球场",
+            "东南侧抬升银铝穿孔幕皮",
+            "彩色看台与彩色玻璃临街盒子"
+          ],
+          "remainingFidelityWork": "真实OSM体育场轮廓，22分区、29层几何看台台阶为建模级离散化；精确座位布局、灯塔尺寸和穿孔数量未核实。 OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。 照片只读取外观事实，不将照片复制、嵌入或贴图。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "banan-gymnasium",
+          "name": "巴南区体育馆（旧篮球馆）",
+          "tier": "LoD3-Hero",
+          "dossier": "banan/building/banan-gymnasium.json",
+          "photos": [
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-22.jpg",
+              "title": "本色营造 · HI-PARK南向篮球馆出入口",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "地面人视照片，站立视角，具体高度未公布。",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "旧篮球馆朝篮球公园侧可见厚实弧形纵向银灰肋板，开敞柱廊、长条入口雨棚、彩色台阶护栏和室外篮球场。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "地面人视照片，站立视角，具体高度未公布。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-23.jpg",
+              "title": "本色营造 · 夜间篮球场及老馆",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "从对侧低层平台拍摄的视角，具体相机高度未公开。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "高位近景显示银灰肋板下缘卷曲、体育馆玻璃底层、宽台阶及亮白檐边。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "从对侧低层平台拍摄的视角，具体相机高度未公开。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-1.jpg",
+              "title": "本色营造 · 建成体育中心夜间鸟瞰",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "八九十年代原场馆的更新",
+            "银灰弧形竖向金属肋",
+            "南面挑檐雨棚与圆柱",
+            "彩色台阶与宽梯"
+          ],
+          "remainingFidelityWork": "外观模型，无室内比赛空间；真实历史场馆独立于另外的M空间。 OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。 照片只读取外观事实，不将照片复制、嵌入或贴图。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "yudong-station",
+          "name": "轨道交通鱼洞站",
+          "tier": "LoD3-Hero",
+          "dossier": "banan/building/yudong-station.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:鱼洞外观南.jpg",
+              "sourceImage": null,
+              "title": "File:鱼洞外观南.jpg",
+              "author": "重庆轨交18",
+              "license": "CC-BY-SA-3.0 (reference only, no image distributed)",
+              "openLicenseConfirmed": true,
+              "date": null,
+              "viewpoint": "地面或过街步行设施，未记录绝对机位高度。",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "南侧外观2026-08-09，长条褐色竖拼板、银灰上层檐口、上层开放廊柱、底部深色玻璃及柱廊，远景住宅为暖浅色竖向框带。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "地面或过街步行设施，未记录绝对机位高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-1.jpg",
+              "title": "本色营造 · 建成体育中心夜间鸟瞰",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "轨道2/3号线换乘",
+            "棕色连续竖板与银灰开放廊柱",
+            "深灰宽屋顶两道浅色纵带"
+          ],
+          "remainingFidelityWork": "OSM站体124×39米范围内的站房及实体站台几何；站外线网只由路网编译器支持的地理信息提供。 OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。 照片只读取外观事实，不将照片复制、嵌入或贴图。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "moonlight-pavilion",
+          "name": "华熙LIVE展示中心（月光电竞）",
+          "tier": "LoD3-Hero",
+          "dossier": "banan/building/moonlight-pavilion.json",
+          "photos": [
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-1.jpg",
+              "title": "本色营造 · 体育场南侧圆形建筑夜景",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰，实际高度未知。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "鸟瞰显示圆形亭的完整暗屋面、竖向金属肋、两层连续环形灯带，下部玻璃。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰，实际高度未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+              "sourceImage": "https://i.mooool.com/img/2021/12/a-1.jpg",
+              "title": "本色营造 · 建成体育中心夜间鸟瞰",
+              "author": "Instinct Fabrication 本色营造（项目发布）",
+              "license": "Public project photography, observation only; images not distributed",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "直径约39.4m实际圆形轮廓",
+            "暗色圆顶",
+            "连续环形灯带及独立竖肋"
+          ],
+          "remainingFidelityWork": "场馆协会报道原展示中心2层，圆柱形2235㎡；同一位置现行OSM标注月光电竞，运营变更未另行核实。 OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。 照片只读取外观事实，不将照片复制、嵌入或贴图。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "beibei",
+      "name": "重庆市北碚区（西南大学北区 · 嘉陵江岸）",
+      "adcode": "500109",
+      "landmarks": [
+        {
+          "id": "swu-central-library",
+          "name": "西南大学中心图书馆",
+          "tier": "LoD3-Hero",
+          "dossier": "beibei/building/swu-central-library.json",
+          "photos": [
+            {
+              "source": "https://www.swu.edu.cn/info/1153/16912.htm",
+              "sourceImage": null,
+              "title": null,
+              "author": "西南大学 · 楼宇",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位斜视",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "浅灰白色层板线和错位深窗框围合蓝灰玻璃，顶部有格架。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "档案未提供可验证摄影高度；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://physics.swu.edu.cn/info/1362/5116.htm",
+              "sourceImage": "https://physics.swu.edu.cn/__local/C/8D/ED/1522A8D41FCFFA713776AD32E26_4F705BAF_58DAF4.jpg",
+              "title": null,
+              "author": "西南大学物理科学与技术学院",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "无人机斜俯视，可见屋顶格构、塔楼正面及李园宿舍。",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "EXIF ImageDescription: DCIM/100MEDIA/DJI_0015.JPG. GPS altitude and takeoff-relative height absent. No verified ≤100 m AGL claim.",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.swu.edu.cn/xxgk/xxjj.htm",
+              "sourceImage": null,
+              "title": null,
+              "author": "西南大学",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位侧视，核对裙房与塔楼尺度、林地与山坡。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "高位侧视，核对裙房与塔楼尺度、林地与山坡。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "档案未提供可验证摄影高度；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://sce.swu.edu.cn/info/1068/2562.htm",
+              "sourceImage": null,
+              "title": null,
+              "author": "西南大学继续教育学院",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "平视上部写字墙和遮阳框。",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "平视上部写字墙和遮阳框。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "档案未提供可验证摄影高度；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "横向浅色楼板线间穿插错位的白色深窗框，塔楼一角为深色通高玻璃。",
+            "端墙题字竖排，顶部有通透矩形格架、封闭设备间和女儿墙。",
+            "较低阅览翼向外画弧，玻璃屋面分隔两翼，平顶布置成对圆形设备。"
+          ],
+          "remainingFidelityWork": "依据航拍照片及校方侧立面估计十五个楼层和五层阅览翼。屋顶构件、平面曲率、背面分格、入口与题字均为近似。 竣工年份与面积来自西南大学楼宇档案。高程取自滤波后的 GLO-30 地形，台阶、挡墙与树木按地形近似。照片仅供观察，不嵌入或分发。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 3,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "swu-hongwen-library",
+          "name": "西南大学弘文图书馆 A 栋",
+          "tier": "LoD3-Hero",
+          "dossier": "beibei/building/swu-hongwen-library.json",
+          "photos": [
+            {
+              "source": "https://www.swu.edu.cn/info/1153/16889.htm",
+              "sourceImage": null,
+              "title": null,
+              "author": "西南大学 · 楼宇",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "地面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "白色窗墩与浅蓝色窗间墙。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "档案未提供可验证摄影高度；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Lib_in_SWU.jpg",
+              "sourceImage": null,
+              "title": "File:Lib in SWU.jpg",
+              "author": "广州阿沾",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": null,
+              "viewpoint": "步道正视，核对浅蓝窗间墙、三门和雕塑。旧版门柱为红色。",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "2015 年正视入口照片。浅蓝窗间墙和白色窗墩，门前有银色雕塑，旧门柱为红色。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "档案未提供可验证摄影高度；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "浅蓝色窗间墙、白色竖墩和中心加高一层的檐口，正中四柱分成三个入口。",
+            "两张照片可见不同门厅饰面，采用校方照片的浅石材柱、深色雨篷与红框门。",
+            "台阶前有方座、银色弯曲金属与球体，入口旁有双球灯和高树。"
+          ],
+          "remainingFidelityWork": "按校方及维基照片建四层中段、三层边翼。仅含 A 栋及对应连廊、后翼轮廓，不含 1989 年的 B 栋。雕塑为抽象近似。 竣工年份与面积来自西南大学楼宇档案。高程取自滤波后的 GLO-30 地形，台阶、挡墙与树木按地形近似。照片仅供观察，不嵌入或分发。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "tin-ka-ping-education-college",
+          "name": "西南大学田家炳教育书院",
+          "tier": "LoD3-Hero",
+          "dossier": "beibei/building/tin-ka-ping-education-college.json",
+          "photos": [
+            {
+              "source": "https://www.swu.edu.cn/info/1153/2334.htm",
+              "sourceImage": null,
+              "title": null,
+              "author": "西南大学 · 楼宇",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "地面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "米白楼翼设方盒遮阳，入口青绿色竖肋。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "档案未提供可验证摄影高度；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "两翼米白色墙体，方窗上方逐格外挑的水平遮阳构件，底部深灰勒脚。",
+            "内凹正门设四根深红柱，柱上竖向青绿色构件下端收折。",
+            "翼楼顶层有水平栏板和宽檐，中部为高出屋面的敞廊，侧门也有青色肋。"
+          ],
+          "remainingFidelityWork": "按照片可见的七排主窗、顶部退进带及总面积与占地之比估算九层。门廊朝向参照校园道路及工字形轮廓，背立面和设备层为推断。 竣工年份与面积来自西南大学楼宇档案。高程取自滤波后的 GLO-30 地形，台阶、挡墙与树木按地形近似。照片仅供观察，不嵌入或分发。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "dadukou",
+      "name": "重庆市大渡口区（重钢工业遗址 · 长江崖岸）",
+      "adcode": "500104",
+      "landmarks": [
+        {
+          "id": "industrial-museum",
+          "name": "重庆工业博物馆主展馆",
+          "tier": "LoD3-Hero",
+          "dossier": "dadukou/building/industrial-museum.json",
+          "photos": [
+            {
+              "source": "https://www.gooood.cn/chongqing-industrial-museum-china-by-wallaceliu.htm",
+              "sourceImage": "https://oss.gooood.cn/uploads/2020/02/001-chongqing-industrial-museum-china-by-wallaceliu.jpg-960x640.jpg",
+              "title": null,
+              "author": "Etienne Clement / WallaceLiu，谷德设计网",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2020-02-05",
+              "viewpoint": "庭院视角",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "旧柱与钢屋架保留在新折板立面外，窗间存在可步行的灰空间。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.gooood.cn/chongqing-industrial-museum-china-by-wallaceliu.htm",
+              "sourceImage": "https://oss.gooood.cn/uploads/2020/02/015-chongqing-industrial-museum-china-by-wallaceliu.jpg-960x640.jpg",
+              "title": null,
+              "author": "Etienne Clement / WallaceLiu，谷德设计网",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2020-02-05",
+              "viewpoint": "街道仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "折面金属屏在首层门厅上方终止，下方是玻璃入口与外露柱脚。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "设计方报道改造面积 7,500 平方米，四组高架展厅之间设连桥。",
+            "剖面显示两条约 30 米的平行大跨，屋脊抬高留连续采光带。",
+            "混凝土柱后悬挂折面金属屏，底部抬高约三米，露出首层玻璃。"
+          ],
+          "remainingFidelityWork": "依据设计方两层地面和一、二层平面推定四个公共标高。双跨展馆与旧生产车间共用 OSM 1562987784 大轮廓，模型沿厂房网格偏移 -9、49 米定位。檐高、柱距和桥位依据剖面及照片估计，总高含台地。用共享穿孔壳材质表现折铝板，未还原室内陈设。",
+          "cityReviewFinding": "当前双跨展馆的厂房网格与折板屋盖可辨；旧结构与改造后的折面金属屏在实景的开口尺度、亮度和透光层次仍待实测。",
+          "independentReview": "地区代理实景考证、城市复核单独查看模型图。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "steel-migration-workshop",
+          "name": "钢迁会生产车间旧址与原重钢型钢厂",
+          "tier": "LoD3-Hero",
+          "dossier": "dadukou/building/steel-migration-workshop.json",
+          "photos": [
+            {
+              "source": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+              "sourceImage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536683406644.jpg",
+              "title": null,
+              "author": "大渡口区融媒体中心",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2021-02-03",
+              "viewpoint": "高位斜俯视",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "完整屋面与敞开式钢桁架交替，旧混凝土立柱沿长边排列。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+              "sourceImage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536683089188.jpg",
+              "title": null,
+              "author": "大渡口区融媒体中心",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2021-02-03",
+              "viewpoint": "地面近景",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "绿色钢桁架和重型行车梁位于外露混凝土柱之间。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+              "sourceImage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536683307909.jpg",
+              "title": null,
+              "author": "大渡口区融媒体中心",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2021-02-03",
+              "viewpoint": "地面远景",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "青灰、灰绿、砖红三根烟囱的高度与表面处理不同。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2201.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Chongqing_Industrial_Museum_DSC2201.jpg/250px-Chongqing_Industrial_Museum_DSC2201.jpg",
+              "title": "File:Chongqing Industrial Museum DSC2201.jpg",
+              "author": "David290",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2021-09-21 13:24:29",
+              "viewpoint": "地面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "砖红色砖烟囱外包深色钢箍，顶部设小型平台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Industrial_Museum_DSC2213.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Chongqing_Industrial_Museum_DSC2213.jpg/250px-Chongqing_Industrial_Museum_DSC2213.jpg",
+              "title": "File:Chongqing Industrial Museum DSC2213.jpg",
+              "author": "David290",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2021-09-21 13:28:57",
+              "viewpoint": "地面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "1941 年钢迁会旧车间约长 107 米、宽 27 米、高 23 米。",
+            "三根加热炉烟囱分别为灰砖、灰绿色抹面和红砖，区政府资料列高 46、68、58 米，直径 5.6、6.5、5.6 米。",
+            "露天厂房保留绿色屋架与混凝土排架，地面保留铁路和机车。"
+          ],
+          "remainingFidelityWork": "同一 OSM 1562987784 大轮廓的旧厂房分段建模，历史单层车间取 107 × 27 米，主展馆另建。烟囱按各自局部地面起算，模型高度是最高构件相对全组原点的高度。各跨定位、屋面覆盖程度、烟囱间距和机车形状近似。",
+          "cityReviewFinding": "政府高位照片确认半开放钢桁架、交替完整屋面、连续旧石混凝土柱。模型厂房及三根烟囱可辨，但远景屋面较连续深色，待核对片状覆面与外露绿色钢桁架的跨度节奏及老柱表面。",
+          "independentReview": "实际 q9 和 q6 照片与钢厂模型渲染图比较。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "steelworks-gasholder",
+          "name": "原重钢动力厂煤气柜",
+          "tier": "LoD3-Hero",
+          "dossier": "dadukou/building/steelworks-gasholder.json",
+          "photos": [
+            {
+              "source": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+              "sourceImage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536682964877.jpg",
+              "title": null,
+              "author": "大渡口区融媒体中心",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2021-02-03",
+              "viewpoint": "地面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "银灰色圆筒与锈色竖肋形成反差，三角环桁架横向穿过柜壁，腰部双道检修平台外设护栏，顶部密布斜撑。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "政府资料记载原柜于 1995 年建成，直径 38.2 米、高 39 米。",
+            "柜壁竖肋外露，环向钢带与三角腹杆分层，柜顶有斜撑和检修栏杆。",
+            "2007 年扩容至五万立方米。"
+          ],
+          "remainingFidelityWork": "以原柜直径和高度建模，未核实扩容后的实际尺寸。OSM 外轮廓直径约 42 米，包含外挑构件。单层指单座储气筒，检修步道不计楼层。竖肋数量、检修梯走向及柜顶细节依据照片近似。",
+          "cityReviewFinding": "原照片的水平环平台、纵肋、圆柱造型与当前模型一致；实际锈蚀、塔壁斑驳和外附管线变化明显，检修梯位置及修缮后尺寸仍待精化。",
+          "independentReview": "实际 q5 厂区照片及气柜模型图比较。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "guo-xuanchang-gallery",
+          "name": "郭选昌雕塑艺术馆",
+          "tier": "LoD3-Hero",
+          "dossier": "dadukou/building/guo-xuanchang-gallery.json",
+          "photos": [
+            {
+              "source": "https://h5.cqliving.com/info/detail/13535745.html?cid=13535745&cqxhlwdc=3f&isOpenApp=isOpenApp",
+              "sourceImage": "https://i.cqnews.net/art/2021-01/29/a6241a8a-fe52-4329-a4ea-a309cd12a33c.jpg",
+              "title": null,
+              "author": "薛盛峰 / 华龙网",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2021-01-29",
+              "viewpoint": "高位俯瞰",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "临崖台地、长江和桥梁的位置关系，低翼屋顶与高塔相接。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://h5.cqliving.com/info/detail/13535745.html?cid=13535745&cqxhlwdc=3f&isOpenApp=isOpenApp",
+              "sourceImage": "https://i.cqnews.net/art/2021-01/29/b3bb3471-e814-478d-a368-51d00fbe3fa4.jpg",
+              "title": null,
+              "author": "薛盛峰 / 华龙网",
+              "license": "未核实开放许可；公开项目摄影，仅作事实观察",
+              "openLicenseConfirmed": false,
+              "date": "2021-01-29",
+              "viewpoint": "入口正面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "石阶、双层深檐、低矮左翼、蓝玻璃中庭及两翼相向倾斜的浅色冠部。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "义渡公园临江高差形成分层屋面、低层展翼与右侧高塔。",
+            "双塔顶部分别向相反方向倾斜，浅色实墙上开成列的窄窗。",
+            "入口有宽台阶、两重深灰檐口和玻璃门。"
+          ],
+          "remainingFidelityWork": "依据 OSM 1010408311 和现场照片估计尺度。低区约 2–3 层，高塔按约 13 层表现，结构顶约 52.7 米，含抽象屋顶装饰约 55.33 米，均未获测绘佐证。门前台阶覆盖 GERS 2cc52729-0794-48e6-8a1d-01d248e0896b 对应的附属轮廓，故一并替换。屋顶雕像仅表现轮廓节奏。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "jiulongpo",
+      "name": "重庆市九龙坡区（黄桷坪 · 长江岸）",
+      "adcode": "500107",
+      "landmarks": [
+        {
+          "id": "power-chimney-northeast",
+          "name": "原重庆发电厂东北烟囱（双子塔）",
+          "tier": "LoD3-Hero",
+          "dossier": "jiulongpo/building/power-chimney-northeast.json",
+          "photos": [
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540717_DJI_20250320064137_0017_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+              "title": "照明工程图册，DJI_20250320064137_0017_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-20",
+              "viewpoint": "DJI航拍，向长江方向；离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "双塔为细长锥形混凝土圆筒，顶部较细，共有五层以上环形平台。高段呈蓝白格栅发光，低段红色泛光；厂房屋顶为连续灰色长条屋面及两组方钢架锅炉房。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540030_DJI_20250319192705_0044_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+              "title": "照明工程图册，DJI_20250319192705_0044_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-19",
+              "viewpoint": "DJI 夜间高位，朝厂区；离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "双塔与厂区夜间相互映照，环向平台及顶部为独立发光段，近处锅炉房钢构和楼层轮廓灯可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+              "sourceImage": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/W020240124423867721190.jpg",
+              "title": "重庆市政府公开报道照片",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2024-01-24",
+              "viewpoint": "地面或平台仰拍，离地高度未知",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "低角度夜景，细长筒体、环向维护层与上部发光节段；两座原发电厂烟囱改造为双子塔。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "双塔均高240米，属原重庆发电厂保留结构。",
+            "照片确认圆形下粗上细的筒身及环向维护平台。承建方披露22、90、140、190、233米维护层实际灯具高度。",
+            "90米以上为超过90%透空率的 LED 格栅，低段投影。"
+          ],
+          "remainingFidelityWork": "按 OSM 烟囱节点落位、DEM 地面估计定基座，半径和锥形剖面由实景照片比例估算。格栅用真实分离细杆和发光段，投影内容未复制。东北节点位于旧出渣房多边形中，厂房模型分段保留该外围低体量并为烟囱留空。西南节点由原 Overture 轮廓替换。",
+          "cityReviewFinding": "实景双塔有纵向发光格栅和多道横向环平台，上段白蓝或彩色，下段红色。模型主要可见横向亮环与浅灰筒身，建议加强竖向格栅发光分段及红色基段。",
+          "independentReview": "工程图册 DJI_20250320064137_0017_D、DJI_20250319192705_0044_D 等与烟囱日夜截图。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "power-chimney-southwest",
+          "name": "原重庆发电厂西南烟囱（双子塔）",
+          "tier": "LoD3-Hero",
+          "dossier": "jiulongpo/building/power-chimney-southwest.json",
+          "photos": [
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540717_DJI_20250320064137_0017_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+              "title": "照明工程图册，DJI_20250320064137_0017_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-20",
+              "viewpoint": "DJI航拍，向长江方向；离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "双塔为细长锥形混凝土圆筒，顶部较细，共有五层以上环形平台。高段呈蓝白格栅发光，低段红色泛光；厂房屋顶为连续灰色长条屋面及两组方钢架锅炉房。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540030_DJI_20250319192705_0044_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+              "title": "照明工程图册，DJI_20250319192705_0044_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-19",
+              "viewpoint": "DJI 夜间高位，朝厂区；离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "双塔与厂区夜间相互映照，环向平台及顶部为独立发光段，近处锅炉房钢构和楼层轮廓灯可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+              "sourceImage": "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/W020240124423867721190.jpg",
+              "title": "重庆市政府公开报道照片",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2024-01-24",
+              "viewpoint": "地面或平台仰拍，离地高度未知",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "低角度夜景，细长筒体、环向维护层与上部发光节段；两座原发电厂烟囱改造为双子塔。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "双塔均高240米，属原重庆发电厂保留结构。",
+            "照片确认圆形下粗上细的筒身及环向维护平台。承建方披露22、90、140、190、233米维护层实际灯具高度。",
+            "90米以上为超过90%透空率的 LED 格栅，低段投影。"
+          ],
+          "remainingFidelityWork": "按 OSM 烟囱节点落位、DEM 地面估计定基座，半径和锥形剖面由实景照片比例估算。格栅用真实分离细杆和发光段，投影内容未复制。东北节点位于旧出渣房多边形中，厂房模型分段保留该外围低体量并为烟囱留空。西南节点由原 Overture 轮廓替换。",
+          "cityReviewFinding": "实景双塔上部灯带色彩分段多样，塔顶红色构件及钢平台离散，模型横向灯环较显著，建议加强竖向投光格栅与两塔局部形态区别。",
+          "independentReview": "同一组双塔高位实际工程图册，与烟囱模型预览。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "former-power-station",
+          "name": "原重庆发电厂厂房（重庆美术公园工业遗存）",
+          "tier": "LoD3-Hero",
+          "dossier": "jiulongpo/building/former-power-station.json",
+          "photos": [
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540706_DJI_20250320063538_0003_D.jpg",
+              "title": "照明工程图册，DJI_20250320063538_0003_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-20",
+              "viewpoint": "DJI斜视，屋顶及侧立面清晰；离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "低位斜视厂房：横向带窗的矩形机房、两组开放式方钢架和锅炉弯管、高位斜廊、平台横纵杆及独立屋盖。轮廓红色 LED 包绕钢梁及窗檐。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540687_DJI_20250319191906_0018_D.jpg",
+              "title": "照明工程图册，DJI_20250319191906_0018_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-19",
+              "viewpoint": "DJI高位斜视，离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "厂区钢结构近景：独立钢架、多个高位设备管及层间平台，在钢架外沿和班台有明亮连续灯线。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://sdj.alighting.com/Project/show/2641.html",
+              "sourceImage": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540717_DJI_20250320064137_0017_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+              "title": "照明工程图册，DJI_20250320064137_0017_D",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2025-03-20",
+              "viewpoint": "DJI航拍，向长江方向；离地高度未知",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "双塔为细长锥形混凝土圆筒，顶部较细，共有五层以上环形平台。高段呈蓝白格栅发光，低段红色泛光；厂房屋顶为连续灰色长条屋面及两组方钢架锅炉房。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "高位照片可见长条低灰色机房屋面带两个独立突起条带；机房立面为上下深凹横窗。",
+            "双锅炉钢架平台和横向维护步道，方形顶部独立屋盖、上部弯曲风道及降低的运料连廊。",
+            "照明工程夜景为主机房与钢架沿梁水平轮廓灯，立面部分红色泛光。"
+          ],
+          "remainingFidelityWork": "依照片比例及 OSM/Overture 可识别厂区轮廓估计机房、框架与辅助设备位置，保持实际工业屋面、钢架、管道和廊道形态。老出渣房标注覆盖东北烟囱点，采用分段围合低体量与中央留空近似，并记录被替换足迹；辅助体量高度及精确边线未测绘。",
+          "cityReviewFinding": "实际厂房顶层两组大型锅炉管弯头、钢架、斜廊及悬挑平台在红灯下显著；当前低空预览更接近矩形楼体组合，建议提升开放钢架、弯管与高位斜廊通透性和可辨性。",
+          "independentReview": "工程图册 DJI_20250320063538_0003_D 及 DJI_20250320064137_0017_D，与厂房场景截图比对。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 3,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "chongqing-museum-contemporary-art",
+          "name": "重庆当代美术馆（四川美术学院黄桷坪陈列馆）",
+          "tier": "LoD3-Hero",
+          "dossier": "jiulongpo/building/chongqing-museum-contemporary-art.json",
+          "photos": [
+            {
+              "source": "https://www.cqjlp.gov.cn/zwxx/qxdt/202605/t20260519_15687510_jinglao.html",
+              "sourceImage": "https://imgcdnlc.cqliving.com/prod/res/33/202605/1779182963357_63.png?image_process=resize,w_1440",
+              "title": "九龙坡区政府历史建筑报道照片",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": "2026-05-19",
+              "viewpoint": "地面入口正视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "红褐色面砖、方形高耸中庭体量、低展厅平檐、深凹狭长窗及凹入玻璃门厅。门厅前有宽灰石阶梯，分段水平砖饰及深色顶收边。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.scfai.edu.cn/museum/zqddmsg/gywm.htm",
+              "sourceImage": "https://www.scfai.edu.cn/museum/images/cqddmsg_banner2.png",
+              "title": "四川美术学院当代美术馆官网横幅",
+              "author": "原发布方及其摄影者",
+              "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "馆内仰视，离地高度未知",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "通高中庭的内部照片有开敞上部采光。外部天窗形式未给出，模型采用低矮平顶天窗近似。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图像及可取得元数据无可验证的离地高度。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "川美馆史记载该馆前身1984年建成，2001年重新开放，建筑面积约7800平方米、7个展厅。",
+            "区政府照片显示中庭塔体红褐砖平墙与深色顶沿、低层水平檐、深凹竖向窗、横向砖饰。",
+            "入口大片玻璃门厅凹入红砖框架，下设宽石台阶。"
+          ],
+          "remainingFidelityWork": "十字形 OSM 轮廓近似分解为四翼及高方形中庭。窄窗、凹入门厅、阶梯和砖饰确认；入口方位与分翼局部尺度以及屋顶采光形态为估计。没有内部展馆及墙面字样复制。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "liangjiang",
+      "name": "重庆市两江新区（江北嘴 · 两江交汇）",
+      "adcode": "500157",
+      "landmarks": [
+        {
+          "id": "chongqing-grand-theatre",
+          "name": "重庆大剧院",
+          "tier": "LoD3-Hero",
+          "dossier": "liangjiang/building/chongqing-grand-theatre.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%A5%E7%A6%8F%E5%A3%AB%E6%9C%9B%E5%90%91%E6%B1%9F%E5%8C%97%E5%98%B4.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E6%9D%A5%E7%A6%8F%E5%A3%AB%E6%9C%9B%E5%90%91%E6%B1%9F%E5%8C%97%E5%98%B4.jpg/960px-%E6%9D%A5%E7%A6%8F%E5%A3%AB%E6%9C%9B%E5%90%91%E6%B1%9F%E5%8C%97%E5%98%B4.jpg",
+              "title": "File:来福士望向江北嘴.jpg",
+              "author": "重庆轨交18",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2024-05-25",
+              "viewpoint": "来福士上部建筑内隔窗俯看江北嘴",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "剧院横向折板、绿色玻璃突起体量、石质平台和江岸台阶。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "楼层及AGL未知，高位建筑相机",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:CQTheatre.JPG",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/CQTheatre.JPG/960px-CQTheatre.JPG",
+              "title": "File:CQTheatre.JPG",
+              "author": "NewSpeaks",
+              "license": "CC BY-SA 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2010-06-01",
+              "viewpoint": "较高地面相机朝剧院长边俯看",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "中央两组高体量，外围多段倾斜玻璃屋面与细密肋条。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "无测得相机高度，AGL未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Grand_Theatre_01.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Chongqing_Grand_Theatre_01.jpg/960px-Chongqing_Grand_Theatre_01.jpg",
+              "title": "File:Chongqing Grand Theatre 01.jpg",
+              "author": "Oliver Ren",
+              "license": "CC BY-SA 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2010-06-30",
+              "viewpoint": "江畔夜景",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "浅绿色整片内透光，折面角线亮，端部红光。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高度未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Grand_Theatre_20240722_151634.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Chongqing_Grand_Theatre_20240722_151634.jpg/960px-Chongqing_Grand_Theatre_20240722_151634.jpg",
+              "title": "File:Chongqing Grand Theatre 20240722 151634.jpg",
+              "author": "HoweyYuan",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2024-07-22",
+              "viewpoint": "对岸实拍",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "多段石块状玻璃面、狭长窗、石基与江岸阶梯。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 157.71,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons EXIF 海拔；拍摄地位于对岸，非AGL。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "十一块棱角分明石形玻璃体量，中间高块、外侧多段倾斜屋顶与密集横肋。"
+          ],
+          "remainingFidelityWork": "实际外轮廓长约242米（OSM），11个玻璃体量及屋顶为照片比例拟合；平台按地形坡度包覆，最高64m。",
+          "cityReviewFinding": "重看高位来福士窗内图与剧院预览：主体横向折面和分段高低可辨，玻璃真实青绿/水绿色的多种阴影比当前偏蓝的均匀色更丰富；江岸前场硬质铺装、停车及阶梯和绿化缺少实景层次。",
+          "independentReview": "来福士望向江北嘴.jpg、剧院日景缓存与日景场景截图比较。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 4,
+          "highAngleOpenPhotos": 2,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "chongqing-science-museum",
+          "name": "重庆科技馆",
+          "tier": "LoD3-Hero",
+          "dossier": "liangjiang/building/chongqing-science-museum.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E7%A7%91%E6%8A%80%E9%A6%86%E4%B8%8E%E6%B8%9D%E4%B8%AD%E5%8D%8A%E5%B2%9B_-_panoramio.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/%E9%87%8D%E5%BA%86%E7%A7%91%E6%8A%80%E9%A6%86%E4%B8%8E%E6%B8%9D%E4%B8%AD%E5%8D%8A%E5%B2%9B_-_panoramio.jpg/960px-%E9%87%8D%E5%BA%86%E7%A7%91%E6%8A%80%E9%A6%86%E4%B8%8E%E6%B8%9D%E4%B8%AD%E5%8D%8A%E5%B2%9B_-_panoramio.jpg",
+              "title": "File:重庆科技馆与渝中半岛 - panoramio.jpg",
+              "author": "山城崽儿",
+              "license": "CC BY 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2010-08-15 original upload",
+              "viewpoint": "29.573756N 106.573563E，稍高位置",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "玻璃面多色横带，公园绿地与建筑关系，屋顶上边倾斜。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高度未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E5%8C%97%E7%A7%91%E6%8A%80%E9%A6%86_-_panoramio.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/%E6%B1%9F%E5%8C%97%E7%A7%91%E6%8A%80%E9%A6%86_-_panoramio.jpg/960px-%E6%B1%9F%E5%8C%97%E7%A7%91%E6%8A%80%E9%A6%86_-_panoramio.jpg",
+              "title": "File:江北科技馆 - panoramio.jpg",
+              "author": "山城崽儿",
+              "license": "CC BY 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2010-10-11 original upload",
+              "viewpoint": "29.574614N 106.574507E，路边暮景",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "不同宽度蓝灰玻璃横带、米灰石板深色缝、斜屋面。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高度未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "主馆最高57米最低24米，俯瞰如扇形水晶宫。暮景实拍蓝色玻璃横带与米灰石板。"
+          ],
+          "remainingFidelityWork": "对应同一OSM关系两块足迹；主馆坡顶按57/24m约束拟合，附楼约22–27.5m来自照片近似，真实高度未单独查得。",
+          "cityReviewFinding": "照片呈不规则斜向岩块玻璃和多尺度深灰横向拼缝，场景有密集规则小格；后续应依据设计立面分带重排板面，修正入口、屋顶折面与馆前公园关系。",
+          "independentReview": "重庆科技馆与渝中半岛照片、场景馆体截图比较。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 1,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "chongqing-ifs",
+          "name": "重庆国金中心 IFS",
+          "tier": "LoD3-Hero",
+          "dossier": "liangjiang/building/chongqing-ifs.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:IfsT1.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/IfsT1.jpg/500px-IfsT1.jpg",
+              "title": "File:IfsT1.jpg",
+              "author": "虹色分子",
+              "license": "CC BY 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2023-09-28",
+              "viewpoint": "国金T1地面仰视",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "蓝灰玻璃幕墙、外圈厚金属框架、四组横向机械通风窗、倾斜冠顶。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高度未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Jiangbei_District_20240722.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Jiangbei_District_20240722.jpg/960px-Jiangbei_District_20240722.jpg",
+              "title": "File:Jiangbei District 20240722.jpg",
+              "author": "HoweyYuan",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2024-07-22",
+              "viewpoint": "29.564905N 106.575182E，嘉陵江南岸",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "蓝灰金融塔林、河岸缓坡及红色千厮门桥。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 207.895,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "城市复核 Commons EXIF 报告海拔 207.895 m；原照片高度基准及绝对精度未证实，不能作为离地高度。AGL未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Jiangbei_District_nightview_20240721.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Jiangbei_District_nightview_20240721.jpg/960px-Jiangbei_District_nightview_20240721.jpg",
+              "title": "File:Jiangbei District nightview 20240721.jpg",
+              "author": "HoweyYuan",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2024-07-21",
+              "viewpoint": "29.560307N 106.578495E，渝中高位观察",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "两岸塔楼灯光与楼冠灯条、剧院亮红、水面倒映。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 508.074,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "城市复核 Commons EXIF 报告海拔 508.074 m；原照片高度基准及绝对精度未证实，不能作为离地高度。AGL未知，画面俯视远景",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "T1高300m、T2及T6高150m、T3及T5高100m。T1厚金属轮廓、机械层横向通风窗、斜屋顶。"
+          ],
+          "remainingFidelityWork": "五塔按OSM建筑部件坐标、不同高度及层数建模；裙房保留真实外轮廓，地基随坡。逐层窗格斜顶与机房近似，五独立塔楼共用裙房作为一座综合体计数。",
+          "cityReviewFinding": "IFS T1 照片清楚可见四段大体量机械层、坡顶和纵向金属包边。现有塔冠和分段可辨，局部幕墙分格、机械层尺度及周边广场近似。",
+          "independentReview": "IfsT1.jpg 与 IFS 场景截图比较；高位江北嘴实照辅助定位。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 1,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "nanan",
+      "name": "重庆市南岸区（南滨路 · 龙门浩）",
+      "adcode": "500108",
+      "landmarks": [
+        {
+          "id": "dongshuimen-bridge",
+          "name": "东水门长江大桥",
+          "tier": "LoD3-Hero",
+          "dossier": "nanan/building/dongshuimen-bridge.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Dongshuimen_Bridge_20251028_%281%29.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Dongshuimen_Bridge_20251028_%281%29.jpg/960px-Dongshuimen_Bridge_20251028_%281%29.jpg",
+              "title": "File:Dongshuimen Bridge 20251028 (1).jpg",
+              "author": "DvTor8303",
+              "license": "CC0",
+              "openLicenseConfirmed": true,
+              "date": "2025-10-28",
+              "viewpoint": "elevatedStation",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "白色天梭双塔与橙红钢桁梁；两桥塔在桥面附近向左右分叉形成镂空，单平面稀疏斜拉索，南岸桥头坡岸高差实际可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "从新华路索道站拍摄，来源明确；站房海拔约267m为资料值，拍摄点离地高度未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。",
+              "cameraLocation": {
+                "lon": 106.579219,
+                "lat": 29.560572
+              }
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Dongshuimen_Bridge_over_the_Yangtze_at_night%2C_Chongqing.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Dongshuimen_Bridge_over_the_Yangtze_at_night%2C_Chongqing.jpg/960px-Dongshuimen_Bridge_over_the_Yangtze_at_night%2C_Chongqing.jpg",
+              "title": "File:Dongshuimen Bridge over the Yangtze at night, Chongqing.jpg",
+              "author": "Deepak-nsk",
+              "license": "CC0",
+              "openLicenseConfirmed": true,
+              "date": "2026-08-01",
+              "viewpoint": "riverbankStreet",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "橙红色桁架夜景化为连续红色灯带，桥塔主体保持白色并有暖色照亮，双塔与两岸天际线。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 148.9,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "城市复核 Commons EXIF 报告海拔 148.900 m；原照片高度基准及绝对精度未证实，不能作为离地高度。南岸地面江景，来源给相机坐标，拍摄离地高度未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。",
+              "cameraLocation": {
+                "lon": 106.589753,
+                "lat": 29.557776
+              }
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:View_of_Dongshuimen_bridge_from_Baixiang_Ju_Chongqing.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/View_of_Dongshuimen_bridge_from_Baixiang_Ju_Chongqing.jpg/960px-View_of_Dongshuimen_bridge_from_Baixiang_Ju_Chongqing.jpg",
+              "title": "File:View of Dongshuimen bridge from Baixiang Ju Chongqing.jpg",
+              "author": "Marym1718",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2025-10-11",
+              "viewpoint": "elevatedBuilding",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "桥上层桥面与橙色下层桁架清晰，两塔高低关系、长江两岸坡地建筑位置可见。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 167.995,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "城市复核 Commons EXIF 报告海拔 167.995 m；原照片高度基准及绝对精度未证实，不能作为离地高度。白象居建筑内高处向东拍摄，楼层与离地高度未注明。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。",
+              "cameraLocation": {
+                "lon": 106.581339,
+                "lat": 29.559111
+              }
+            }
+          ],
+          "geometryObserved": [
+            "全长1124.947m，模型858m钢桁主桥的三跨为222.5+445+190.5m；主桥上层宽24m、标准桁高11.74m。",
+            "南北塔总高172.61/162.49m、桥面以上96.4m；每塔9对稀疏斜拉索，梁端索间距16m。",
+            "白色开放天梭双塔、橙红色双层桁架，下层双线轨道，夜晚连续红色桁架照明。"
+          ],
+          "remainingFidelityWork": "主钢桁梁从南端 OSM 桥面中心沿实际道路方向向西北延伸858m，连接线由道路编译器生成。主桥面234.0m EGM2008估计来自南端DSM 230.6–237.1m，真实桥面标高未查得。基础与索塔形体、构件尺寸、桥面横坡、轮廓细节和灯具近似；两端的主跨与引桥区分按工程长度和OSM走向推断。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "baoen-pagoda",
+          "name": "觉林寺报恩塔",
+          "tier": "LoD3-Hero",
+          "dossier": "nanan/building/baoen-pagoda.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg/960px-%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg",
+              "title": "File:远眺报恩塔与南岸清水溪谷地.jpg",
+              "author": "Lucretiuscai",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2018-05-03",
+              "viewpoint": "elevatedValleyView",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "谷地内九层八方塔自底至顶递减收分，阶梯式石檐和金属宝顶轮廓；此图为2019–2020修缮之前色彩，塔身偏红褐。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "越过前景屋顶拍摄，具体楼层、定位和离地高度未记录。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "乾隆二十二年（1757年）肇建，现存45m高九层八角塔，塔基周长46m。",
+            "下六层各一门，上三层四面有门；每层石廊与翘檐、上收塔身，尖端葫芦金属宝顶。",
+            "2018远眺影像证明山谷与塔的位置关系，2019–2020修缮信息证实部分风化部位和表面修理。寺原殿堂不复存在。"
+          ],
+          "remainingFidelityWork": "木构古寺不再存在，模型只表现现存塔本体。各层层高、塔门朝向、石材构件厚度和纹理近似，塔身颜色参考2020修缮后游客文字报告为浅色；2018高位远眺照片在修缮前拍摄，样式可信而颜色可能不同。石檐暖色夜灯为可视化演示设定。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 1,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "yangtze-cableway-south",
+          "name": "长江索道南站",
+          "tier": "LoD3-Hero",
+          "dossier": "nanan/building/yangtze-cableway-south.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG/960px-%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG",
+              "title": "File:重庆市长江索道位于南岸区龙门浩的索道站.JPG",
+              "author": "Limingqimonkey",
+              "license": "CC BY-SA 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2012-03-17",
+              "viewpoint": "elevatedCablewayApproach",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "上部宽矩形开放式索机入口，巨型混凝土框架和裸露轮组，红色水平窗带、底部混凝土楼层构件及邻近山坡。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "沿索道方向高处实拍站房，摄影设备高度和座舱位置未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway_20180430_114902.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Chongqing_Changjiang_Cableway_20180430_114902.jpg/960px-Chongqing_Changjiang_Cableway_20180430_114902.jpg",
+              "title": "File:Chongqing Changjiang Cableway 20180430 114902.jpg",
+              "author": "Qa003qa003",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2018-04-30",
+              "viewpoint": "elevatedNorthTerminal",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "四根载重索与牵引线顺坡高低落向南岸，沿江住宅天际线。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "新华路北站附近已记录坐标，拍摄高度未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。",
+              "cameraLocation": {
+                "lon": 106.578992,
+                "lat": 29.560794
+              }
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Chongqing_Changjiang_Cableway.jpg/960px-Chongqing_Changjiang_Cableway.jpg",
+              "title": "File:Chongqing Changjiang Cableway.jpg",
+              "author": "慕尼黑啤酒",
+              "license": "CC BY 3.0",
+              "openLicenseConfirmed": true,
+              "date": "2012-03-27",
+              "viewpoint": "elevatedCablewayStation",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "黄白色四面玻璃座舱、红色饰条、黑色梯架与悬挂式滚轮总成，双承载钢索。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高处俯向长江与缆车，具体离地高度未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "1987年通车、全长1166m，北站海拔约267m、南站225m、中间最低点215m。",
+            "OSM双线索道端点及南站实地约34×31m交通建筑轮廓；实拍矩形设备口、红色水平窗带与混凝土支承。",
+            "座舱实拍黄色浅色金属、玻璃窗、红色饰条和外露悬挂钢构。"
+          ],
+          "remainingFidelityWork": "模型按南站估算基底210.4m与OSM端点（投影长度约1176.2m）布置全长双线索道，基础插地2.6m。站房高度22.8m由DSM和照片近似推算；登记高度包括高位北端钢索。索曲线以三处报道海拔作参考，非测量实际索垂；车辆静止示意，颜色参考2012照片，设备铭牌、内部设施和北站实体建筑不在此模型范围。",
+          "cityReviewFinding": "已汇编区块原有考证；细节不足见建模说明。",
+          "independentReview": null,
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 3,
+          "highAngleVisualPhotos": 3,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "shapingba",
+      "name": "重庆市沙坪坝区（磁器口 · 嘉陵江岸）",
+      "adcode": "500106",
+      "landmarks": [
+        {
+          "id": "baolun-temple-main-hall",
+          "name": "宝轮寺大雄宝殿",
+          "tier": "LoD3-Hero",
+          "dossier": "shapingba/building/baolun-temple-main-hall.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:20250521_Baolun_Si.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/20250521_Baolun_Si.jpg/960px-20250521_Baolun_Si.jpg",
+              "title": "File:20250521 Baolun Si.jpg",
+              "author": "Yumeto",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2025-05-21",
+              "viewpoint": "寺院地面",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "寺院前广场正视大雄宝殿，青灰小瓦重檐、木柱斗拱、三门开敞、石台与七阶左右台阶；上层屋面飞檐及脊饰。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 0.0,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons EXIF 0 m 与所在山地不符，作为错误或缺失值；AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。",
+              "cameraLocation": [
+                106.447838,
+                29.584421
+              ]
+            }
+          ],
+          "geometryObserved": [
+            "实景为深色五开间柱网、重檐飞翘、小青瓦、红褐色木门及中间开敞门洞。",
+            "2025 年地面照片可见大殿前台阶及青石广场。OSM 主殿独立轮廓，邻接药师殿保留低模。"
+          ],
+          "remainingFidelityWork": "屋面、柱距和高度依照片及 OSM 比例估算；主殿约12.35米，非测绘高度。暖色檐下微量灯源为夜间呈现估计，寺内真实灯具位置未验证。",
+          "cityReviewFinding": "实景重檐飞翘和红褐色木柱可辨。模型屋瓦和脊饰分布、石阶和斗拱体量参考照片估算；附近药师殿应继续核实正面与屋顶形制，古镇街坊轮廓由城市级上下文补充。",
+          "independentReview": "城市代理已实际目视对比大殿照片、日夜预览。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "chongqing-1949-theater",
+          "name": "重庆1949大剧院",
+          "tier": "LoD3-Hero",
+          "dossier": "shapingba/building/chongqing-1949-theater.json",
+          "photos": [
+            {
+              "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+              "sourceImage": null,
+              "title": "设计团队高位实景图册 006, 007, 013",
+              "author": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+              "license": "Publicly viewable; rights retained by owner; reference only",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "elevated aerial/terrace view, camera platform unspecified",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "高机位剧院平顶圆角椭圆形主厅、周边螺旋坡道与阶梯式广场；红色上部内环，灰白折翼屋面与深色顶环。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "图册未给离地高度；不能认定低于100米。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+              "sourceImage": null,
+              "title": "设计团队夜景图册 002, 018, 017, 029",
+              "author": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+              "license": "Publicly viewable; rights retained by owner; reference only",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "ground or raised plaza",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "暖白色 GRC 斜面、发暗红光的椭圆主厅幕墙、暖金色折翼木纹檐底和幕墙黑色结构件；下部入口满深玻璃。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "设计单位说明主厅长80m、宽72m、高26m。",
+            "高位实况为圆角椭圆红色内环、浅石材外环斜坡围护与宽大公共台阶、玻璃入口和黑色折翼屋面。",
+            "夜景照红色顶环、檐底灯带及暖白浅石 GRC。"
+          ],
+          "remainingFidelityWork": "采用 OSM 外轮廓、80×72×26m主厅尺寸和设计团队多张公开实拍建模；折翼、框架、阶梯的局部角度和面板分格按照片比例近似，旋转舞台及内部未制作。",
+          "cityReviewFinding": "高位照片实见内环红色玻璃及 GRC 外环、折翼，模型已修正红灯与不对称外墙。实际主厅圆角矩形略别于参数化椭圆、螺旋广场及折翼屋面细节仍近似。",
+          "independentReview": "设计方高位与夜间图册、最终模型日夜截图比较。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "war-education-museum",
+          "name": "重庆抗战教育博物馆",
+          "tier": "LoD3-Hero",
+          "dossier": "shapingba/building/war-education-museum.json",
+          "photos": [
+            {
+              "source": "https://www.cqnews.net/1/detail/1286113481953042432/app/content_1286113481953042432.html",
+              "sourceImage": null,
+              "title": "四川省立教育学院旧址照片",
+              "author": "李波主编《重庆抗战遗址遗迹图文集》，重庆大学出版社；华龙网刊载",
+              "license": "Publicly viewable; rights retained by owner; reference only",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "lower terrace looking upward",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "两层砖木混合主楼，灰砖或灰色墙面、纵向深色细格窗、墙体竖向窄凸带，双坡屋面及翘角、前方石台与雕饰栏杆、侧面下山阶梯。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "AGL未知；图文集照片无飞行元数据。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "原址保存两栋南北向砖木建筑，东栋432平方米、西栋390平方米。",
+            "照片显示馆楼两层、纵向细格玻璃窗、墙面分柱、坡屋顶飞翘角檐、横向石栏杆和侧向台阶。",
+            "保留 OSM 1465788585 独立主馆轮廓，邻近校园建筑依 OSM 保留。"
+          ],
+          "remainingFidelityWork": "立面和台阶比例依据图文集照片推算，屋顶最高点约12米，非测绘尺寸；夜间入口照明是简化估计，无现场夜灯布局证据。其余旧校址建筑保留原轮廓 LoD2。",
+          "cityReviewFinding": "照片真实二层砖木立面和狭窄细格窗、侧面台阶与栏杆已对照；目前屋顶脊饰与墙面细节仍是比例近似，缺少高位屋顶与可识别夜景实拍。",
+          "independentReview": "旧址图文集照片与模型预览比较。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    },
+    {
+      "district": "yuzhong",
+      "name": "重庆市渝中区（朝天门 · 洪崖洞 · 两江交汇）",
+      "adcode": "500103",
+      "landmarks": [
+        {
+          "id": "raffles-city",
+          "name": "重庆来福士广场",
+          "tier": "LoD3-Hero",
+          "dossier": "yuzhong/building/raffles-city.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Crystal_sky_bridge_of_Raffles_City_Chongqing%2C_close_view.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Crystal_sky_bridge_of_Raffles_City_Chongqing%2C_close_view.jpg/960px-Crystal_sky_bridge_of_Raffles_City_Chongqing%2C_close_view.jpg",
+              "title": "File:Crystal sky bridge of Raffles City Chongqing, close view.jpg",
+              "author": "Deepak-nsk",
+              "license": "CC0-1.0",
+              "openLicenseConfirmed": true,
+              "date": null,
+              "viewpoint": "仰角近景；定位/海拔元数据与图像视角需进一步核实",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "银白竖向翼缘与蓝灰玻璃构成弧形立面，天空廊的真实椭圆截面钢肋密集，结构向四座支承塔延伸。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 325.588,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": 98.293,
+                "evidence": "HONOR BVL-N49 手机，2026-07-29；Commons EXIF、摄影人注明透视修正及旋转。画面自下仰视，有道路标识与前景低屋。地面采样227.295m，名义差98.293m；海拔精度及高程基准不确定，不能证明高位无人机或≤100m AGL。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Raffles_City_Chongqing_from_Yangtze_River.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Raffles_City_Chongqing_from_Yangtze_River.jpg/960px-Raffles_City_Chongqing_from_Yangtze_River.jpg",
+              "title": "File:Raffles City Chongqing from Yangtze River.jpg",
+              "author": "Junyi Lou",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": null,
+              "viewpoint": "长江游船，镜头离水面高度未知。",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "2019年从长江游船看朝天门，北侧两座超高塔与沿弧排列的六座浅色框玻璃塔、半岛坡地入口和裙房。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 195.838,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "城市复核 Commons EXIF 报告海拔 195.838 m；原照片高度基准及绝对精度未证实，不能作为离地高度。长江游船，镜头离水面高度未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.archdaily.com/943495/raffles-city-chongqing-safdie-architects",
+              "sourceImage": "https://images.adsttc.com/media/images/5f08/7e4b/b357/65c9/0e00/01f9/medium_jpg/66200_SA_RCCQ_Exterior_N17.jpg?1594392125",
+              "title": "Raffles City Chongqing / Safdie Architects, Exterior N17",
+              "author": "Safdie Architects / ArchDaily project photographer (see credited project page)",
+              "license": "Reference-only (rights retained, no image redistribution)",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "高位实拍，飞行或邻楼视角及离地高度未公布。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "高位斜俯拍，八座塔沿扇形布置；两座354m塔在水晶廊的江岸侧，四座同高支撑塔沿弧形成完整框架，两端塔明显较矮。可见裙房的阶梯、圆弧屋面中庭和植被。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "高位实拍，飞行或邻楼视角及离地高度未公布。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://www.archdaily.com/943495/raffles-city-chongqing-safdie-architects",
+              "sourceImage": "https://images.adsttc.com/media/images/5f08/7fca/b357/65c9/0e00/0204/medium_jpg/66200_SA_RCCQ_N72.jpg?1594392509",
+              "title": "Raffles City Chongqing / Safdie Architects, N72",
+              "author": "Safdie Architects / project photographer (see credited project page)",
+              "license": "Reference-only (rights retained, no image redistribution)",
+              "openLicenseConfirmed": false,
+              "date": null,
+              "viewpoint": "俯视高位实拍，AGL未知。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "高位侧视展示水晶廊贯穿四座较矮弧形塔，密集银色外肋；北侧两座高塔外轮廓竖直收束，银色屋面框架围绕深色机房。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "俯视高位实拍，AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "CTBUH记录两座北塔354.5m，四座支承塔约256m，两端塔约228m。开发商文件说明长廊约300m×32.5m×26.5m、位于约250m层，四塔支承并连接两座高塔。",
+            "设计方高位实拍显示八塔扇形平面、银白竖肋和蓝灰幕墙、玻璃椭圆廊体与横向钢肋、地面坡地裙房露台及植被。",
+            "近景 CC0 照片可见密集弧形廊体钢肋、真实竖向立面框架。夜间设计方高位实景显示暖光窗口和竖向灯带。"
+          ],
+          "remainingFidelityWork": "采用2026-12-30 OSM的八塔边界、商场外围轮廓与水晶廊交接位置。商场地下外围用于坡地挡土，五层裙房和退台屋顶近似其外部体量，未复刻内部。 底座采用估计的公开塔楼入口标高195.0m EGM2008。裙房最低侧185.0m由GLO-30过滤地形的外围低点推定（外围约185–231m），因此当地裙房基础下沉至约182.2m，模型相对入口基准为−12.8m并达到实际低侧地面以下2.8m，高塔模型本体高354.5m。四塔统一延伸至250m层长廊，官方高度256m对应屋顶上部构造。 弧度、楼层分格、裙房各层标高、连桥端点的细部由高位/近景实拍估计，长廊采用四顶中心拟合弧线、公开长宽高，未取得施工测量数据。 高位照片GPS标高与地形差约98.3m但基准未知，不能作为经验证低空飞行照片。其他设计方高位照片相机AGL未公布。",
+          "cityReviewFinding": "八塔大小关系、弧线天桥和商场岸线总体符合设计照片。原照片中部分塔身向江方向有明显弧形倾斜，局部裙房大露台、椭圆天桥密集交叉钢肋及玻璃反射比模型更细；建议逐塔对齐立面轮廓与退台。",
+          "independentReview": "来福士项目 N17 高位外景、Crystal close view、长廊内景图及渲染截图已重看。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "hongyadong",
+          "name": "洪崖洞",
+          "tier": "LoD3-Hero",
+          "dossier": "yuzhong/building/hongyadong.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg/960px-202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg",
+              "title": "File:202308 Hongya Cave at night from Qiansimen Bridge.jpg",
+              "author": "Jonashtand",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": null,
+              "viewpoint": "地理标注 106.576300,29.566047，千厮门大桥高位固定视点。实际相机AGL未知。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2023年千厮门桥夜景，灰瓦檐、屋脊和栏杆沿层层错落的临江吊脚楼形成暖金轮廓，室内窗口与红灯笼形成局部亮点。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 214.072,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "城市复核 Commons EXIF 报告海拔 214.072 m；原照片高度基准及绝对精度未证实，不能作为离地高度。地理标注 106.576300,29.566047，千厮门大桥高位固定视点。实际相机AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6_%E6%B4%AA%E5%B4%96%E6%B4%9E_(25316123467).jpg",
+              "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/%E9%87%8D%E6%85%B6_%E6%B4%AA%E5%B4%96%E6%B4%9E_(25316123467).jpg/960px-%E9%87%8D%E6%85%B6_%E6%B4%AA%E5%B4%96%E6%B4%9E_(25316123467).jpg",
+              "title": "File:重慶 洪崖洞 (25316123467).jpg",
+              "author": "Ann Lee",
+              "license": "CC BY-SA 2.0",
+              "openLicenseConfirmed": true,
+              "date": null,
+              "viewpoint": "斜向俯视滨江道路和多层屋面，桥上/高位视角推断；拍摄点和AGL未知。",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2018年白天高位实景，灰瓦斜屋顶、白墙深木柱、木廊、底层拱券、青色垂直电梯及两层道路清晰可辨。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "斜向俯视滨江道路和多层屋面，桥上/高位视角推断；拍摄点和AGL未知。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "景区官网说明11个公共层、13个建筑层及悬挑梁、雕刻楼廊、半山街市、架空交通。",
+            "千厮门桥日景与夜景展示灰瓦坡面、层叠木构立面、雕花白墙、木廊栏杆、街边拱门、玻璃垂直电梯、坡地台阶。",
+            "临江多层交通和暖金色屋脊、檐口、楼层栏杆照明均可见于桥上实拍。"
+          ],
+          "remainingFidelityWork": "OSM 939578294 的江岸一侧长约190m。模型底座192m EGM2008参考滨江道附近低点，后侧沧白路约240–246m（GLO-30过滤地形推定）。保留原有30m DEM坡面，挡土基墙与连续首排廊楼接至北侧实际足迹边；中层平台约26.5m、38.65m、50m（相对于基座）。受30m栅格无法分辨窄临江街道与建筑地下层限制，底层部分嵌入真实坡形。屋顶最高63.65m，建筑本体高度、各层楼板及室外街道标高未实测。 平面顺建筑地形轴线分段，近似屋顶坡度、转角起翘、开间、栏杆、拱门、阶梯和电梯位置。商业标识、内部商铺及雕刻图案省略；灯具密度与照明控制程序为可调近似。 照片视点为桥面/高位，实际相机AGL未知，未标为经验证≤100m飞行。",
+          "cityReviewFinding": "已有桥上日夜照片可确认纵向台阶、灰瓦飞檐与金黄灯带。因坡削与路面高差，须实测前部道路和层间连接、各排屋顶的退台关系。",
+          "independentReview": "引用地区代理目视考证；城市复核未另外重看该组原图。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 2,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        },
+        {
+          "id": "qiansimen-bridge",
+          "name": "千厮门嘉陵江大桥",
+          "tier": "LoD3-Hero",
+          "dossier": "yuzhong/building/qiansimen-bridge.json",
+          "photos": [
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:千厮门嘉陵江大桥_2550.jpg",
+              "sourceImage": null,
+              "title": "千厮门嘉陵江大桥_2550.jpg",
+              "author": "David290",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2019-05-26",
+              "viewpoint": "无人机高位航拍",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "可见桥塔、桥面车道、桁架、桥头位置和洪崖洞山体高差。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 416.245,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons EXIF DJI FC220，2019-05-26；GPS高度是海拔，无相机所在点离地高度或地形/高程基准证据。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Qiansimen_Bridge_at_night_20251027.jpg",
+              "sourceImage": null,
+              "title": "Qiansimen_Bridge_at_night_20251027.jpg",
+              "author": "DvTor8303",
+              "license": "CC0",
+              "openLicenseConfirmed": true,
+              "date": "2025-10-27",
+              "viewpoint": "洪崖洞地面视角，相机高度未知",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "单索面两侧扇形索、塔身暖色光与桁架红色轮廓灯。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "洪崖洞地面视角，相机高度未知",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            },
+            {
+              "source": "https://commons.wikimedia.org/wiki/File:Qiansimen_Bridge.jpg",
+              "sourceImage": null,
+              "title": "Qiansimen_Bridge.jpg",
+              "author": "HoweyYuan",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "date": "2024-07-22",
+              "viewpoint": "近桥面高位",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "混凝土塔腿截面向上渐窄，两侧人行道和桁架内侧夜间灯具。",
+              "cameraHeight": {
+                "aboveSeaLevelM": 211.623,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Commons EXIF 海拔，非AGL。",
+                "verifiedWithin100mAGL": false
+              },
+              "visualInspection": "按区块建筑档案的原代理目视记录汇总；本次城市审核未单独重看每张原图。"
+            }
+          ],
+          "geometryObserved": [
+            "主桥720米，桥跨88+312+240+80米，主塔高182米，10对单索面拉索。",
+            "外轮廓为天梭形，浅灰混凝土两腿在下部与顶部汇合；上端设透空钢锚箱。",
+            "橙红色三角钢桁，16米标准节间，桁宽15米，主桥一般段宽24米。",
+            "人行道每侧3米，钢护栏1.3米，双轨中心间距4.6米。",
+            "夜间上、下弦边缘连续橙红灯线，节点投光，塔身暖白光；日间桁梁红橙色、桥塔浅灰。"
+          ],
+          "remainingFidelityWork": "采用 OSM 两幅桥道路（345984427、804790928、1499800768）测定平面方向。两端 Copernicus GLO-30 DSM 约232.83和229.63米（EGM2008），采用线性桥面坡度；水位按DSM产品168米。塔中心坐标按两幅道路塔位中点；156米塔基参考高度、引桥延长段、桩基、钢桁深度及灯具细节为照片和设计资料近似，无测量水深或工程设计标高。原始照片仅目视参考，未分发任何照片像素。",
+          "cityReviewFinding": "无人机照片GPS海拔约416.245m，有实证的无人机型号，未获高度相对于地面的资料。桥面与江岸高差、主塔和索位置还需工程标高。",
+          "independentReview": "Commons网页 EXIF 独立复核。",
+          "scope": "外观与地形关系参数化观察，未进行实景测绘、摄影测量或逐像素配准。",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "highAngleVisualPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0
+        }
+      ]
+    }
+  ]
+}

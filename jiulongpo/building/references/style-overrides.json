@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/chongqing/chongqing/jiulongpo",
+  "generatedAt": "2026-12-31T14:20:06Z",
+  "summary": {
+    "totalOverrides": 19,
+    "byArchetype": {
+      "civic_arena_hub": 2,
+      "industrial_depot": 12,
+      "academic_campus": 1,
+      "commercial_mall": 1,
+      "modern_curtain_tower": 1,
+      "financial_gold_tower": 1,
+      "tech_headquarters": 1
+    }
+  },
+  "overrides": {
+    "543831929": {
+      "osmId": "543831929",
+      "name": "重庆美术馆",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "川美当代美术馆实际红褐色砖面与平顶，LoD3中进一步复原。",
+      "inferenceSource": "https://www.scfai.edu.cn/museum/zqddmsg/gywm.htm"
+    },
+    "1073035571": {
+      "osmId": "1073035571",
+      "name": "重庆发电厂出渣房",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "1073035572": {
+      "osmId": "1073035572",
+      "name": "重庆发电厂吸收塔",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 13,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "1497548234": {
+      "osmId": "1497548234",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "bd7d4cbd-b1f8-4478-9e8b-614bb5036c71": {
+      "osmId": "bd7d4cbd-b1f8-4478-9e8b-614bb5036c71",
+      "name": "",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "501艺术基地与多个艺术展览场所的相邻大体量；按改造画廊建筑风貌的类型推断，具体用途未知。",
+      "inferenceSource": "https://www.openstreetmap.org/node/2722779514"
+    },
+    "d3556824-9eaa-4cbc-9ea1-93bdceba34be": {
+      "osmId": "d3556824-9eaa-4cbc-9ea1-93bdceba34be",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "原川美黄桷坪校区内邻近美术馆的教学用地建筑，按红砖学术建筑风貌近似。",
+      "inferenceSource": "https://www.scfai.edu.cn/museum/zqddmsg/gywm.htm"
+    },
+    "b8ebc4fc-ed2c-48e3-b612-07b895278762": {
+      "osmId": "b8ebc4fc-ed2c-48e3-b612-07b895278762",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "黄桷坪正街邻接的大面积沿街楼体，以实景沿街建筑的低层商业和上部石色墙面为风貌线索；未验证商场身份。",
+      "inferenceSource": "https://commons.wikimedia.org/wiki/File:Grafitti_Street,_Tuyajie,_Jiulongpo,_Huangjueping,_Chongqing,_People%27s_Republic_of_China.jpg"
+    },
+    "7d8ffac4-8951-45ca-95dd-f06bf41b324a": {
+      "osmId": "7d8ffac4-8951-45ca-95dd-f06bf41b324a",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "艺术区相邻建筑采用现代低层石面及条窗类型，实际立面未逐栋核实。",
+      "inferenceSource": "https://commons.wikimedia.org/wiki/File:Grafitti_Street,_Tuyajie,_Jiulongpo,_Huangjueping,_Chongqing,_People%27s_Republic_of_China.jpg"
+    },
+    "2dbe7234-9276-4a57-8851-339555e5ee8f": {
+      "osmId": "2dbe7234-9276-4a57-8851-339555e5ee8f",
+      "name": "",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "本地较大多层楼体的暖杏色墙面预设，依据黄桷坪历史街照风貌推断。使用九类型中的暖色预设，具体建筑功能未确认。",
+      "inferenceSource": "https://commons.wikimedia.org/wiki/File:Grafitti_Street,_Tuyajie,_Jiulongpo,_Huangjueping,_Chongqing,_People%27s_Republic_of_China.jpg"
+    },
+    "90cf2cd5-96aa-4487-8f85-f1ef6bfcafd9": {
+      "osmId": "90cf2cd5-96aa-4487-8f85-f1ef6bfcafd9",
+      "name": "",
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "铁路及艺术工业区较规整的多层楼体，采用灰白石面办公室预设作可视类型变化。未验证科技总部用途。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html"
+    },
+    "a2634b0c-120f-431c-a0f7-f1f44dfa8b9a": {
+      "osmId": "a2634b0c-120f-431c-a0f7-f1f44dfa8b9a",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 11,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "90bef885-79f7-436f-b564-f0b04a5b60d3": {
+      "osmId": "90bef885-79f7-436f-b564-f0b04a5b60d3",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 10,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "cf00a112-cfbb-4d6f-9374-76216ce54820": {
+      "osmId": "cf00a112-cfbb-4d6f-9374-76216ce54820",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 12,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "7675323b-c416-4a9a-8e2d-e49a457bba44": {
+      "osmId": "7675323b-c416-4a9a-8e2d-e49a457bba44",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 9,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "ce27ec8c-3d26-4c0f-8aae-ba37b6d5e8ce": {
+      "osmId": "ce27ec8c-3d26-4c0f-8aae-ba37b6d5e8ce",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 7.5,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "cf526d42-1e76-40ec-8932-6a32ce5f1ae1": {
+      "osmId": "cf526d42-1e76-40ec-8932-6a32ce5f1ae1",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 7.5,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "5b276640-30c5-4146-bc70-e1501038c337": {
+      "osmId": "5b276640-30c5-4146-bc70-e1501038c337",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 7.5,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "45b080ce-5b8b-49c6-a0a1-90885d9bb675": {
+      "osmId": "45b080ce-5b8b-49c6-a0a1-90885d9bb675",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 9,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    },
+    "e1bf08b0-b890-43d0-9c1b-ededfc7c1c89": {
+      "osmId": "e1bf08b0-b890-43d0-9c1b-ededfc7c1c89",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "flat",
+      "rationale": "原电厂周边低层工业厂房风貌，按2025高位实景的体量比例粗估屋高，具体建筑未逐栋量测。",
+      "inferenceSource": "https://sdj.alighting.com/Project/show/2641.html",
+      "heightM": 10,
+      "heightSource": "2025年电厂公开航拍工业附属厂房比例估计；非测绘高度。"
+    }
+  }
+}

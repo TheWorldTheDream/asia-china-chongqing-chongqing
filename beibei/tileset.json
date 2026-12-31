@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.857361937,
+        0.520485108,
+        1.857578358,
+        0.520893515,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.9591897015,
+      -0.2827633578,
+      0.0,
+      0.0,
+      0.1406686113,
+      -0.4771759831,
+      0.8674764682,
+      0.0,
+      -0.245290559,
+      0.8320744946,
+      0.4974782177,
+      0.0,
+      -1565794.3973,
+      5311486.8631,
+      3154357.1478,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.857361937,
+            0.520485108,
+            1.857578358,
+            0.520893515,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.857361937,
+            0.520485108,
+            1.857578358,
+            0.520893515,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.857361937,
+            0.520485108,
+            1.857578358,
+            0.520893515,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.857361937,
+            0.520485108,
+            1.857578358,
+            0.520893515,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.857361937,
+                0.520485108,
+                1.857578358,
+                0.520893515,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.857366853,
+                0.520490185,
+                1.857408741,
+                0.520532073,
+                -20.0,
+                345.49
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.83195412,
+              -0.55484443,
+              0.0,
+              0.0,
+              0.55484443,
+              0.83195412,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -456.013,
+              -1131.676,
+              250.69,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/swu-central-library.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.857459958,
+                0.52056342,
+                1.857501846,
+                0.520605308,
+                -20.0,
+                304.58
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.96231298,
+              0.27194435,
+              0.0,
+              0.0,
+              -0.27194435,
+              0.96231298,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              59.553,
+              -666.548,
+              257.38,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/swu-hongwen-library.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.85744072,
+                0.52055604,
+                1.857482608,
+                0.520597928,
+                -20.0,
+                318.32
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              0.82264052,
+              0.56856185,
+              0.0,
+              0.0,
+              -0.56856185,
+              0.82264052,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -46.977,
+              -713.42,
+              252.72,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/tin-ka-ping-education-college.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

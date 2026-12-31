@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "scoutedAt": "2026-12-31T14:13:16Z",
+  "landmarks": [
+    {
+      "id": "baolun-temple-main-hall",
+      "name": "宝轮寺大雄宝殿",
+      "nameEn": "Baolun Temple Main Hall",
+      "lon": 106.4476945,
+      "lat": 29.5842547,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:20250521 Baolun Si.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20250521_Baolun_Si.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/20250521_Baolun_Si.jpg/960px-20250521_Baolun_Si.jpg",
+          "observation": "寺院前广场正视大雄宝殿，青灰小瓦重檐、木柱斗拱、三门开敞、石台与七阶左右台阶；上层屋面飞檐及脊饰。",
+          "cameraHeightAGLM": null,
+          "date": "2025-05-21",
+          "cameraLocation": [
+            106.447838,
+            29.584421
+          ],
+          "viewpoint": "ground-level courtyard",
+          "heightEvidence": "Commons EXIF 显示海拔0米，与实测地势冲突；AGL未知。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.584255&lng=106.447694&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.584255&mlon=106.447694#map=18/29.584255/106.447694",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.447694,
+            "camLat": 29.583486,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.446816,
+            "camLat": 29.584255,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.447694,
+            "camLat": 29.585024,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.448573,
+            "camLat": 29.584255,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "chongqing-1949-theater",
+      "name": "重庆1949大剧院",
+      "nameEn": "Chongqing 1949 Grand Theater",
+      "lon": 106.4432024,
+      "lat": 29.5838028,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.583803&lng=106.443202&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.583803&mlon=106.443202#map=18/29.583803/106.443202",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.443202,
+            "camLat": 29.583034,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.442324,
+            "camLat": 29.583803,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.443202,
+            "camLat": 29.584572,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.44408,
+            "camLat": 29.583803,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "war-education-museum",
+      "name": "重庆抗战教育博物馆",
+      "nameEn": "Chongqing War of Resistance Education Museum",
+      "lon": 106.4479885,
+      "lat": 29.5790001,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.579000&lng=106.447988&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.579000&mlon=106.447988#map=18/29.579000/106.447988",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.447988,
+            "camLat": 29.578231,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.447111,
+            "camLat": 29.579,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.447988,
+            "camLat": 29.579769,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.448866,
+            "camLat": 29.579,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

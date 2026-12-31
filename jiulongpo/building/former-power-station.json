@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500107-former-power-station",
+  "slug": "former-power-station",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/jiulongpo",
+  "adcode": "500107",
+  "name": "原重庆发电厂厂房（重庆美术公园工业遗存）",
+  "nameEn": "Former Chongqing Power Station Industrial Halls",
+  "category": "industrial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.53895,
+    "lat": 29.48479,
+    "baseAltM": 213.58,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1073035571,
+      "f19c9db3-554a-402f-a9da-0e27239010f7",
+      "7ea626ed-ae4d-42ee-aec9-d2c42e6d74a3",
+      "5a18f00d-13af-4509-ad2d-bbd58b8568c3",
+      "eedfab35-becb-4176-a687-880a325f9aaa",
+      "d0b66893-c7fa-41c0-bf54-8e9d13194a2f",
+      "3e7b36f1-5cfb-4ac7-84a2-47052ebd3837",
+      "6e09fcfa-2f5a-42b5-9727-f8a6c7840c5e"
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "原重庆发电厂厂房（重庆美术公园工业遗存）",
+    "officialNameEn": "Former Chongqing Power Station Industrial Halls",
+    "architecturalHeightM": null,
+    "floors": null,
+    "photoReferences": [
+      {
+        "title": "照明工程图册，DJI_20250320063538_0003_D",
+        "source": "https://sdj.alighting.com/Project/show/2641.html",
+        "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540706_DJI_20250320063538_0003_D.jpg",
+        "observation": "低位斜视厂房：横向带窗的矩形机房、两组开放式方钢架和锅炉弯管、高位斜廊、平台横纵杆及独立屋盖。轮廓红色 LED 包绕钢梁及窗檐。",
+        "viewpoint": "DJI斜视，屋顶及侧立面清晰；离地高度未知",
+        "date": "2025-03-20",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      },
+      {
+        "title": "照明工程图册，DJI_20250319191906_0018_D",
+        "source": "https://sdj.alighting.com/Project/show/2641.html",
+        "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540687_DJI_20250319191906_0018_D.jpg",
+        "observation": "厂区钢结构近景：独立钢架、多个高位设备管及层间平台，在钢架外沿和班台有明亮连续灯线。",
+        "viewpoint": "DJI高位斜视，离地高度未知",
+        "date": "2025-03-19",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      },
+      {
+        "title": "照明工程图册，DJI_20250320064137_0017_D",
+        "source": "https://sdj.alighting.com/Project/show/2641.html",
+        "imageUrl": "https://alighting-img1-1258245685.cos.ap-guangzhou.myqcloud.com/award/project/2026-1/0_1768540717_DJI_20250320064137_0017_D-%E5%B7%B2%E5%A2%9E%E5%BC%BA-%E9%99%8D%E5%99%AA.jpg",
+        "observation": "双塔为细长锥形混凝土圆筒，顶部较细，共有五层以上环形平台。高段呈蓝白格栅发光，低段红色泛光；厂房屋顶为连续灰色长条屋面及两组方钢架锅炉房。",
+        "viewpoint": "DJI航拍，向长江方向；离地高度未知",
+        "date": "2025-03-20",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      }
+    ],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ],
+      "signature": "根据公开夜景，在梁边、窗檐、廊边设置独立轮廓灯。",
+      "evidence": "施工方公开工程照片。"
+    },
+    "structuralSystem": "矩形混凝土原机房，钢筋混凝土及钢构锅炉框架、连廊、管道和设备。",
+    "keyFeaturesVerified": [
+      "高位照片可见长条低灰色机房屋面带两个独立突起条带；机房立面为上下深凹横窗。",
+      "双锅炉钢架平台和横向维护步道，方形顶部独立屋盖、上部弯曲风道及降低的运料连廊。",
+      "照明工程夜景为主机房与钢架沿梁水平轮廓灯，立面部分红色泛光。"
+    ],
+    "referenceSources": [
+      "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+      "https://sdj.alighting.com/Project/show/2641.html",
+      "https://www.openstreetmap.org/way/1073035571",
+      "https://doi.org/10.5281/zenodo.8174931"
+    ],
+    "heightNote": "厂房没有取得测绘高度，主机房约22米、钢构设备最高49.06米是照片尺度估算。",
+    "modelingNotes": "依照片比例及 OSM/Overture 可识别厂区轮廓估计机房、框架与辅助设备位置，保持实际工业屋面、钢架、管道和廊道形态。老出渣房标注覆盖东北烟囱点，采用分段围合低体量与中央留空近似，并记录被替换足迹；辅助体量高度及精确边线未测绘。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/former-power-station.glb",
+    "regionPath": "asia/china/chongqing/chongqing/jiulongpo/landmarks/former-power-station.glb",
+    "sha256": "ac016274b038c9684ed816a2acbaeb4cad85759ad09bc75a0ea348c16bf5851c",
+    "bytes": 2067580,
+    "vertices": 53612,
+    "triangles": 28624,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors",
+    "generator": "pipeline/build_chongqing_jiulongpo_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

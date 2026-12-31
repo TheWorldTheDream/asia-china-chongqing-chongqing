@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "asia/china/chongqing/chongqing/nanan",
+  "scoutedAt": "2026-12-31T14:09:46Z",
+  "landmarks": [
+    {
+      "id": "dongshuimen-bridge",
+      "name": "东水门长江大桥",
+      "nameEn": "Dongshuimen Yangtze River Bridge",
+      "lon": 106.5870195,
+      "lat": 29.560615,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Dongshuimen Bridge 20251028 (1).jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "DvTor8303",
+          "license": "CC0",
+          "date": "2025-10-28",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dongshuimen_Bridge_20251028_%281%29.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Dongshuimen_Bridge_20251028_%281%29.jpg/960px-Dongshuimen_Bridge_20251028_%281%29.jpg",
+          "viewpoint": "elevatedStation",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "从新华路索道站拍摄，来源明确；站房海拔约267m为资料值，拍摄点离地高度未知。",
+          "observation": "白色天梭双塔与橙红钢桁梁；两桥塔在桥面附近向左右分叉形成镂空，单平面稀疏斜拉索，南岸桥头坡岸高差实际可见。",
+          "cameraLocation": {
+            "lon": 106.579219,
+            "lat": 29.560572
+          }
+        },
+        {
+          "title": "File:Dongshuimen Bridge over the Yangtze at night, Chongqing.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Deepak-nsk",
+          "license": "CC0",
+          "date": "2026-08-01",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dongshuimen_Bridge_over_the_Yangtze_at_night%2C_Chongqing.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Dongshuimen_Bridge_over_the_Yangtze_at_night%2C_Chongqing.jpg/960px-Dongshuimen_Bridge_over_the_Yangtze_at_night%2C_Chongqing.jpg",
+          "viewpoint": "riverbankStreet",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "南岸地面江景，来源给相机坐标，拍摄离地高度未知。",
+          "observation": "橙红色桁架夜景化为连续红色灯带，桥塔主体保持白色并有暖色照亮，双塔与两岸天际线。",
+          "cameraLocation": {
+            "lon": 106.589753,
+            "lat": 29.557776
+          }
+        },
+        {
+          "title": "File:View of Dongshuimen bridge from Baixiang Ju Chongqing.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Marym1718",
+          "license": "CC BY-SA 4.0",
+          "date": "2025-10-11",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_of_Dongshuimen_bridge_from_Baixiang_Ju_Chongqing.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/View_of_Dongshuimen_bridge_from_Baixiang_Ju_Chongqing.jpg/960px-View_of_Dongshuimen_bridge_from_Baixiang_Ju_Chongqing.jpg",
+          "viewpoint": "elevatedBuilding",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "白象居建筑内高处向东拍摄，楼层与离地高度未注明。",
+          "observation": "桥上层桥面与橙色下层桁架清晰，两塔高低关系、长江两岸坡地建筑位置可见。",
+          "cameraLocation": {
+            "lon": 106.581339,
+            "lat": 29.559111
+          }
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.560615&lng=106.587019&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.560615&mlon=106.587019#map=18/29.560615/106.587019",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.587019,
+            "camLat": 29.559846,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.586142,
+            "camLat": 29.560615,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.587019,
+            "camLat": 29.561384,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.587897,
+            "camLat": 29.560615,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "baoen-pagoda",
+      "name": "觉林寺报恩塔",
+      "nameEn": "Juelin Temple Baoen Pagoda",
+      "lon": 106.5950167,
+      "lat": 29.5638781,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:远眺报恩塔与南岸清水溪谷地.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Lucretiuscai",
+          "license": "CC BY-SA 4.0",
+          "date": "2018-05-03",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg/960px-%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg",
+          "viewpoint": "elevatedValleyView",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "越过前景屋顶拍摄，具体楼层、定位和离地高度未记录。",
+          "observation": "谷地内九层八方塔自底至顶递减收分，阶梯式石檐和金属宝顶轮廓；此图为2019–2020修缮之前色彩，塔身偏红褐。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.563878&lng=106.595017&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.563878&mlon=106.595017#map=18/29.563878/106.595017",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.595017,
+            "camLat": 29.563109,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.594139,
+            "camLat": 29.563878,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.595017,
+            "camLat": 29.564647,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.595895,
+            "camLat": 29.563878,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "yangtze-cableway-south",
+      "name": "长江索道南站",
+      "nameEn": "Yangtze River Cableway South Station",
+      "lon": 106.5898241,
+      "lat": 29.5555702,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:重庆市长江索道位于南岸区龙门浩的索道站.JPG",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Limingqimonkey",
+          "license": "CC BY-SA 3.0",
+          "date": "2012-03-17",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG/960px-%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG",
+          "viewpoint": "elevatedCablewayApproach",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "沿索道方向高处实拍站房，摄影设备高度和座舱位置未知。",
+          "observation": "上部宽矩形开放式索机入口，巨型混凝土框架和裸露轮组，红色水平窗带、底部混凝土楼层构件及邻近山坡。"
+        },
+        {
+          "title": "File:Chongqing Changjiang Cableway 20180430 114902.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "Qa003qa003",
+          "license": "CC BY-SA 4.0",
+          "date": "2018-04-30",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway_20180430_114902.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Chongqing_Changjiang_Cableway_20180430_114902.jpg/960px-Chongqing_Changjiang_Cableway_20180430_114902.jpg",
+          "viewpoint": "elevatedNorthTerminal",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "新华路北站附近已记录坐标，拍摄高度未知。",
+          "observation": "四根载重索与牵引线顺坡高低落向南岸，沿江住宅天际线。",
+          "cameraLocation": {
+            "lon": 106.578992,
+            "lat": 29.560794
+          }
+        },
+        {
+          "title": "File:Chongqing Changjiang Cableway.jpg",
+          "discoveryMode": "visualReview",
+          "artistHtml": "慕尼黑啤酒",
+          "license": "CC BY 3.0",
+          "date": "2012-03-27",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway.jpg",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Chongqing_Changjiang_Cableway.jpg/960px-Chongqing_Changjiang_Cableway.jpg",
+          "viewpoint": "elevatedCablewayStation",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "高处俯向长江与缆车，具体离地高度未知。",
+          "observation": "黄白色四面玻璃座舱、红色饰条、黑色梯架与悬挂式滚轮总成，双承载钢索。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=29.555570&lng=106.589824&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=29.555570&mlon=106.589824#map=18/29.555570/106.589824",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": 106.589824,
+            "camLat": 29.554801,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": 106.588946,
+            "camLat": 29.55557,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": 106.589824,
+            "camLat": 29.556339,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": 106.590702,
+            "camLat": 29.55557,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

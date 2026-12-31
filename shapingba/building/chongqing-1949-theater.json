@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500106-chongqing-1949-theater",
+  "slug": "chongqing-1949-theater",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "adcode": "500106",
+  "name": "重庆1949大剧院",
+  "nameEn": "Chongqing 1949 Grand Theater",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.4432024,
+    "lat": 29.5838028,
+    "baseAltM": 188.094,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1197396157
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "重庆1949大剧院",
+    "architect": "重庆悦集建筑设计事务所",
+    "architecturalHeightM": 26,
+    "floors": null,
+    "structuralSystem": "大型钢结构主厅；GRC人工凿面斜坡围护、双层GRG和夹胶玻璃、钛锌板折翼屋面。",
+    "keyFeaturesVerified": [
+      "设计单位说明主厅长80m、宽72m、高26m。",
+      "高位实况为圆角椭圆红色内环、浅石材外环斜坡围护与宽大公共台阶、玻璃入口和黑色折翼屋面。",
+      "夜景照红色顶环、檐底灯带及暖白浅石 GRC。"
+    ],
+    "referenceSources": [
+      "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+      "https://www.archdaily.cn/cn/991404/zhong-qing-star-1949da-ju-yuan-zhong-qing-yue-ji-jian-zhu-she-ji-shi-wu-suo",
+      "https://www.openstreetmap.org/way/1197396157",
+      "https://bbs.co188.com/thread-10198023-1-1.html"
+    ],
+    "photoReferences": [
+      {
+        "title": "设计团队高位实景图册 006, 007, 013",
+        "artistHtml": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+        "license": "Publicly viewable; rights retained by owner; reference only",
+        "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+        "observation": "高机位剧院平顶圆角椭圆形主厅、周边螺旋坡道与阶梯式广场；红色上部内环，灰白折翼屋面与深色顶环。",
+        "cameraHeightAGLM": null,
+        "viewpoint": "elevated aerial/terrace view, camera platform unspecified",
+        "heightEvidence": "图册未给离地高度；不能认定低于100米。"
+      },
+      {
+        "title": "设计团队夜景图册 002, 018, 017, 029",
+        "artistHtml": "PrismImage（谷德图册；建筑设计：悦集建筑设计事务所）",
+        "license": "Publicly viewable; rights retained by owner; reference only",
+        "source": "https://www.gooood.cn/chongqing-1949-grand-theatre-by-yueji-architectural-design-office.htm",
+        "observation": "暖白色 GRC 斜面、发暗红光的椭圆主厅幕墙、暖金色折翼木纹檐底和幕墙黑色结构件；下部入口满深玻璃。",
+        "cameraHeightAGLM": null,
+        "viewpoint": "ground or raised plaza",
+        "heightEvidence": "AGL未知。"
+      }
+    ],
+    "modelingNotes": "采用 OSM 外轮廓、80×72×26m主厅尺寸和设计团队多张公开实拍建模；折翼、框架、阶梯的局部角度和面板分格按照片比例近似，旋转舞台及内部未制作。",
+    "materialIds": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver"
+    ],
+    "nightLighting": {
+      "signature": "红色内环、暖色折翼檐底及入口",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "materials": [
+        "ciqikou_warm_luminaire",
+        "theater_red_luminaire"
+      ],
+      "evidence": "夜间灯位参考剧院设计图册"
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/chongqing-1949-theater.glb",
+    "regionPath": "asia/china/chongqing/chongqing/shapingba/landmarks/chongqing-1949-theater.glb",
+    "sha256": "b9ef19b35a3ebce227cc592bf41f854d0fa024f4174d3bda3ee3e9ccabecfd0a",
+    "bytes": 3996052,
+    "vertices": 104494,
+    "triangles": 53324,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "ciqikou_warm_luminaire",
+      "mat_metal_anodized_silver",
+      "theater_soffit",
+      "mat_glass_clear_structural",
+      "theater_red_grg",
+      "theater_red_luminaire"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_shapingba_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

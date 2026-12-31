@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/shapingba",
+  "name": "重庆市沙坪坝区（磁器口 · 嘉陵江岸）",
+  "nameEn": "Shapingba, Chongqing (Ciqikou and Jialing Riverfront)",
+  "wgs84Origin": {
+    "lon": 106.4475,
+    "lat": 29.5825,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.437,
+    29.575,
+    106.458,
+    29.59
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "baolun-temple-main-hall",
+      "name": "宝轮寺大雄宝殿",
+      "nameEn": "Baolun Temple Main Hall",
+      "file": "landmarks/baolun-temple-main-hall.glb",
+      "wgs84": {
+        "lon": 106.4476945,
+        "lat": 29.5842547,
+        "baseAltM": 195.754
+      },
+      "threejs": {
+        "positionM": [
+          18.845,
+          195.754,
+          -194.5
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -18.845,
+          195.754,
+          -194.5
+        ],
+        "worldEnuPositionM": [
+          18.845,
+          195.754,
+          194.5
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          19450.05,
+          1884.46,
+          19575.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "chongqing-1949-theater",
+      "name": "重庆1949大剧院",
+      "nameEn": "Chongqing 1949 Grand Theater",
+      "file": "landmarks/chongqing-1949-theater.glb",
+      "wgs84": {
+        "lon": 106.4432024,
+        "lat": 29.5838028,
+        "baseAltM": 188.094
+      },
+      "threejs": {
+        "positionM": [
+          -416.384,
+          188.094,
+          -144.409
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          416.384,
+          188.094,
+          -144.409
+        ],
+        "worldEnuPositionM": [
+          -416.384,
+          188.094,
+          144.409
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          14440.94,
+          -41638.44,
+          18809.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "war-education-museum",
+      "name": "重庆抗战教育博物馆",
+      "nameEn": "Chongqing War of Resistance Education Museum",
+      "file": "landmarks/war-education-museum.glb",
+      "wgs84": {
+        "lon": 106.4479885,
+        "lat": 29.5790001,
+        "baseAltM": 191.203
+      },
+      "threejs": {
+        "positionM": [
+          47.33,
+          191.203,
+          387.948
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -47.33,
+          191.203,
+          387.948
+        ],
+        "worldEnuPositionM": [
+          47.33,
+          191.203,
+          -387.948
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -38794.79,
+          4732.96,
+          19120.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

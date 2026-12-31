@@ -1,0 +1,297 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.85878982,
+        0.512735571,
+        1.858870664,
+        0.513135527,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.9588036231,
+      -0.2840697316,
+      0.0,
+      0.0,
+      0.1394052171,
+      -0.4705261152,
+      0.8713044017,
+      0.0,
+      -0.2475112075,
+      0.8354098171,
+      0.4907429466,
+      0.0,
+      -1579934.4882,
+      5332658.6507,
+      3111581.4184,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.85878982,
+            0.512735571,
+            1.858870664,
+            0.513135527,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.85878982,
+            0.512735571,
+            1.858870664,
+            0.513135527,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.85878982,
+            0.512735571,
+            1.858870664,
+            0.513135527,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.85878982,
+            0.512735571,
+            1.858870664,
+            0.513135527,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.85878982,
+                0.512735571,
+                1.858870664,
+                0.513135527,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858828776,
+                0.512783904,
+                1.858870664,
+                0.512825792,
+                -20.0,
+                259.52099999999996
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              96.46,
+              -872.494,
+              195.421,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/huaxi-main-arena.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858792939,
+                0.512796322,
+                1.858834827,
+                0.51283821,
+                -20.0,
+                265.99
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -102.857,
+              -793.63,
+              204.365,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/banan-stadium.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.85879181,
+                0.512755471,
+                1.858833698,
+                0.512797359,
+                -20.0,
+                257.48400000000004
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -109.137,
+              -1053.067,
+              205.824,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/banan-gymnasium.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.85878982,
+                0.512735571,
+                1.858831708,
+                0.512777458,
+                -20.0,
+                253.173
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -120.204,
+              -1179.45,
+              204.653,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/yudong-station.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.858800468,
+                0.512772214,
+                1.858842356,
+                0.512814102,
+                -20.0,
+                245.667
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -60.98,
+              -946.736,
+              204.167,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/moonlight-pavilion.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

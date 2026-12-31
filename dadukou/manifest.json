@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-783f750eea07",
+  "id": "asia/china/chongqing/chongqing/dadukou",
+  "adcode": "500104",
+  "name": "重庆市大渡口区（重钢工业遗址 · 长江崖岸）",
+  "nameEn": "Dadukou, Chongqing (Former Steelworks and Yangtze Cliffs)",
+  "description": "沿义渡路从郭选昌雕塑艺术馆北行，在老重钢型钢厂的桁架、烟囱和煤气柜之间回望长江。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 106.49175,
+    "lat": 29.467,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.4855,
+    29.457,
+    106.498,
+    29.477
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "从长江上空望向重钢崖线和老厂房",
+      "lon": 106.495,
+      "lat": 29.4712,
+      "altM": 392,
+      "headingDeg": 290,
+      "pitchDeg": -14,
+      "distanceM": 740
+    },
+    "drone": {
+      "name": "从煤气柜飞往三座烟囱",
+      "lon": 106.49022,
+      "lat": 29.47589,
+      "altM": 302,
+      "headingDeg": 196,
+      "pitchDeg": -18,
+      "endLon": 106.4892,
+      "endLat": 29.47245,
+      "endAltM": 298
+    },
+    "drive": {
+      "name": "义渡路沿江南行",
+      "lon": 106.4905466,
+      "lat": 29.4734312,
+      "altM": 202.73,
+      "headingDeg": 174,
+      "pitchDeg": -2,
+      "endLon": 106.4907102,
+      "endLat": 29.4721456,
+      "endAltM": 201.72
+    },
+    "walk": {
+      "name": "筑梦大道东侧 · 博物馆外",
+      "lon": 106.4864204,
+      "lat": 29.4730763,
+      "altM": 219.35,
+      "headingDeg": 92,
+      "pitchDeg": 2,
+      "endLon": 106.4864384,
+      "endLat": 29.4727468,
+      "endAltM": 214.55
+    },
+    "cruise": {
+      "name": "从长江看原重钢型钢厂",
+      "lon": 106.4949218,
+      "lat": 29.4685963,
+      "altM": 170,
+      "headingDeg": 276,
+      "pitchDeg": 7,
+      "endLon": 106.4953858,
+      "endLat": 29.4757523,
+      "endAltM": 170
+    },
+    "rafting": {
+      "name": "顺长江北行",
+      "lon": 106.4943444,
+      "lat": 29.4611452,
+      "altM": 170,
+      "headingDeg": 4,
+      "pitchDeg": 0,
+      "endLon": 106.4949218,
+      "endLat": 29.4685963,
+      "endAltM": 170
+    }
+  },
+  "stats": {
+    "buildingsCount": 380,
+    "buildingsMidCount": 376,
+    "landmarkCutouts": 4,
+    "landmarksCount": 4,
+    "heightSources": {
+      "osm": 0,
+      "dsm": 63,
+      "typology": 317
+    },
+    "buildingArchetypes": {
+      "industrial_depot": 6,
+      "residential_balcony_tower": 140,
+      "modern_curtain_tower": 99,
+      "academic_campus": 53,
+      "jiangnan_heritage": 71,
+      "civic_arena_hub": 2,
+      "financial_gold_tower": 1,
+      "commercial_mall": 2,
+      "tech_headquarters": 2
+    },
+    "maxBuildingHeightM": 47.6,
+    "elevationRangeM": [
+      170.0,
+      293.432
+    ],
+    "bytes": {
+      "terrainLow": 221452,
+      "terrainMid": 858932,
+      "water": 5524,
+      "roads": 311704,
+      "buildingsLow": 477640,
+      "buildingsMid": 1148796
+    },
+    "triangles": {
+      "terrainLow": 4796,
+      "terrainMid": 21996,
+      "water": 97,
+      "roads": 3084,
+      "buildingsLow": 4928,
+      "buildingsMid": 14808
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik Chongqing, 2026-12-30T21:21:26Z. Whole building footprints and tags, roads, water polygons and Yangtze River centerline. Derived database under ODbL 1.0."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "fb9edd4e3fb4de612dde147323c8f7bb99113a5a457fa1fb6fd875ddd17806a1",
+      "notes": "Overture buildings, partition 00466, local subset [106.426,29.369,106.612,29.599]. Only East Asian Buildings added to Geofabrik OSM. Supplementary outlines retain GERS IDs. Prefer OSM where footprints substantially overlap. The merged vector database remains under ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric architecture. Photographs were studied only; see building/references/reviewed.json."
+    }
+  ],
+  "waterLevelM": 170,
+  "lighting": {
+    "glassGain": 0.095,
+    "facadeGain": 0.52,
+    "roadGain": 0.16
+  },
+  "maxShipOffsetM": 30
+}

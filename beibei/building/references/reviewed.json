@@ -1,0 +1,263 @@
+{
+  "photos": {
+    "16912": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/16912.htm",
+      "observation": "浅灰白色层板线和错位深窗框围合蓝灰玻璃，顶部有格架。",
+      "use": "Visual observation only"
+    },
+    "16889": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/16889.htm",
+      "observation": "白色窗墩与浅蓝色窗间墙。",
+      "use": "Visual observation only"
+    },
+    "2334": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/2334.htm",
+      "observation": "米白楼翼设方盒遮阳，入口青绿色竖肋。",
+      "use": "Visual observation only"
+    },
+    "2390": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/2390.htm",
+      "observation": "1986 年白南楼，竖向暗灰隔墙分隔绿色长排窗，窗下设金属格栅。",
+      "use": "Visual observation only"
+    },
+    "2389": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/2389.htm",
+      "observation": "1954 年漱溟楼，浅色石墙衬托高窗、雕塑与前阶。照片中后方较高建筑需区分。",
+      "use": "Visual observation only"
+    },
+    "2367": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/2367.htm",
+      "observation": "第 22 教学楼的低翼有黄蓝两色水平带，B 栋则为浅灰色，两翼采用统一浅色材质近似。",
+      "use": "Visual observation only"
+    },
+    "2366": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/2366.htm",
+      "observation": "明德楼为计算机、软件等院系合用的高层教学楼。以技术办公楼模型近似，保留棕色窗间墙和白色横向分隔。",
+      "use": "Visual observation only"
+    },
+    "16899": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/16899.htm",
+      "observation": "1951 年八一楼，白墙、深色坡顶、三角门楣和高柱。借用白墙灰瓦材质，非江南地方建筑认定。",
+      "use": "Visual observation only"
+    },
+    "drone": {
+      "descriptionUrl": "https://physics.swu.edu.cn/info/1362/5116.htm",
+      "observation": "中心图书馆邻近宿舍组团为长条形，浅灰色实墙、连续深色窗口和小间距分格，采用现代宿舍材质。",
+      "use": "Visual observation only"
+    },
+    "li-garden": {
+      "descriptionUrl": "https://www.openstreetmap.org/way/843421755",
+      "observation": "OSM 标注的一层商业餐饮街，借用商业裙房模型，未核实外立面。",
+      "use": "OSM building use only. Façade inferred."
+    },
+    "tennis": {
+      "descriptionUrl": "https://www.openstreetmap.org/way/843421803",
+      "observation": "OSM 标注网球中心。体育设施模型仅用于体量，未发现穹顶证据。",
+      "use": "OSM building use only. Façade inferred."
+    },
+    "campus-service": {
+      "descriptionUrl": "https://www.openstreetmap.org/way/843421757",
+      "observation": "OSM 校内服务用房、学生餐厅与生物学大楼，采用浅色校舍近似。",
+      "use": "OSM building use only. Façade inferred."
+    },
+    "commonsHong": {
+      "title": "File:Lib in SWU.jpg",
+      "discoveryMode": "manual-review",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lib_in_SWU.jpg",
+      "artistHtml": "广州阿沾",
+      "license": "CC BY-SA 4.0",
+      "observation": "2015 年正视入口照片。浅蓝窗间墙和白色窗墩，门前有银色雕塑，旧门柱为红色。"
+    },
+    "16886": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/16886.htm",
+      "observation": "实德楼 B 栋的浅色纵向分隔，浅灰窗台下排列外机。"
+    },
+    "16887": {
+      "descriptionUrl": "https://www.swu.edu.cn/info/1153/16887.htm",
+      "observation": "荟文楼的高侧采光庭院与浅色弧形廊道，室内照片不作为外墙材质凭据。"
+    }
+  },
+  "landmarkViews": {
+    "swu-central-library": [],
+    "swu-hongwen-library": [
+      "commonsHong"
+    ],
+    "tin-ka-ping-education-college": []
+  },
+  "overrides": {
+    "350242168": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "16912",
+      "heightM": 64.8,
+      "heightSource": "Estimated from SWU photos, see landmark dossier"
+    },
+    "843421780": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "16889",
+      "heightM": 17.2,
+      "heightSource": "Estimated from SWU photos, see landmark dossier"
+    },
+    "368605817": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2334",
+      "heightM": 35.6,
+      "heightSource": "Estimated from SWU photos, see landmark dossier"
+    },
+    "843421766": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2390"
+    },
+    "843421806": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2389"
+    },
+    "843421731": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2367"
+    },
+    "843465238": {
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "2366"
+    },
+    "368589379": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_jiangnan_whitewall",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "pitched",
+      "reference": "16899"
+    },
+    "843421743": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421745": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421746": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421747": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421748": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421749": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421750": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421751": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "drone"
+    },
+    "843421755": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "li-garden"
+    },
+    "843421803": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "tennis"
+    },
+    "843421757": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service"
+    },
+    "843465223": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service"
+    },
+    "843465271": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service"
+    },
+    "843465284": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service"
+    },
+    "945464582": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service"
+    },
+    "13814006": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "reference": "campus-service"
+    }
+  }
+}

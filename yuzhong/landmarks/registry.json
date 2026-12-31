@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/yuzhong",
+  "landmarks": [
+    {
+      "id": "raffles-city",
+      "name": "重庆来福士广场",
+      "nameEn": "Raffles City Chongqing",
+      "category": "tower",
+      "file": "landmarks/raffles-city.glb",
+      "lon": 106.5834826,
+      "lat": 29.5677634,
+      "baseAltM": 195.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        661717188,
+        661717190,
+        661717191,
+        748910916,
+        748910917,
+        748910918,
+        748910919,
+        748910920,
+        748910921,
+        1307164454
+      ],
+      "heightM": 354.5,
+      "description": "朝天门两江交汇处的八座曲面帆塔、五层购物中心和长300m的水晶空中廊体。",
+      "descriptionEn": "Eight curved sail towers with a five-level mall and the 300-metre Crystal sky conservatory.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_yuzhong_raffles.py",
+      "license": "CC-BY-4.0",
+      "extentRadiusM": 245,
+      "focusYawDeg": 138,
+      "focusDistanceM": 795,
+      "focusPitchDeg": 15
+    },
+    {
+      "id": "hongyadong",
+      "name": "洪崖洞",
+      "nameEn": "Hongyadong",
+      "category": "civic",
+      "file": "landmarks/hongyadong.glb",
+      "lon": 106.5753389,
+      "lat": 29.5650514,
+      "baseAltM": 192.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        939578294
+      ],
+      "heightM": 64.0,
+      "description": "沿嘉陵江悬崖而上的十一公共层吊脚楼街市，以灰瓦、木廊、临江拱门与暖金檐灯组成。",
+      "descriptionEn": "An eleven-public-level stepped stilt-house complex, with tiled roofs, timber galleries, masonry archways and golden eave lighting.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_yuzhong_hongya.py",
+      "license": "CC-BY-4.0",
+      "extentRadiusM": 110,
+      "focusYawDeg": -150,
+      "focusDistanceM": 320,
+      "focusPitchDeg": 8
+    },
+    {
+      "id": "qiansimen-bridge",
+      "name": "千厮门嘉陵江大桥",
+      "nameEn": "Qiansimen Jialing River Bridge",
+      "category": "bridge",
+      "file": "landmarks/qiansimen-bridge.glb",
+      "lon": 106.574425,
+      "lat": 29.569881,
+      "baseAltM": 156.0,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 2,
+      "replacesOsmIds": [],
+      "extentRadiusM": 575,
+      "heightM": 182,
+      "focusYawDeg": 90,
+      "focusDistanceM": 870,
+      "focusPitchDeg": 10,
+      "description": "独塔天梭造型、国际橙双层公轨钢桁梁、十对单索面斜拉索与夜景灯带。",
+      "descriptionEn": "A spindle-shaped tower carries a double-deck orange steel truss with a single plane of stay cables.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_yuzhong_qiansimen.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 77808,
+        "triangles": 38832,
+        "primitives": 9,
+        "bytes": 2967196
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik 2026-12-30T21:21:26Z. Extracted genuine OSM building, road, bridge, river ways and polygons. Includes context on both banks, not the entire administrative area."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original procedural architecture and geography compilation; photos consulted for facts and appearance, no reference imagery included."
+    }
+  ]
+}

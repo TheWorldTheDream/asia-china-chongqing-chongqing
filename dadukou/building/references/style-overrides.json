@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "generatedAt": "2026-12-31T14:11:48Z",
+  "summary": {
+    "totalOverrides": 14,
+    "byArchetype": {
+      "modern_curtain_tower": 1,
+      "industrial_depot": 6,
+      "civic_arena_hub": 2,
+      "financial_gold_tower": 1,
+      "commercial_mall": 2,
+      "tech_headquarters": 2
+    }
+  },
+  "overrides": {
+    "1010408311": {
+      "osmId": "1010408311",
+      "name": "郭选昌雕塑艺术馆",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1562987785": {
+      "osmId": "1562987785",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "note": "工业园附近的大跨度长条体量以银灰工业板材表现。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "a40363d4-6dce-42ae-ae4b-1d4137ab9861": {
+      "osmId": "a40363d4-6dce-42ae-ae4b-1d4137ab9861",
+      "name": "",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_shell_ptfe_perforated",
+      "roofShape": "curved_canopy",
+      "note": "公园内的大进深平面，取博物馆玻璃和遮罩组合。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "de7cfc53-38a4-4fe6-b3cb-c82657c8d4ba": {
+      "osmId": "de7cfc53-38a4-4fe6-b3cb-c82657c8d4ba",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "note": "工业园附近的大跨度长条体量以银灰工业板材表现。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "30a4b815-61a1-4043-ae19-89a54eb1f177": {
+      "osmId": "30a4b815-61a1-4043-ae19-89a54eb1f177",
+      "name": "",
+      "archetype": "financial_gold_tower",
+      "facadeMaterial": "mat_glass_curtain_gold",
+      "roofMaterial": "mat_metal_champagne_bronze",
+      "roofShape": "illuminated_crown",
+      "note": "取暖色金属为工业区南侧方整体量的配色，未核实建筑用途和材质。",
+      "reference": "brick",
+      "confidence": "inferred style only",
+      "rationale": "砖红色砖烟囱外包深色钢箍，顶部设小型平台。"
+    },
+    "2f1c1f6c-1909-4e08-bbbc-7ac4b017fea0": {
+      "osmId": "2f1c1f6c-1909-4e08-bbbc-7ac4b017fea0",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "retail_podium",
+      "note": "南侧大片复合底盘，浅石色与店面层仅作外观推断。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "db4bce75-611b-4dba-bac0-4f296f68f52c": {
+      "osmId": "db4bce75-611b-4dba-bac0-4f296f68f52c",
+      "name": "",
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "note": "临江矩形体量，以深色金属和玻璃呼应工业遗址。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "a8be6e57-0cd8-456c-83b4-2e4367b6cfc4": {
+      "osmId": "a8be6e57-0cd8-456c-83b4-2e4367b6cfc4",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "note": "工业园附近的大跨度长条体量以银灰工业板材表现。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "d4ef2cdb-a399-4db3-9f40-c673634d90fa": {
+      "osmId": "d4ef2cdb-a399-4db3-9f40-c673634d90fa",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "note": "工业园附近的大跨度长条体量以银灰工业板材表现。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "b66be6cb-aced-4056-a76f-cc0039d6d8d8": {
+      "osmId": "b66be6cb-aced-4056-a76f-cc0039d6d8d8",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "retail_podium",
+      "note": "南侧大片复合底盘，浅石色与店面层仅作外观推断。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "e023fe74-a1c3-4ad7-9456-152e70fb313a": {
+      "osmId": "e023fe74-a1c3-4ad7-9456-152e70fb313a",
+      "name": "",
+      "archetype": "tech_headquarters",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "note": "临江矩形体量，以深色金属和玻璃呼应工业遗址。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "0518fa0a-27cd-4822-b2b3-ba24578d823d": {
+      "osmId": "0518fa0a-27cd-4822-b2b3-ba24578d823d",
+      "name": "",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_shell_ptfe_perforated",
+      "roofShape": "curved_canopy",
+      "note": "公园内的大进深平面，取博物馆玻璃和遮罩组合。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "aa57308c-9c9f-45bd-a7a9-3efe07d9a94f": {
+      "osmId": "aa57308c-9c9f-45bd-a7a9-3efe07d9a94f",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "note": "工业园附近的大跨度长条体量以银灰工业板材表现。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    },
+    "44711daf-9fe1-405e-b419-a791d08974fe": {
+      "osmId": "44711daf-9fe1-405e-b419-a791d08974fe",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "note": "工业园附近的大跨度长条体量以银灰工业板材表现。",
+      "reference": "tower",
+      "confidence": "inferred style only",
+      "rationale": "灰绿烟囱、机车和坡地上成排浅色高层住宅同框。"
+    }
+  }
+}

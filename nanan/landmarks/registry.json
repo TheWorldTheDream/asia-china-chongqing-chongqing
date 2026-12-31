@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/nanan",
+  "landmarks": [
+    {
+      "id": "dongshuimen-bridge",
+      "name": "东水门长江大桥",
+      "nameEn": "Dongshuimen Yangtze River Bridge",
+      "category": "bridge",
+      "file": "landmarks/dongshuimen-bridge.glb",
+      "lon": 106.5870195,
+      "lat": 29.560615,
+      "baseAltM": 157.79,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1255686315
+      ],
+      "extentRadiusM": 450,
+      "heightM": 172.61,
+      "description": "两座白色天梭形索塔、橙红双层钢桁梁和单索面斜拉索跨越长江。",
+      "descriptionEn": "Two sculpted concrete shuttle pylons, double-deck red steel truss and sparse single-plane stays.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_nanan.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 69260,
+        "triangles": 36868,
+        "primitives": 7,
+        "bytes": 2667732
+      },
+      "focusDistanceM": 570,
+      "focusYawDeg": -40,
+      "focusPitchDeg": 18
+    },
+    {
+      "id": "baoen-pagoda",
+      "name": "觉林寺报恩塔",
+      "nameEn": "Juelin Temple Baoen Pagoda",
+      "category": "pagoda",
+      "file": "landmarks/baoen-pagoda.glb",
+      "lon": 106.5950167,
+      "lat": 29.5638781,
+      "baseAltM": 231.18,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1307905734
+      ],
+      "extentRadiusM": 10,
+      "heightM": 45,
+      "description": "九层八方空心砖石塔，逐层收分，石廊翘檐与葫芦形金属宝顶。",
+      "descriptionEn": "Nine-storey octagonal masonry pagoda with projecting stone ledges, railings and a metal gourd finial.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_nanan.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 55767,
+        "triangles": 36604,
+        "primitives": 5,
+        "bytes": 2231440
+      },
+      "focusDistanceM": 90,
+      "focusYawDeg": -90,
+      "focusPitchDeg": 20
+    },
+    {
+      "id": "yangtze-cableway-south",
+      "name": "长江索道南站",
+      "nameEn": "Yangtze River Cableway South Station",
+      "category": "hub",
+      "file": "landmarks/yangtze-cableway-south.glb",
+      "lon": 106.5898241,
+      "lat": 29.5555702,
+      "baseAltM": 210.4,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        584370215
+      ],
+      "extentRadiusM": 1180,
+      "heightM": 56.6,
+      "description": "开放索机进站口与红白横向窗带，双承载双牵引钢索和两座悬挂观光轿厢。",
+      "descriptionEn": "Concrete cableway terminal, open pulley portals, paired carrier cables and suspended gondolas.",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_nanan.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 51764,
+        "triangles": 27238,
+        "primitives": 8,
+        "bytes": 1993988
+      },
+      "focusDistanceM": 100,
+      "focusYawDeg": -120,
+      "focusPitchDeg": 12
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik 2026-12-30T21:21:26Z. Complete OSM building polygons, surface roads, Yangtze water and channel within the selected representative extent. Sparse source coverage, especially the renovated historic street."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric 3D models. Every reference image is linked for visual analysis only."
+    }
+  ]
+}

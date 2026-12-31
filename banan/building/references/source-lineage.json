@@ -1,0 +1,141 @@
+{
+  "rawSources": [
+    {
+      "path": "raw-sources/banan/osm/banan-merged.zip",
+      "sha256": "2ce8fc0ceeafc3a138da2ab5ee727d8d25748f4157a93c48d450d9e79997b394"
+    },
+    {
+      "path": "raw-sources/banan/raster/dem.json",
+      "sha256": "885e1f810aa333caf34f26502d2084d85f0e5a97dc31a417065ce9b1aed1dc77"
+    },
+    {
+      "path": "raw-sources/banan/raster/ground.json",
+      "sha256": "0b7acf63feaf600bea8aac8375d6cdba29ae28add985b5f4eede04bfa3492079"
+    },
+    {
+      "path": "raw-sources/banan/raster/ground-venues.json",
+      "sha256": "b494e9691343be0a2f9745b6ce022b7978bff7c9502d0697b26211dd22b15ccc"
+    },
+    {
+      "path": "raw-sources/banan/raster/landcover.json",
+      "sha256": "48af9c76adf08845de5d2c9b6f6492252eb65312e2e2947932c80834f5fe192e"
+    }
+  ],
+  "sourceAttribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sourceSHA256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "snapshotUTC": "2026-12-30T21:21:26Z",
+      "subsetSHA256": "2ce8fc0ceeafc3a138da2ab5ee727d8d25748f4157a93c48d450d9e79997b394",
+      "notes": "OSM 道路、水面、长江中心航道及已有建筑；补充 Overture 的 East Asian Buildings 实际轮廓去重后保留。"
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "fb9edd4e3fb4de612dde147323c8f7bb99113a5a457fa1fb6fd875ddd17806a1",
+      "notes": "Overture buildings, partition 00466, local subset [106.426,29.369,106.612,29.599]. Only East Asian Buildings added to Geofabrik OSM. Supplementary outlines retain GERS IDs. Prefer OSM where footprints substantially overlap. The merged vector database remains under ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "独立生成的建筑几何及材质。"
+    }
+  ],
+  "siteGrading": {
+    "feature": "OSM 8769212 stadium track and infield",
+    "method": "Lower mixed DEM pixels inside the oval only, blended toward stand perimeter.",
+    "infieldDatumM": 204.365,
+    "nativeResolutionArcsec": 1,
+    "changedSamples": 28,
+    "source": "Copernicus DSM field interior median and Urbantect as-built stadium photos and plans",
+    "originalGroundFile": "ground.json"
+  },
+  "rasterObservations": {
+    "land": {
+      "samples": 1100,
+      "dsmP05P95M": [
+        195.97,
+        234.22
+      ],
+      "groundP05P95M": [
+        195.386,
+        227.78
+      ],
+      "loweringP50P95M": [
+        1.586,
+        9.485
+      ]
+    },
+    "builtUp": {
+      "samples": 875,
+      "dsmP05P95M": [
+        198.156,
+        235.129
+      ],
+      "groundP05P95M": [
+        197.549,
+        228.585
+      ],
+      "loweringP50P95M": [
+        1.932,
+        10.282
+      ]
+    },
+    "waterInterior": {
+      "samples": 63,
+      "dsmP10P50P90M": [
+        172.0,
+        172.0,
+        172.0
+      ],
+      "notes": "WorldCover water at least two grid cells inside its class boundary. May include separate lakes. DSM water flattening has no known seasonal date."
+    }
+  },
+  "bounds": [
+    106.5011,
+    29.37835,
+    106.5054,
+    29.4005
+  ],
+  "waterLevelM": 172.0,
+  "cameraNotes": "Overview is an external orbit view. Drone interpolates the endpoint altitude; ground sampling along 101 positions confirmed 74–90 m AGL on the entire route. Drive and walk are short on-road linear segments within original mapped polylines. Cruise follows the actual in-bounds channel.",
+  "inputFootprints": {
+    "osm": 8,
+    "overtureEastAsianBuildings": 430,
+    "merged": 438
+  }
+}

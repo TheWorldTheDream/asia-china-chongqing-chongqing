@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500113-banan-stadium",
+  "slug": "banan-stadium",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "adcode": "500113",
+  "name": "巴南区体育场（HI-ZONE）",
+  "nameEn": "Banan District HI-ZONE Stadium",
+  "category": "stadium",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5021904,
+    "lat": 29.382265,
+    "baseAltM": 204.365,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      8769212
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "巴南区体育场（HI-ZONE）",
+    "officialNameEn": "Banan District HI-ZONE Stadium",
+    "architect": "UD都市建筑（外立面更新）",
+    "architecturalHeightM": 31.625,
+    "heightNote": "场馆檐缘约18.7m，灯塔最高31.625m为按已看照片和轮廓比例估计。",
+    "floors": "两层外立面商业与露天看台（项目发表平面）",
+    "structuralSystem": "保留原露天椭圆形看台，东南侧张起银色穿孔铝板边界及架空循环走廊。",
+    "keyFeaturesVerified": [
+      "体育场露天椭圆看台",
+      "400米环形跑道和草地球场",
+      "东南侧抬升银铝穿孔幕皮",
+      "彩色看台与彩色玻璃临街盒子"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "sports_surface"
+    ],
+    "referenceSources": [
+      "https://www.archdaily.com/zh/940100/zhong-qing-ba-nan-ti-yu-chang-wai-li-mian-gai-zao-du-shi-jia-gou",
+      "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+      "https://www.mesh.tech/2020/12/30/chongqinchuankonglvban/"
+    ],
+    "photoReferences": [
+      {
+        "title": "UD都市建筑 · 体育场东南鸟瞰",
+        "descriptionUrl": "https://www.archdaily.com/zh/940100/zhong-qing-ba-nan-ti-yu-chang-wai-li-mian-gai-zao-du-shi-jia-gou",
+        "artistHtml": "金伟琦 Jin Weiqi",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "东南侧架空银灰穿孔铝板围护，层叠弧形轮廓，下层玻璃商铺与红黄蓝色外凸体盒，彩色座椅区。设计发布还提供平面及剖面。",
+        "viewHeightEvidence": "项目原图标示小鸟瞰，未标具体机位高度；仅凭照片不能确认低于100米。"
+      },
+      {
+        "title": "本色营造 · 建成体育中心夜间鸟瞰",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+        "viewHeightEvidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+      }
+    ],
+    "nightLighting": {
+      "signature": "环形绿光、白色球场四角照明；下部彩色盒状商业店铺。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "真实OSM体育场轮廓，22分区、29层几何看台台阶为建模级离散化；精确座位布局、灯塔尺寸和穿孔数量未核实。",
+      "OSM轮廓对齐，建筑视觉重建而非实测BIM；底部局部延伸2.8m，坡地入口按照片近似。",
+      "照片只读取外观事实，不将照片复制、嵌入或贴图。"
+    ],
+    "coordinateAudit": {
+      "centroidWGS84": [
+        106.5021904,
+        29.382265
+      ],
+      "baseAltM": 204.365,
+      "altitudeSource": "Copernicus DEM slope-aware height field",
+      "replacesOsmIds": [
+        8769212
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/banan-stadium.glb",
+    "regionPath": "asia/china/chongqing/chongqing/banan/landmarks/banan-stadium.glb",
+    "sha256": "a25a8a91a2f034e78cb91ff5f196b28a425a61b0531243af22838c34574cbc82",
+    "bytes": 2695444,
+    "vertices": 62161,
+    "triangles": 31214,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "sports_surface",
+      "mat_led_accent_secondary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_chongqing_banan_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "landmarks": [
+    {
+      "id": "industrial-museum",
+      "name": "重庆工业博物馆主展馆",
+      "nameEn": "Chongqing Industrial Museum Main Hall",
+      "category": "civic",
+      "file": "landmarks/industrial-museum.glb",
+      "lon": 106.4882314,
+      "lat": 29.4728358,
+      "baseAltM": 209.25,
+      "yawDeg": -35.72,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1562987784
+      ],
+      "heightM": 22.39,
+      "description": "旧混凝土柱与绿色屋架环抱两跨展厅，悬空的折面铝板幕墙下是玻璃门厅。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_dadukou.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "id": "steel-migration-workshop",
+      "name": "钢迁会生产车间旧址与原重钢型钢厂",
+      "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+      "category": "civic",
+      "file": "landmarks/steel-migration-workshop.glb",
+      "lon": 106.4886021,
+      "lat": 29.4731476,
+      "baseAltM": 210.22,
+      "yawDeg": -35.72,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1562987784
+      ],
+      "heightM": 65.33,
+      "description": "旧厂房的混凝土排架托起绿色屋架与高窗，重型行车横跨旧厂房，三座加热炉烟囱高低错落。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_dadukou.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "id": "steelworks-gasholder",
+      "name": "原重钢动力厂煤气柜",
+      "nameEn": "Former Chongqing Steel Gas Holder",
+      "category": "civic",
+      "file": "landmarks/steelworks-gasholder.glb",
+      "lon": 106.4893031,
+      "lat": 29.475155,
+      "baseAltM": 215.92,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        21451551
+      ],
+      "heightM": 39.0,
+      "description": "钢制圆柜周身保留桁架环箍与竖向肋条，双层环廊和检修梯围绕筒壁。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_dadukou.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    },
+    {
+      "id": "guo-xuanchang-gallery",
+      "name": "郭选昌雕塑艺术馆",
+      "nameEn": "Guo Xuanchang Sculpture Museum",
+      "category": "civic",
+      "file": "landmarks/guo-xuanchang-gallery.glb",
+      "lon": 106.489777,
+      "lat": 29.4585934,
+      "baseAltM": 228.18,
+      "yawDeg": -36.35,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        1010408311,
+        "2cc52729-0794-48e6-8a1d-01d248e0896b"
+      ],
+      "heightM": 55.33,
+      "description": "义渡公园临崖的灰白色塔楼有高低两道斜冠，蓝色玻璃中庭联系两翼。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_dadukou.py",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)"
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik Chongqing, 2026-12-30T21:21:26Z. Whole building footprints and tags, roads, water polygons and Yangtze River centerline. Derived database under ODbL 1.0."
+    },
+    {
+      "name": "Copernicus DEM GLO-30 (2021, ESA / DLR / Airbus)",
+      "license": "COP-DEM-GLO-30-F",
+      "licenseUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65",
+      "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+      "notes": "EGM2008 DSM cropped for building height estimates and filtered for terrain. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E105_Map.tif",
+      "notes": "© ESA WorldCover project 2021. Cropped and aggregated by modal class for ground estimation and terrain shading."
+    },
+    {
+      "name": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/00466/00466.json",
+      "release": "2026-12-16.0",
+      "subsetSHA256": "fb9edd4e3fb4de612dde147323c8f7bb99113a5a457fa1fb6fd875ddd17806a1",
+      "notes": "Overture buildings, partition 00466, local subset [106.426,29.369,106.612,29.599]. Only East Asian Buildings added to Geofabrik OSM. Supplementary outlines retain GERS IDs. Prefer OSM where footprints substantially overlap. The merged vector database remains under ODbL 1.0."
+    },
+    {
+      "name": "Qian Shi et al., A First High-quality Vector Data of Buildings in East Asian Countries Based on a Comprehensive Large-scale Mapping Framework, Zenodo (2023)",
+      "license": "CC-BY-4.0",
+      "url": "https://doi.org/10.5281/zenodo.8174931",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "doi:10.5281/zenodo.8174931",
+      "version": "2024-11-01",
+      "notes": "Derived footprint outlines via Overture. Spatial selection, size filter (18 m²), deduplication against OSM and topology-preserving simplification. These outlines do not supply measured building heights."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric architecture. Photographs were studied only; see building/references/reviewed.json."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/chongqing/chongqing/beibei",
+  "adcode": "500109",
+  "name": "重庆市北碚区（西南大学北区 · 嘉陵江岸）",
+  "nameEn": "Beibei, Chongqing (Southwest University · Jialing River)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 284
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-500109-swu-central-library",
+      "slug": "swu-central-library",
+      "tier": "LoD3-Hero",
+      "name": "西南大学中心图书馆",
+      "nameEn": "Southwest University Central Library",
+      "lon": 106.42048167,
+      "lat": 29.82309089,
+      "heightM": 64.8,
+      "triangles": 42686,
+      "bytes": 3177680,
+      "sha256": "9df9f012c7ea7d2ade6799c62b7f88d6bb60da6d2cea324ca64c00445345550c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/swu-central-library.json",
+      "glbFile": "landmarks/swu-central-library.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500109-swu-hongwen-library",
+      "slug": "swu-hongwen-library",
+      "tier": "LoD3-Hero",
+      "name": "西南大学弘文图书馆 A 栋",
+      "nameEn": "Hongwen Library A, Southwest University",
+      "lon": 106.42581619,
+      "lat": 29.82728692,
+      "heightM": 17.2,
+      "triangles": 41344,
+      "bytes": 3090232,
+      "sha256": "060bbd0e3e31150f08cbcbe7b6843937e1dd2ab5e2e9bdbac2bdce45da6cee82",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/swu-hongwen-library.json",
+      "glbFile": "landmarks/swu-hongwen-library.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500109-tin-ka-ping-education-college",
+      "slug": "tin-ka-ping-education-college",
+      "tier": "LoD3-Hero",
+      "name": "西南大学田家炳教育书院",
+      "nameEn": "Tin Ka Ping Education Building, Southwest University",
+      "lon": 106.42471393,
+      "lat": 29.82686407,
+      "heightM": 35.6,
+      "triangles": 55972,
+      "bytes": 4224516,
+      "sha256": "01df6febd8d63bbf0511a79602c33a65a4b234245190eed2ea8c25778d62745b",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/tin-ka-ping-education-college.json",
+      "glbFile": "landmarks/tin-ka-ping-education-college.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-500109-osm-dsm-urban-buildings",
+      "buildingsCount": 284,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

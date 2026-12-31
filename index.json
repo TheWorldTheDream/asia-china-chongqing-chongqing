@@ -1,0 +1,654 @@
+{
+  "schemaVersion": "theworld.city-index/v1",
+  "id": "asia/china/chongqing/chongqing",
+  "name": "重庆市",
+  "nameEn": "Chongqing, China",
+  "adcode": "500000",
+  "updatedAt": "2026-12-31T14:35:05.317Z",
+  "districts": [
+    {
+      "id": "asia/china/chongqing/chongqing/banan",
+      "name": "重庆市巴南区（鱼洞 · 华熙LIVE与长江滨岸）",
+      "nameEn": "Banan District, Chongqing (Yudong Sports Campus and Yangtze Riverfront)",
+      "adcode": "500113",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "banan",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/banan",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.5011,
+        29.37835,
+        106.5054,
+        29.4005
+      ],
+      "origin": {
+        "lon": 106.50325,
+        "lat": 29.389425,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 438,
+        "buildingsMidCount": 432,
+        "landmarkCutouts": 6,
+        "landmarksCount": 5,
+        "heightSources": {
+          "osm": 0,
+          "dsm": 57,
+          "typology": 380,
+          "reference": 1
+        },
+        "buildingArchetypes": {
+          "commercial_mall": 16,
+          "civic_arena_hub": 7,
+          "academic_campus": 60,
+          "modern_curtain_tower": 39,
+          "jiangnan_heritage": 14,
+          "residential_balcony_tower": 296
+        },
+        "maxBuildingHeightM": 47.8,
+        "elevationRangeM": [
+          172,
+          270.088
+        ],
+        "bytes": {
+          "terrainLow": 253004,
+          "terrainMid": 1174992,
+          "water": 1464,
+          "roads": 191684,
+          "buildingsLow": 520552,
+          "buildingsMid": 1342688
+        },
+        "triangles": {
+          "terrainLow": 6325,
+          "terrainMid": 32065,
+          "water": 5,
+          "roads": 1884,
+          "buildingsLow": 5331,
+          "buildingsMid": 17518
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/beibei",
+      "name": "重庆市北碚区（西南大学北区 · 嘉陵江岸）",
+      "nameEn": "Beibei, Chongqing (Southwest University · Jialing River)",
+      "adcode": "500109",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "beibei",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/beibei",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.419,
+        29.8216,
+        106.4314,
+        29.845
+      ],
+      "origin": {
+        "lon": 106.4252,
+        "lat": 29.8333,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 284,
+        "buildingsMidCount": 281,
+        "landmarkCutouts": 3,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 61,
+          "dsm": 30,
+          "typology": 190,
+          "reference": 3
+        },
+        "buildingArchetypes": {
+          "residential_balcony_tower": 164,
+          "modern_curtain_tower": 30,
+          "academic_campus": 78,
+          "jiangnan_heritage": 6,
+          "commercial_mall": 1,
+          "civic_arena_hub": 1,
+          "tech_headquarters": 1
+        },
+        "maxBuildingHeightM": 83.6,
+        "elevationRangeM": [
+          174,
+          280.436
+        ],
+        "bytes": {
+          "terrainLow": 276472,
+          "terrainMid": 1242752,
+          "water": 2220,
+          "roads": 525300,
+          "buildingsLow": 531668,
+          "buildingsMid": 1383348
+        },
+        "triangles": {
+          "terrainLow": 6704,
+          "terrainMid": 33484,
+          "water": 22,
+          "roads": 5220,
+          "buildingsLow": 5726,
+          "buildingsMid": 18486
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/dadukou",
+      "name": "重庆市大渡口区（重钢工业遗址 · 长江崖岸）",
+      "nameEn": "Dadukou, Chongqing (Former Steelworks and Yangtze Cliffs)",
+      "adcode": "500104",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "dadukou",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/dadukou",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.4855,
+        29.457,
+        106.498,
+        29.477
+      ],
+      "origin": {
+        "lon": 106.49175,
+        "lat": 29.467,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 380,
+        "buildingsMidCount": 376,
+        "landmarkCutouts": 4,
+        "landmarksCount": 4,
+        "heightSources": {
+          "osm": 0,
+          "dsm": 63,
+          "typology": 317
+        },
+        "buildingArchetypes": {
+          "industrial_depot": 6,
+          "residential_balcony_tower": 140,
+          "modern_curtain_tower": 99,
+          "academic_campus": 53,
+          "jiangnan_heritage": 71,
+          "civic_arena_hub": 2,
+          "financial_gold_tower": 1,
+          "commercial_mall": 2,
+          "tech_headquarters": 2
+        },
+        "maxBuildingHeightM": 47.6,
+        "elevationRangeM": [
+          170,
+          293.432
+        ],
+        "bytes": {
+          "terrainLow": 221452,
+          "terrainMid": 858932,
+          "water": 5524,
+          "roads": 311704,
+          "buildingsLow": 477640,
+          "buildingsMid": 1148796
+        },
+        "triangles": {
+          "terrainLow": 4796,
+          "terrainMid": 21996,
+          "water": 97,
+          "roads": 3084,
+          "buildingsLow": 4928,
+          "buildingsMid": 14808
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/jiulongpo",
+      "name": "重庆市九龙坡区（黄桷坪 · 长江岸）",
+      "nameEn": "Jiulongpo, Chongqing (Huangjueping and Yangtze Riverfront)",
+      "adcode": "500107",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "jiulongpo",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/jiulongpo",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.537,
+        29.4821,
+        106.551,
+        29.4905
+      ],
+      "origin": {
+        "lon": 106.544,
+        "lat": 29.4863,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 333,
+        "buildingsMidCount": 323,
+        "landmarkCutouts": 10,
+        "landmarksCount": 4,
+        "heightSources": {
+          "osm": 0,
+          "dsm": 79,
+          "typology": 244,
+          "reference": 10
+        },
+        "buildingArchetypes": {
+          "residential_balcony_tower": 136,
+          "industrial_depot": 11,
+          "academic_campus": 46,
+          "modern_curtain_tower": 76,
+          "jiangnan_heritage": 50,
+          "commercial_mall": 1,
+          "civic_arena_hub": 1,
+          "financial_gold_tower": 1,
+          "tech_headquarters": 1
+        },
+        "maxBuildingHeightM": 53,
+        "elevationRangeM": [
+          168.5,
+          263.097
+        ],
+        "bytes": {
+          "terrainLow": 192556,
+          "terrainMid": 792196,
+          "water": 3280,
+          "roads": 75280,
+          "buildingsLow": 419892,
+          "buildingsMid": 996476
+        },
+        "triangles": {
+          "terrainLow": 4320,
+          "terrainMid": 20552,
+          "water": 46,
+          "roads": 720,
+          "buildingsLow": 4332,
+          "buildingsMid": 12858
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/liangjiang",
+      "name": "重庆市两江新区（江北嘴 · 两江交汇）",
+      "nameEn": "Liangjiang New Area, Chongqing (Jiangbeizui · River Confluence)",
+      "adcode": "500157",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "liangjiang",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/liangjiang",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.563,
+        29.57,
+        106.584,
+        29.583
+      ],
+      "origin": {
+        "lon": 106.5735,
+        "lat": 29.5765,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 109,
+        "buildingsMidCount": 105,
+        "landmarkCutouts": 4,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 12,
+          "dsm": 12,
+          "typology": 85
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 28,
+          "financial_gold_tower": 8,
+          "residential_balcony_tower": 46,
+          "jiangnan_heritage": 3,
+          "industrial_depot": 1,
+          "civic_arena_hub": 3,
+          "commercial_mall": 15,
+          "academic_campus": 1
+        },
+        "maxBuildingHeightM": 301.2,
+        "elevationRangeM": [
+          167.744,
+          263.165
+        ],
+        "bytes": {
+          "terrainLow": 322048,
+          "terrainMid": 1154748,
+          "water": 10732,
+          "roads": 710092,
+          "buildingsLow": 249904,
+          "buildingsMid": 589520
+        },
+        "triangles": {
+          "terrainLow": 6652,
+          "terrainMid": 28919,
+          "water": 208,
+          "roads": 7068,
+          "buildingsLow": 2725,
+          "buildingsMid": 7689
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/nanan",
+      "name": "重庆市南岸区（南滨路 · 龙门浩）",
+      "nameEn": "Nan'an District, Chongqing (Nanbin Road · Longmenhao)",
+      "adcode": "500108",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "nanan",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/nanan",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.584,
+        29.553,
+        106.599,
+        29.5658
+      ],
+      "origin": {
+        "lon": 106.5915,
+        "lat": 29.5594,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 86,
+        "buildingsMidCount": 84,
+        "landmarkCutouts": 2,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 7,
+          "dsm": 6,
+          "typology": 73
+        },
+        "buildingArchetypes": {
+          "residential_balcony_tower": 60,
+          "modern_curtain_tower": 7,
+          "jiangnan_heritage": 12,
+          "academic_campus": 5
+        },
+        "maxBuildingHeightM": 71.1,
+        "elevationRangeM": [
+          168,
+          455.971
+        ],
+        "bytes": {
+          "terrainLow": 248896,
+          "terrainMid": 1005112,
+          "water": 4728,
+          "roads": 463300,
+          "buildingsLow": 108632,
+          "buildingsMid": 297580
+        },
+        "triangles": {
+          "terrainLow": 5540,
+          "terrainMid": 26042,
+          "water": 82,
+          "roads": 4600,
+          "buildingsLow": 1109,
+          "buildingsMid": 3703
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/shapingba",
+      "name": "重庆市沙坪坝区（磁器口 · 嘉陵江岸）",
+      "nameEn": "Shapingba, Chongqing (Ciqikou and Jialing Riverfront)",
+      "adcode": "500106",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "shapingba",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/shapingba",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.437,
+        29.575,
+        106.458,
+        29.59
+      ],
+      "origin": {
+        "lon": 106.4475,
+        "lat": 29.5825,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 28,
+        "buildingsMidCount": 25,
+        "landmarkCutouts": 3,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 0,
+          "dsm": 6,
+          "typology": 16,
+          "reference": 6
+        },
+        "buildingArchetypes": {
+          "industrial_depot": 1,
+          "modern_curtain_tower": 5,
+          "jiangnan_heritage": 2,
+          "residential_balcony_tower": 3,
+          "academic_campus": 13,
+          "civic_arena_hub": 1
+        },
+        "maxBuildingHeightM": 68,
+        "elevationRangeM": [
+          168,
+          280.602
+        ],
+        "bytes": {
+          "terrainLow": 272140,
+          "terrainMid": 1167536,
+          "water": 2796,
+          "roads": 514896,
+          "buildingsLow": 44484,
+          "buildingsMid": 146256
+        },
+        "triangles": {
+          "terrainLow": 6310,
+          "terrainMid": 30747,
+          "water": 35,
+          "roads": 5116,
+          "buildingsLow": 457,
+          "buildingsMid": 1691
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "asia/china/chongqing/chongqing/yuzhong",
+      "name": "重庆市渝中区（朝天门 · 洪崖洞 · 两江交汇）",
+      "nameEn": "Yuzhong, Chongqing (Chaotianmen · Hongyadong · Two Rivers Confluence)",
+      "adcode": "500103",
+      "continent": "asia",
+      "country": "china",
+      "province": "chongqing",
+      "city": "chongqing",
+      "district": "yuzhong",
+      "status": "ready",
+      "mount": "submodule",
+      "path": "asia/china/chongqing/chongqing/yuzhong",
+      "manifest": "manifest.json",
+      "bounds": [
+        106.571,
+        29.559,
+        106.588,
+        29.573
+      ],
+      "origin": {
+        "lon": 106.5795,
+        "lat": 29.566,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 285,
+        "buildingsMidCount": 274,
+        "landmarkCutouts": 11,
+        "landmarksCount": 3,
+        "heightSources": {
+          "osm": 68,
+          "dsm": 102,
+          "typology": 115
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 70,
+          "commercial_mall": 6,
+          "academic_campus": 27,
+          "residential_balcony_tower": 156,
+          "civic_arena_hub": 2,
+          "industrial_depot": 2,
+          "jiangnan_heritage": 11
+        },
+        "maxBuildingHeightM": 350,
+        "elevationRangeM": [
+          166.954,
+          283.92
+        ],
+        "bytes": {
+          "terrainLow": 279776,
+          "terrainMid": 987680,
+          "water": 8924,
+          "roads": 565088,
+          "buildingsLow": 572604,
+          "buildingsMid": 1465336
+        },
+        "triangles": {
+          "terrainLow": 5660,
+          "terrainMid": 24329,
+          "water": 170,
+          "roads": 5618,
+          "buildingsLow": 6204,
+          "buildingsMid": 19635
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    }
+  ]
+}

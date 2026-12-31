@@ -1,0 +1,300 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/jiulongpo",
+  "name": "重庆市九龙坡区（黄桷坪 · 长江岸）",
+  "nameEn": "Jiulongpo, Chongqing (Huangjueping and Yangtze Riverfront)",
+  "wgs84Origin": {
+    "lon": 106.544,
+    "lat": 29.4863,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.537,
+    29.4821,
+    106.551,
+    29.4905
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "power-chimney-northeast",
+      "name": "原重庆发电厂东北烟囱（双子塔）",
+      "nameEn": "Former Chongqing Power Plant Northeast Chimney",
+      "file": "landmarks/power-chimney-northeast.glb",
+      "wgs84": {
+        "lon": 106.5397061,
+        "lat": 29.4840918,
+        "baseAltM": 210.4
+      },
+      "threejs": {
+        "positionM": [
+          -416.42,
+          210.4,
+          244.765
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          416.42,
+          210.4,
+          244.765
+        ],
+        "worldEnuPositionM": [
+          -416.42,
+          210.4,
+          -244.765
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -24476.53,
+          -41641.98,
+          21040.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "power-chimney-southwest",
+      "name": "原重庆发电厂西南烟囱（双子塔）",
+      "nameEn": "Former Chongqing Power Plant Southwest Chimney",
+      "file": "landmarks/power-chimney-southwest.glb",
+      "wgs84": {
+        "lon": 106.5382431,
+        "lat": 29.4828795,
+        "baseAltM": 208.69
+      },
+      "threejs": {
+        "positionM": [
+          -558.301,
+          208.69,
+          379.141
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          558.301,
+          208.69,
+          379.141
+        ],
+        "worldEnuPositionM": [
+          -558.301,
+          208.69,
+          -379.141
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -37914.13,
+          -55830.07,
+          20869.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "former-power-station",
+      "name": "原重庆发电厂厂房（重庆美术公园工业遗存）",
+      "nameEn": "Former Chongqing Power Station Industrial Halls",
+      "file": "landmarks/former-power-station.glb",
+      "wgs84": {
+        "lon": 106.53895,
+        "lat": 29.48479,
+        "baseAltM": 213.58
+      },
+      "threejs": {
+        "positionM": [
+          -489.746,
+          213.58,
+          167.374
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          489.746,
+          213.58,
+          167.374
+        ],
+        "worldEnuPositionM": [
+          -489.746,
+          213.58,
+          -167.374
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -16737.42,
+          -48974.6,
+          21358.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "chongqing-museum-contemporary-art",
+      "name": "重庆当代美术馆（四川美术学院黄桷坪陈列馆）",
+      "nameEn": "Chongqing Museum of Contemporary Art, Huangjueping",
+      "file": "landmarks/chongqing-museum-contemporary-art.glb",
+      "wgs84": {
+        "lon": 106.5379575,
+        "lat": 29.4898039,
+        "baseAltM": 238.44
+      },
+      "threejs": {
+        "positionM": [
+          -585.998,
+          238.44,
+          -388.386
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          585.998,
+          238.44,
+          -388.386
+        ],
+        "worldEnuPositionM": [
+          -585.998,
+          238.44,
+          388.386
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          38838.56,
+          -58599.8,
+          23844.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

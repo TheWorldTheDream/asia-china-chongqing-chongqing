@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.860114548,
+        0.51561318,
+        1.860572212,
+        0.516070844,
+        -30.0,
+        557.071
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.9583649466,
+      -0.2855461942,
+      0.0,
+      0.0,
+      0.140867252,
+      -0.472785977,
+      0.8698447202,
+      0.0,
+      -0.2483808494,
+      0.8336286889,
+      0.4933256153,
+      0.0,
+      -1585499.1698,
+      5321334.5437,
+      3127983.6179,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.860114548,
+            0.51561318,
+            1.860572212,
+            0.516070844,
+            -30.0,
+            557.071
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.860114548,
+            0.51561318,
+            1.860572212,
+            0.516070844,
+            -30.0,
+            557.071
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.860114548,
+            0.51561318,
+            1.860572212,
+            0.516070844,
+            -30.0,
+            557.071
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.860114548,
+            0.51561318,
+            1.860572212,
+            0.516070844,
+            -30.0,
+            557.071
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.860114548,
+                0.51561318,
+                1.860572212,
+                0.516070844,
+                -30.0,
+                557.071
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.860207164,
+                0.515842794,
+                1.860381697,
+                0.516017327,
+                -20.0,
+                360.4
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -434.204,
+              134.677,
+              157.79,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/dongshuimen-bridge.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.860413064,
+                0.515966069,
+                1.860454952,
+                0.516007956,
+                -20.0,
+                306.18
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              340.802,
+              496.375,
+              231.18,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/baoen-pagoda.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.860114548,
+                0.51561318,
+                1.860572212,
+                0.516070844,
+                -20.0,
+                297.0
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -162.411,
+              -424.514,
+              210.4,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/yangtze-cableway-south.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

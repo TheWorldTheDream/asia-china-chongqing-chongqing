@@ -1,0 +1,300 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "name": "重庆市大渡口区（重钢工业遗址 · 长江崖岸）",
+  "nameEn": "Dadukou, Chongqing (Former Steelworks and Yangtze Cliffs)",
+  "wgs84Origin": {
+    "lon": 106.49175,
+    "lat": 29.467,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.4855,
+    29.457,
+    106.498,
+    29.477
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "industrial-museum",
+      "name": "重庆工业博物馆主展馆",
+      "nameEn": "Chongqing Industrial Museum Main Hall",
+      "file": "landmarks/industrial-museum.glb",
+      "wgs84": {
+        "lon": 106.4882314,
+        "lat": 29.4728358,
+        "baseAltM": 209.25
+      },
+      "threejs": {
+        "positionM": [
+          -341.296,
+          209.25,
+          -646.86
+        ],
+        "rotationYDeg": -35.72,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          341.296,
+          209.25,
+          -646.86
+        ],
+        "worldEnuPositionM": [
+          -341.296,
+          209.25,
+          646.86
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          35.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          64686.04,
+          -34129.64,
+          20925.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          35.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "steel-migration-workshop",
+      "name": "钢迁会生产车间旧址与原重钢型钢厂",
+      "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
+      "file": "landmarks/steel-migration-workshop.glb",
+      "wgs84": {
+        "lon": 106.4886021,
+        "lat": 29.4731476,
+        "baseAltM": 210.22
+      },
+      "threejs": {
+        "positionM": [
+          -305.339,
+          210.22,
+          -681.421
+        ],
+        "rotationYDeg": -35.72,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          305.339,
+          210.22,
+          -681.421
+        ],
+        "worldEnuPositionM": [
+          -305.339,
+          210.22,
+          681.421
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          35.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          68142.14,
+          -30533.93,
+          21022.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          35.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "steelworks-gasholder",
+      "name": "原重钢动力厂煤气柜",
+      "nameEn": "Former Chongqing Steel Gas Holder",
+      "file": "landmarks/steelworks-gasholder.glb",
+      "wgs84": {
+        "lon": 106.4893031,
+        "lat": 29.475155,
+        "baseAltM": 215.92
+      },
+      "threejs": {
+        "positionM": [
+          -237.344,
+          215.92,
+          -903.929
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          237.344,
+          215.92,
+          -903.929
+        ],
+        "worldEnuPositionM": [
+          -237.344,
+          215.92,
+          903.929
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          90392.87,
+          -23734.39,
+          21592.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "guo-xuanchang-gallery",
+      "name": "郭选昌雕塑艺术馆",
+      "nameEn": "Guo Xuanchang Sculpture Museum",
+      "file": "landmarks/guo-xuanchang-gallery.glb",
+      "wgs84": {
+        "lon": 106.489777,
+        "lat": 29.4585934,
+        "baseAltM": 228.18
+      },
+      "threejs": {
+        "positionM": [
+          -191.377,
+          228.18,
+          931.817
+        ],
+        "rotationYDeg": -36.35,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          191.377,
+          228.18,
+          931.817
+        ],
+        "worldEnuPositionM": [
+          -191.377,
+          228.18,
+          -931.817
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          36.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -93181.69,
+          -19137.66,
+          22818.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          36.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

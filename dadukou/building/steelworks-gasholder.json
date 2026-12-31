@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500104-steelworks-gasholder",
+  "slug": "steelworks-gasholder",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/dadukou",
+  "adcode": "500104",
+  "name": "原重钢动力厂煤气柜",
+  "nameEn": "Former Chongqing Steel Gas Holder",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.4893031,
+    "lat": 29.475155,
+    "baseAltM": 215.92,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      21451551
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "原重钢动力厂煤气柜",
+    "officialNameEn": "Former Chongqing Steel Gas Holder",
+    "architect": "原重钢动力厂，设计单位待考",
+    "structuralHeightM": 39,
+    "architecturalHeightM": 39.0,
+    "floors": 1,
+    "structuralSystem": "钢制圆筒储气构筑物，竖向肋、环形桁架加强圈、检修平台与外置爬梯。",
+    "keyFeaturesVerified": [
+      "政府资料记载原柜于 1995 年建成，直径 38.2 米、高 39 米。",
+      "柜壁竖肋外露，环向钢带与三角腹杆分层，柜顶有斜撑和检修栏杆。",
+      "2007 年扩容至五万立方米。"
+    ],
+    "modelScope": "以原柜直径和高度建模，未核实扩容后的实际尺寸。OSM 外轮廓直径约 42 米，包含外挑构件。单层指单座储气筒，检修步道不计楼层。竖肋数量、检修梯走向及柜顶细节依据照片近似。",
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_foliage_canopy_lush",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza"
+    ],
+    "nightLighting": {
+      "signature": "两道腰部检修平台及顶部环灯，按构件布置的模拟灯效，未核实现场布灯。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_secondary"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/relation/21451551",
+      "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+      "https://dfz.cq.gov.cn/zqlswh/rwby_417819/202606/t20260601_15718396.html"
+    ],
+    "photoReferences": [
+      {
+        "url": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/W020210203536682964877.jpg",
+        "sourcePage": "https://www.ddk.gov.cn/zwxx_271/qxdt/202102/t20210203_8863127.html",
+        "credit": "大渡口区融媒体中心",
+        "publicationDate": "2021-02-03",
+        "viewpoint": "地面仰视",
+        "observation": "银灰色圆筒与锈色竖肋形成反差，三角环桁架横向穿过柜壁，腰部双道检修平台外设护栏，顶部密布斜撑。",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "来源没有提供可验证的离地高度，未计入 100 米以内无人机影像。"
+      }
+    ],
+    "photoUse": "逐张目视核对。画面用于确定体量、材质和构造特征，未复制图像，未将图像用作纹理。高位照片不推断飞行平台和高度。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/steelworks-gasholder.glb",
+    "regionPath": "asia/china/chongqing/chongqing/dadukou/landmarks/steelworks-gasholder.glb",
+    "sha256": "e6dde9ea171bf2cce42b86bcbf5d518ce543a29ecee4195131b03b6252f3f95d",
+    "bytes": 2114028,
+    "vertices": 50534,
+    "triangles": 40562,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_dadukou.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (Non-Commercial Default / >=50%-City Commercial Grant)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

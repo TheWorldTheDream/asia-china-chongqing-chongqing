@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "asia/china/chongqing/chongqing/liangjiang",
+  "landmarks": [
+    {
+      "id": "chongqing-grand-theatre",
+      "name": "重庆大剧院",
+      "nameEn": "Chongqing Grand Theatre",
+      "category": "civic",
+      "file": "landmarks/chongqing-grand-theatre.glb",
+      "lon": 106.5775198,
+      "lat": 29.5727303,
+      "baseAltM": 198.978,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        486221629
+      ],
+      "heightM": 64,
+      "description": "十一块棱角分明石形玻璃体量，中间高块、外侧多段倾斜屋顶与密集横肋。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_liangjiang_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 93242,
+        "triangles": 46724,
+        "primitives": 8,
+        "bytes": 3555464
+      }
+    },
+    {
+      "id": "chongqing-science-museum",
+      "name": "重庆科技馆",
+      "nameEn": "Chongqing Science and Technology Museum",
+      "category": "civic",
+      "file": "landmarks/chongqing-science-museum.glb",
+      "lon": 106.5738778,
+      "lat": 29.5734612,
+      "baseAltM": 226.985,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        9817953
+      ],
+      "heightM": 57,
+      "description": "主馆最高57米最低24米，俯瞰如扇形水晶宫。暮景实拍蓝色玻璃横带与米灰石板。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_liangjiang_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 54942,
+        "triangles": 27480,
+        "primitives": 9,
+        "bytes": 2100448
+      }
+    },
+    {
+      "id": "chongqing-ifs",
+      "name": "重庆国金中心 IFS",
+      "nameEn": "Chongqing International Finance Square",
+      "category": "tower",
+      "file": "landmarks/chongqing-ifs.glb",
+      "lon": 106.56922467776195,
+      "lat": 29.578729543574262,
+      "baseAltM": 233.956,
+      "yawDeg": 0,
+      "scale": 1,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        706084042,
+        1278988185,
+        1278988186,
+        1278988187,
+        1278988188,
+        1278988189
+      ],
+      "heightM": 300,
+      "description": "T1高300m、T2及T6高150m、T3及T5高100m。T1厚金属轮廓、机械层横向通风窗、斜屋顶。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_chongqing_liangjiang_landmarks.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 139854,
+        "triangles": 69986,
+        "primitives": 9,
+        "bytes": 5327712
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "source": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261230.osm.pbf",
+      "sha256": "8012be8e31196de1d11da5da7b683a288507549630c1144654b6ae8d5130cb30",
+      "notes": "Geofabrik Chongqing, 2026-12-30T21:21:26Z. WGS84 footprints, roads, water, named river channels and IFS tower parts."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original procedural landmark geometry, open photo observations; photos not packaged."
+    }
+  ]
+}

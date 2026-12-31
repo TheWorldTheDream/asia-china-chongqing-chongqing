@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "asia/china/chongqing/chongqing/banan",
+  "adcode": "500113",
+  "name": "重庆市巴南区（鱼洞 · 华熙LIVE与长江滨岸）",
+  "nameEn": "Banan District, Chongqing (Yudong Sports Campus and Yangtze Riverfront)",
+  "updatedAt": "2026-12-31T14:35:04Z",
+  "summary": {
+    "heroLandmarksCount": 5,
+    "batchBuildingsCount": 438
+  },
+  "landmarks": [
+    {
+      "buildingId": "cn-500113-huaxi-main-arena",
+      "slug": "huaxi-main-arena",
+      "tier": "LoD3-Hero",
+      "name": "华熙文体中心（华熙生物·润百颜中心）",
+      "nameEn": "Bloomage LIVE Yudong Main Arena",
+      "lon": 106.5042437,
+      "lat": 29.3815535,
+      "heightM": 34.1,
+      "triangles": 16006,
+      "bytes": 1209764,
+      "sha256": "cb898cf48bdb5e13ad56d0203251f5731e1956e9cc8922c587ac1c928d92b28e",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/huaxi-main-arena.json",
+      "glbFile": "landmarks/huaxi-main-arena.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500113-banan-stadium",
+      "slug": "banan-stadium",
+      "tier": "LoD3-Hero",
+      "name": "巴南区体育场（HI-ZONE）",
+      "nameEn": "Banan District HI-ZONE Stadium",
+      "lon": 106.5021904,
+      "lat": 29.382265,
+      "heightM": 31.625,
+      "triangles": 31214,
+      "bytes": 2695444,
+      "sha256": "a25a8a91a2f034e78cb91ff5f196b28a425a61b0531243af22838c34574cbc82",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/banan-stadium.json",
+      "glbFile": "landmarks/banan-stadium.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500113-banan-gymnasium",
+      "slug": "banan-gymnasium",
+      "tier": "LoD3-Hero",
+      "name": "巴南区体育馆（旧篮球馆）",
+      "nameEn": "Historic Banan Gymnasium",
+      "lon": 106.5021257,
+      "lat": 29.3799244,
+      "heightM": 21.66,
+      "triangles": 13160,
+      "bytes": 992568,
+      "sha256": "48f57e1096e441530197a0ab18bd8ffc6db65d2869747aaf2097239e135bafc4",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/banan-gymnasium.json",
+      "glbFile": "landmarks/banan-gymnasium.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500113-yudong-station",
+      "slug": "yudong-station",
+      "tier": "LoD3-Hero",
+      "name": "轨道交通鱼洞站",
+      "nameEn": "Yudong Monorail Station",
+      "lon": 106.5020117,
+      "lat": 29.3787842,
+      "heightM": 18.52,
+      "triangles": 6120,
+      "bytes": 544212,
+      "sha256": "988a77b0ea613fe215e991c00c3c2432167c3246c1e9bc8ca7b023a886738205",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/yudong-station.json",
+      "glbFile": "landmarks/yudong-station.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "cn-500113-moonlight-pavilion",
+      "slug": "moonlight-pavilion",
+      "tier": "LoD3-Hero",
+      "name": "华熙LIVE展示中心（月光电竞）",
+      "nameEn": "Bloomage LIVE Exhibition Pavilion (Moonlight E-sports)",
+      "lon": 106.5026218,
+      "lat": 29.3808837,
+      "heightM": 11.5,
+      "triangles": 4736,
+      "bytes": 388316,
+      "sha256": "04fe2f575daa1227d5f1edaccb3335e2a6e1b5a683fb580506b76d5f2af2ac2e",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/moonlight-pavilion.json",
+      "glbFile": "landmarks/moonlight-pavilion.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "cn-500113-osm-dsm-urban-buildings",
+      "buildingsCount": 438,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

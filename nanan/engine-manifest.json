@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/nanan",
+  "name": "重庆市南岸区（南滨路 · 龙门浩）",
+  "nameEn": "Nan'an District, Chongqing (Nanbin Road · Longmenhao)",
+  "wgs84Origin": {
+    "lon": 106.5915,
+    "lat": 29.5594,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.584,
+    29.553,
+    106.599,
+    29.5658
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "dongshuimen-bridge",
+      "name": "东水门长江大桥",
+      "nameEn": "Dongshuimen Yangtze River Bridge",
+      "file": "landmarks/dongshuimen-bridge.glb",
+      "wgs84": {
+        "lon": 106.5870195,
+        "lat": 29.560615,
+        "baseAltM": 157.79
+      },
+      "threejs": {
+        "positionM": [
+          -434.204,
+          157.79,
+          -134.677
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          434.204,
+          157.79,
+          -134.677
+        ],
+        "worldEnuPositionM": [
+          -434.204,
+          157.79,
+          134.677
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13467.67,
+          -43420.4,
+          15779.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "baoen-pagoda",
+      "name": "觉林寺报恩塔",
+      "nameEn": "Juelin Temple Baoen Pagoda",
+      "file": "landmarks/baoen-pagoda.glb",
+      "wgs84": {
+        "lon": 106.5950167,
+        "lat": 29.5638781,
+        "baseAltM": 231.18
+      },
+      "threejs": {
+        "positionM": [
+          340.802,
+          231.18,
+          -496.375
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -340.802,
+          231.18,
+          -496.375
+        ],
+        "worldEnuPositionM": [
+          340.802,
+          231.18,
+          496.375
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          49637.51,
+          34080.24,
+          23118.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yangtze-cableway-south",
+      "name": "长江索道南站",
+      "nameEn": "Yangtze River Cableway South Station",
+      "file": "landmarks/yangtze-cableway-south.glb",
+      "wgs84": {
+        "lon": 106.5898241,
+        "lat": 29.5555702,
+        "baseAltM": 210.4
+      },
+      "threejs": {
+        "positionM": [
+          -162.411,
+          210.4,
+          424.514
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          162.411,
+          210.4,
+          424.514
+        ],
+        "worldEnuPositionM": [
+          -162.411,
+          210.4,
+          -424.514
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -42451.43,
+          -16241.1,
+          21040.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

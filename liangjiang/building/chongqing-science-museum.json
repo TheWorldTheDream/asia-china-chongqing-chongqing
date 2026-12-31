@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-500157-chongqing-science-museum",
+  "slug": "chongqing-science-museum",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/chongqing/chongqing/liangjiang",
+  "adcode": "500157",
+  "name": "重庆科技馆",
+  "nameEn": "Chongqing Science and Technology Museum",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 106.5738778,
+    "lat": 29.5734612,
+    "baseAltM": 226.985,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      9817953
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "重庆科技馆",
+    "officialNameEn": "Chongqing Science and Technology Museum",
+    "architect": "Architecturestudio / 重庆市设计院 / Guida Moseley Brown",
+    "architecturalHeightM": 57,
+    "floors": 4,
+    "structuralSystem": "钢结构桁架、球壳及石材玻璃围护，两栋由广场分隔",
+    "keyFeaturesVerified": [
+      "主馆最高57米最低24米，俯瞰如扇形水晶宫。暮景实拍蓝色玻璃横带与米灰石板。"
+    ],
+    "nightLighting": {
+      "signature": "蓝色局部内透与入口暖灯，具体灯具位置未核实。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.cqkjg.cn/web/column/col5000337.html",
+      "https://www.cqadi.com.cn/page/news-center/whcg/20230516/524473.html",
+      "https://www.tover.group/project_detail?id=54",
+      "https://architecturestudio.fr/en/projets/chq4-cite-des-sciences-et-techniques/",
+      "https://www.openstreetmap.org/relation/9817953"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E7%A7%91%E6%8A%80%E9%A6%86%E4%B8%8E%E6%B8%9D%E4%B8%AD%E5%8D%8A%E5%B2%9B_-_panoramio.jpg",
+        "author": "山城崽儿",
+        "license": "CC BY 3.0",
+        "date": "2010-08-15 original upload",
+        "viewpoint": "29.573756N 106.573563E，稍高位置",
+        "altitudeEvidence": "高度未知",
+        "observation": "玻璃面多色横带，公园绿地与建筑关系，屋顶上边倾斜。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E5%8C%97%E7%A7%91%E6%8A%80%E9%A6%86_-_panoramio.jpg",
+        "author": "山城崽儿",
+        "license": "CC BY 3.0",
+        "date": "2010-10-11 original upload",
+        "viewpoint": "29.574614N 106.574507E，路边暮景",
+        "altitudeEvidence": "高度未知",
+        "observation": "不同宽度蓝灰玻璃横带、米灰石板深色缝、斜屋面。"
+      }
+    ],
+    "modelingNotes": "对应同一OSM关系两块足迹；主馆坡顶按57/24m约束拟合，附楼约22–27.5m来自照片近似，真实高度未单独查得。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/chongqing-science-museum.glb",
+    "regionPath": "asia/china/chongqing/chongqing/liangjiang/landmarks/chongqing-science-museum.glb",
+    "sha256": "4e4293b69c5a5c35314f1d4874d3bd032a03b85a693a68f6e423e9b7c0358051",
+    "bytes": 2100448,
+    "vertices": 54942,
+    "triangles": 27480,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_led_accent_primary",
+      "museum_luminaires"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_chongqing_liangjiang_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T14:35:04Z"
+  }
+}

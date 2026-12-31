@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        1.859875211,
+        0.51609386,
+        1.86024173,
+        0.516320753,
+        -30.0,
+        594.365
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      -0.9584546063,
+      -0.2852451009,
+      0.0,
+      0.0,
+      0.1407927601,
+      -0.4730790082,
+      0.8696974478,
+      0.0,
+      -0.2480769363,
+      0.833565525,
+      0.4935851996,
+      0.0,
+      -1583560.5492,
+      5320935.9172,
+      3129632.228,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            1.859875211,
+            0.51609386,
+            1.86024173,
+            0.516320753,
+            -30.0,
+            594.365
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859875211,
+            0.51609386,
+            1.86024173,
+            0.516320753,
+            -30.0,
+            594.365
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859875211,
+            0.51609386,
+            1.86024173,
+            0.516320753,
+            -30.0,
+            594.365
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            1.859875211,
+            0.51609386,
+            1.86024173,
+            0.516320753,
+            -30.0,
+            594.365
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                1.859875211,
+                0.51609386,
+                1.86024173,
+                0.516320753,
+                -30.0,
+                594.365
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.860107685,
+                0.516120569,
+                1.860149573,
+                0.516162456,
+                -20.0,
+                292.978
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              389.492,
+              -417.854,
+              198.978,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/chongqing-grand-theatre.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.86004412,
+                0.516133325,
+                1.860086008,
+                0.516175213,
+                -20.0,
+                313.985
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              36.606,
+              -336.837,
+              226.985,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/chongqing-science-museum.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                1.859962908,
+                0.516225275,
+                1.860004796,
+                0.516267163,
+                -20.0,
+                563.956
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -414.25,
+              247.134,
+              233.956,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/chongqing-ifs.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

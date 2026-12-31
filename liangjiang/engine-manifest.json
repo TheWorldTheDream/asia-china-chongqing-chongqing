@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/chongqing/chongqing/liangjiang",
+  "name": "重庆市两江新区（江北嘴 · 两江交汇）",
+  "nameEn": "Liangjiang New Area, Chongqing (Jiangbeizui · River Confluence)",
+  "wgs84Origin": {
+    "lon": 106.5735,
+    "lat": 29.5765,
+    "altM": 0.0
+  },
+  "bounds": [
+    106.563,
+    29.57,
+    106.584,
+    29.583
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "chongqing-grand-theatre",
+      "name": "重庆大剧院",
+      "nameEn": "Chongqing Grand Theatre",
+      "file": "landmarks/chongqing-grand-theatre.glb",
+      "wgs84": {
+        "lon": 106.5775198,
+        "lat": 29.5727303,
+        "baseAltM": 198.978
+      },
+      "threejs": {
+        "positionM": [
+          389.492,
+          198.978,
+          417.854
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -389.492,
+          198.978,
+          417.854
+        ],
+        "worldEnuPositionM": [
+          389.492,
+          198.978,
+          -417.854
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -41785.36,
+          38949.2,
+          19897.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "chongqing-science-museum",
+      "name": "重庆科技馆",
+      "nameEn": "Chongqing Science and Technology Museum",
+      "file": "landmarks/chongqing-science-museum.glb",
+      "wgs84": {
+        "lon": 106.5738778,
+        "lat": 29.5734612,
+        "baseAltM": 226.985
+      },
+      "threejs": {
+        "positionM": [
+          36.606,
+          226.985,
+          336.837
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -36.606,
+          226.985,
+          336.837
+        ],
+        "worldEnuPositionM": [
+          36.606,
+          226.985,
+          -336.837
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -33683.67,
+          3660.63,
+          22698.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "chongqing-ifs",
+      "name": "重庆国金中心 IFS",
+      "nameEn": "Chongqing International Finance Square",
+      "file": "landmarks/chongqing-ifs.glb",
+      "wgs84": {
+        "lon": 106.56922467776195,
+        "lat": 29.578729543574262,
+        "baseAltM": 233.956
+      },
+      "threejs": {
+        "positionM": [
+          -414.25,
+          233.956,
+          -247.134
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          414.25,
+          233.956,
+          -247.134
+        ],
+        "worldEnuPositionM": [
+          -414.25,
+          233.956,
+          247.134
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          24713.45,
+          -41425.05,
+          23395.6
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}
