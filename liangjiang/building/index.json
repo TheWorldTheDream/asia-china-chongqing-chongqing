@@ -4,16 +4,25 @@
   "adcode": "500157",
   "name": "重庆市两江新区（江北嘴 · 两江交汇）",
   "nameEn": "Liangjiang New Area, Chongqing (Jiangbeizui · River Confluence)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 109
   },
   "landmarks": [
     {
       "buildingId": "cn-500157-chongqing-grand-theatre",
       "slug": "chongqing-grand-theatre",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆大剧院",
       "nameEn": "Chongqing Grand Theatre",
       "lon": 106.5775198,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500157-chongqing-science-museum",
       "slug": "chongqing-science-museum",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆科技馆",
       "nameEn": "Chongqing Science and Technology Museum",
       "lon": 106.5738778,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500157-chongqing-ifs",
       "slug": "chongqing-ifs",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆国金中心 IFS",
       "nameEn": "Chongqing International Finance Square",
       "lon": 106.56922467776195,

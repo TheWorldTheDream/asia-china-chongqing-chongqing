@@ -4,16 +4,25 @@
   "adcode": "500109",
   "name": "重庆市北碚区（西南大学北区 · 嘉陵江岸）",
   "nameEn": "Beibei, Chongqing (Southwest University · Jialing River)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 284
   },
   "landmarks": [
     {
       "buildingId": "cn-500109-swu-central-library",
       "slug": "swu-central-library",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "西南大学中心图书馆",
       "nameEn": "Southwest University Central Library",
       "lon": 106.42048167,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500109-swu-hongwen-library",
       "slug": "swu-hongwen-library",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "西南大学弘文图书馆 A 栋",
       "nameEn": "Hongwen Library A, Southwest University",
       "lon": 106.42581619,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500109-tin-ka-ping-education-college",
       "slug": "tin-ka-ping-education-college",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "西南大学田家炳教育书院",
       "nameEn": "Tin Ka Ping Education Building, Southwest University",
       "lon": 106.42471393,

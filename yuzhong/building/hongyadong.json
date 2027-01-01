@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-500103-hongyadong",
   "slug": "hongyadong",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/chongqing/chongqing/yuzhong",
   "adcode": "500103",
   "name": "洪崖洞",
@@ -62,7 +63,9 @@
       "https://visitchongqing.cn/en/places/hongyadong",
       "https://www.openstreetmap.org/way/939578294"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "url": "https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg",
         "author": "Jonashtand",
@@ -110,6 +113,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:35:04Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

@@ -4,16 +4,25 @@
   "adcode": "500106",
   "name": "重庆市沙坪坝区（磁器口 · 嘉陵江岸）",
   "nameEn": "Shapingba, Chongqing (Ciqikou and Jialing Riverfront)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 28
   },
   "landmarks": [
     {
       "buildingId": "cn-500106-baolun-temple-main-hall",
       "slug": "baolun-temple-main-hall",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "宝轮寺大雄宝殿",
       "nameEn": "Baolun Temple Main Hall",
       "lon": 106.4476945,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500106-chongqing-1949-theater",
       "slug": "chongqing-1949-theater",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆1949大剧院",
       "nameEn": "Chongqing 1949 Grand Theater",
       "lon": 106.4432024,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500106-war-education-museum",
       "slug": "war-education-museum",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆抗战教育博物馆",
       "nameEn": "Chongqing War of Resistance Education Museum",
       "lon": 106.4479885,

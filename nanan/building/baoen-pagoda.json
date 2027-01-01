@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-500108-baoen-pagoda",
   "slug": "baoen-pagoda",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/chongqing/chongqing/nanan",
   "adcode": "500108",
   "name": "觉林寺报恩塔",
@@ -67,7 +68,9 @@
         "altitudeEvidence": "越过前景屋顶拍摄，具体楼层、定位和离地高度未记录。",
         "observation": "谷地内九层八方塔自底至顶递减收分，阶梯式石檐和金属宝顶轮廓；此图为2019–2020修缮之前色彩，塔身偏红褐。"
       }
-    ]
+    ],
+    "photoReferences": [],
+    "recentPhotoVerified": false
   },
   "modelArtifact": {
     "file": "landmarks/baoen-pagoda.glb",

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-500107-chongqing-museum-contemporary-art",
   "slug": "chongqing-museum-contemporary-art",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/chongqing/chongqing/jiulongpo",
   "adcode": "500107",
   "name": "重庆当代美术馆（四川美术学院黄桷坪陈列馆）",
@@ -24,32 +25,7 @@
     "officialNameEn": "Chongqing Museum of Contemporary Art, Huangjueping",
     "architecturalHeightM": null,
     "floors": null,
-    "photoReferences": [
-      {
-        "title": "九龙坡区政府历史建筑报道照片",
-        "source": "https://www.cqjlp.gov.cn/zwxx/qxdt/202605/t20260519_15687510_jinglao.html",
-        "imageUrl": "https://imgcdnlc.cqliving.com/prod/res/33/202605/1779182963357_63.png?image_process=resize,w_1440",
-        "observation": "红褐色面砖、方形高耸中庭体量、低展厅平檐、深凹狭长窗及凹入玻璃门厅。门厅前有宽灰石阶梯，分段水平砖饰及深色顶收边。",
-        "viewpoint": "地面入口正视",
-        "date": "2026-05-19",
-        "artistHtml": "原发布方及其摄影者",
-        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
-        "cameraHeightAGLM": null,
-        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
-      },
-      {
-        "title": "四川美术学院当代美术馆官网横幅",
-        "source": "https://www.scfai.edu.cn/museum/zqddmsg/gywm.htm",
-        "imageUrl": "https://www.scfai.edu.cn/museum/images/cqddmsg_banner2.png",
-        "observation": "通高中庭的内部照片有开敞上部采光。外部天窗形式未给出，模型采用低矮平顶天窗近似。",
-        "viewpoint": "馆内仰视，离地高度未知",
-        "date": null,
-        "artistHtml": "原发布方及其摄影者",
-        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
-        "cameraHeightAGLM": null,
-        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "supportedModes": [
         "daily",
@@ -78,7 +54,34 @@
       "https://www.openstreetmap.org/way/543831929"
     ],
     "heightNote": "馆体中央高体量约19米、低展厅6.5米为照片和OSM平面比例估算，无测绘高度。",
-    "modelingNotes": "十字形 OSM 轮廓近似分解为四翼及高方形中庭。窄窗、凹入门厅、阶梯和砖饰确认；入口方位与分翼局部尺度以及屋顶采光形态为估计。没有内部展馆及墙面字样复制。"
+    "modelingNotes": "十字形 OSM 轮廓近似分解为四翼及高方形中庭。窄窗、凹入门厅、阶梯和砖饰确认；入口方位与分翼局部尺度以及屋顶采光形态为估计。没有内部展馆及墙面字样复制。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "九龙坡区政府历史建筑报道照片",
+        "source": "https://www.cqjlp.gov.cn/zwxx/qxdt/202605/t20260519_15687510_jinglao.html",
+        "imageUrl": "https://imgcdnlc.cqliving.com/prod/res/33/202605/1779182963357_63.png?image_process=resize,w_1440",
+        "observation": "红褐色面砖、方形高耸中庭体量、低展厅平檐、深凹狭长窗及凹入玻璃门厅。门厅前有宽灰石阶梯，分段水平砖饰及深色顶收边。",
+        "viewpoint": "地面入口正视",
+        "date": "2026-05-19",
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      },
+      {
+        "title": "四川美术学院当代美术馆官网横幅",
+        "source": "https://www.scfai.edu.cn/museum/zqddmsg/gywm.htm",
+        "imageUrl": "https://www.scfai.edu.cn/museum/images/cqddmsg_banner2.png",
+        "observation": "通高中庭的内部照片有开敞上部采光。外部天窗形式未给出，模型采用低矮平顶天窗近似。",
+        "viewpoint": "馆内仰视，离地高度未知",
+        "date": null,
+        "artistHtml": "原发布方及其摄影者",
+        "license": "公开可访问，许可未核实；仅用于事实观察，不分发影像。",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/chongqing-museum-contemporary-art.glb",
@@ -107,6 +110,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:35:04Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

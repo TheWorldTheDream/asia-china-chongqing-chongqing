@@ -4,16 +4,25 @@
   "adcode": "500107",
   "name": "重庆市九龙坡区（黄桷坪 · 长江岸）",
   "nameEn": "Jiulongpo, Chongqing (Huangjueping and Yangtze Riverfront)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 4,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 4,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 4,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 333
   },
   "landmarks": [
     {
       "buildingId": "cn-500107-power-chimney-northeast",
       "slug": "power-chimney-northeast",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "原重庆发电厂东北烟囱（双子塔）",
       "nameEn": "Former Chongqing Power Plant Northeast Chimney",
       "lon": 106.5397061,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500107-power-chimney-southwest",
       "slug": "power-chimney-southwest",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "原重庆发电厂西南烟囱（双子塔）",
       "nameEn": "Former Chongqing Power Plant Southwest Chimney",
       "lon": 106.5382431,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500107-former-power-station",
       "slug": "former-power-station",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "原重庆发电厂厂房（重庆美术公园工业遗存）",
       "nameEn": "Former Chongqing Power Station Industrial Halls",
       "lon": 106.53895,
@@ -79,7 +90,8 @@
     {
       "buildingId": "cn-500107-chongqing-museum-contemporary-art",
       "slug": "chongqing-museum-contemporary-art",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆当代美术馆（四川美术学院黄桷坪陈列馆）",
       "nameEn": "Chongqing Museum of Contemporary Art, Huangjueping",
       "lon": 106.5379575,

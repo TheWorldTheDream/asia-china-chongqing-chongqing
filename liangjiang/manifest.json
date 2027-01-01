@@ -146,7 +146,11 @@
       "buildingsMid": 82238
     },
     "refinedHighRiseCount": 9,
-    "unmodeledOver100mCount": 0
+    "unmodeledOver100mCount": 0,
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 3,
+    "proceduralLandmarksCount": 0
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [

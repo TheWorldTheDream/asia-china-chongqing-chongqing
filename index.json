@@ -4,7 +4,7 @@
   "name": "重庆市",
   "nameEn": "Chongqing, China",
   "adcode": "500000",
-  "updatedAt": "2026-12-31T16:15:15.985Z",
+  "updatedAt": "2027-01-01T02:09:25.749Z",
   "districts": [
     {
       "id": "asia/china/chongqing/chongqing/banan",
@@ -75,7 +75,11 @@
           "roads": 1884,
           "buildingsLow": 5331,
           "buildingsMid": 17518
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 4,
+        "proceduralLandmarksCount": 1
       },
       "tags": [
         "threejs",
@@ -156,7 +160,11 @@
           "roads": 5220,
           "buildingsLow": 5726,
           "buildingsMid": 18486
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -238,7 +246,11 @@
           "roads": 3084,
           "buildingsLow": 4928,
           "buildingsMid": 14808
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 4,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -321,7 +333,11 @@
           "roads": 720,
           "buildingsLow": 4332,
           "buildingsMid": 12858
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 4,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -404,7 +420,11 @@
           "buildingsMid": 82238
         },
         "refinedHighRiseCount": 9,
-        "unmodeledOver100mCount": 0
+        "unmodeledOver100mCount": 0,
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -481,7 +501,11 @@
           "roads": 4600,
           "buildingsLow": 1109,
           "buildingsMid": 3703
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -561,7 +585,11 @@
           "roads": 5116,
           "buildingsLow": 457,
           "buildingsMid": 1691
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -644,7 +672,11 @@
           "buildingsMid": 285359
         },
         "refinedHighRiseCount": 18,
-        "unmodeledOver100mCount": 0
+        "unmodeledOver100mCount": 0,
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",

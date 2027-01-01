@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-500113-banan-stadium",
   "slug": "banan-stadium",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/chongqing/chongqing/banan",
   "adcode": "500113",
   "name": "巴南区体育场（HI-ZONE）",
@@ -46,27 +47,7 @@
       "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
       "https://www.mesh.tech/2020/12/30/chongqinchuankonglvban/"
     ],
-    "photoReferences": [
-      {
-        "title": "UD都市建筑 · 体育场东南鸟瞰",
-        "descriptionUrl": "https://www.archdaily.com/zh/940100/zhong-qing-ba-nan-ti-yu-chang-wai-li-mian-gai-zao-du-shi-jia-gou",
-        "artistHtml": "金伟琦 Jin Weiqi",
-        "license": "Public project photography, observation only; images not distributed",
-        "discoveryMode": "architectProjectPhotoReview",
-        "observation": "东南侧架空银灰穿孔铝板围护，层叠弧形轮廓，下层玻璃商铺与红黄蓝色外凸体盒，彩色座椅区。设计发布还提供平面及剖面。",
-        "viewHeightEvidence": "项目原图标示小鸟瞰，未标具体机位高度；仅凭照片不能确认低于100米。"
-      },
-      {
-        "title": "本色营造 · 建成体育中心夜间鸟瞰",
-        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
-        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
-        "license": "Public project photography, observation only; images not distributed",
-        "discoveryMode": "architectProjectPhotoReview",
-        "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
-        "viewHeightEvidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
-        "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "环形绿光、白色球场四角照明；下部彩色盒状商业店铺。",
       "supportedModes": [
@@ -91,7 +72,29 @@
       "replacesOsmIds": [
         8769212
       ]
-    }
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "UD都市建筑 · 体育场东南鸟瞰",
+        "descriptionUrl": "https://www.archdaily.com/zh/940100/zhong-qing-ba-nan-ti-yu-chang-wai-li-mian-gai-zao-du-shi-jia-gou",
+        "artistHtml": "金伟琦 Jin Weiqi",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "东南侧架空银灰穿孔铝板围护，层叠弧形轮廓，下层玻璃商铺与红黄蓝色外凸体盒，彩色座椅区。设计发布还提供平面及剖面。",
+        "viewHeightEvidence": "项目原图标示小鸟瞰，未标具体机位高度；仅凭照片不能确认低于100米。"
+      },
+      {
+        "title": "本色营造 · 建成体育中心夜间鸟瞰",
+        "descriptionUrl": "https://mooool.com/chongqing-bloomage-live%C2%B7-yudong-by-instinct-fabrication.html",
+        "artistHtml": "Instinct Fabrication 本色营造（项目发布）",
+        "license": "Public project photography, observation only; images not distributed",
+        "discoveryMode": "architectProjectPhotoReview",
+        "observation": "鸟瞰可见主馆深色圆角屋盖、旧篮球馆深灰矩形屋面与银色纵肋、露天椭圆看台和彩色分区、圆形商业亭与下部鱼洞站。邻近以暖浅色柱列住宅塔及山城街楼为主。",
+        "viewHeightEvidence": "高位鸟瞰，EXIF 无高度，官方没有标示 AGL；不能核实低于100米。",
+        "imageUrl": "https://i.mooool.com/img/2021/12/a-1.jpg"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/banan-stadium.glb",
@@ -120,6 +123,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:35:04Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

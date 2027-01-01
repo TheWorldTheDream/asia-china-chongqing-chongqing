@@ -4,16 +4,25 @@
   "adcode": "500104",
   "name": "重庆市大渡口区（重钢工业遗址 · 长江崖岸）",
   "nameEn": "Dadukou, Chongqing (Former Steelworks and Yangtze Cliffs)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 4,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 4,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 4,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 380
   },
   "landmarks": [
     {
       "buildingId": "cn-500104-industrial-museum",
       "slug": "industrial-museum",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆工业博物馆主展馆",
       "nameEn": "Chongqing Industrial Museum Main Hall",
       "lon": 106.4882314,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500104-steel-migration-workshop",
       "slug": "steel-migration-workshop",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "钢迁会生产车间旧址与原重钢型钢厂",
       "nameEn": "Steelworks Relocation Committee Workshop and Section Mill",
       "lon": 106.4886021,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500104-steelworks-gasholder",
       "slug": "steelworks-gasholder",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "原重钢动力厂煤气柜",
       "nameEn": "Former Chongqing Steel Gas Holder",
       "lon": 106.4893031,
@@ -79,7 +90,8 @@
     {
       "buildingId": "cn-500104-guo-xuanchang-gallery",
       "slug": "guo-xuanchang-gallery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "郭选昌雕塑艺术馆",
       "nameEn": "Guo Xuanchang Sculpture Museum",
       "lon": 106.489777,

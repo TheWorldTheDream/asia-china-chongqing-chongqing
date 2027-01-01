@@ -4,16 +4,25 @@
   "adcode": "500103",
   "name": "重庆市渝中区（朝天门 · 洪崖洞 · 两江交汇）",
   "nameEn": "Yuzhong, Chongqing (Chaotianmen · Hongyadong · Two Rivers Confluence)",
-  "updatedAt": "2026-12-31T14:35:04Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 285
   },
   "landmarks": [
     {
       "buildingId": "cn-500103-raffles-city",
       "slug": "raffles-city",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "重庆来福士广场",
       "nameEn": "Raffles City Chongqing",
       "lon": 106.5834826,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500103-hongyadong",
       "slug": "hongyadong",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "洪崖洞",
       "nameEn": "Hongyadong",
       "lon": 106.5753389,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500103-qiansimen-bridge",
       "slug": "qiansimen-bridge",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "千厮门嘉陵江大桥",
       "nameEn": "Qiansimen Jialing River Bridge",
       "lon": 106.574425,

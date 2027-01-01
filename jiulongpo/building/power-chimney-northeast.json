@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-500107-power-chimney-northeast",
   "slug": "power-chimney-northeast",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/chongqing/chongqing/jiulongpo",
   "adcode": "500107",
   "name": "原重庆发电厂东北烟囱（双子塔）",
@@ -24,7 +25,37 @@
     "officialNameEn": "Former Chongqing Power Plant Northeast Chimney",
     "architecturalHeightM": 240,
     "floors": null,
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ],
+      "signature": "高段独立蓝白色 LED 格栅点阵，平台及底部暖光，实际低段投影用简化灯具呈现。",
+      "evidence": "施工方公开照明奖项目文本与2025年夜景图册。"
+    },
+    "structuralSystem": "原煤电厂锥形钢筋混凝土烟囱及外伸维护平台。",
+    "heightNote": "重庆市政府公开资料明确两塔均为240米，1984年、1994年各建成一座。未找到年份与东北/西南塔的可靠对应关系。",
+    "keyFeaturesVerified": [
+      "双塔均高240米，属原重庆发电厂保留结构。",
+      "照片确认圆形下粗上细的筒身及环向维护平台。承建方披露22、90、140、190、233米维护层实际灯具高度。",
+      "90米以上为超过90%透空率的 LED 格栅，低段投影。"
+    ],
+    "referenceSources": [
+      "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
+      "https://sdj.alighting.com/Project/show/2641.html",
+      "https://www.openstreetmap.org/node/6636006602"
+    ],
+    "modelingNotes": "按 OSM 烟囱节点落位、DEM 地面估计定基座，半径和锥形剖面由实景照片比例估算。格栅用真实分离细杆和发光段，投影内容未复制。东北节点位于旧出渣房多边形中，厂房模型分段保留该外围低体量并为烟囱留空。西南节点由原 Overture 轮廓替换。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "照明工程图册，DJI_20250320064137_0017_D",
         "source": "https://sdj.alighting.com/Project/show/2641.html",
@@ -61,35 +92,7 @@
         "cameraHeightAGLM": null,
         "heightEvidence": "图像及可取得元数据无可验证的离地高度。"
       }
-    ],
-    "nightLighting": {
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_led_accent_primary",
-        "mat_led_accent_secondary",
-        "mat_glass_clear_structural"
-      ],
-      "signature": "高段独立蓝白色 LED 格栅点阵，平台及底部暖光，实际低段投影用简化灯具呈现。",
-      "evidence": "施工方公开照明奖项目文本与2025年夜景图册。"
-    },
-    "structuralSystem": "原煤电厂锥形钢筋混凝土烟囱及外伸维护平台。",
-    "heightNote": "重庆市政府公开资料明确两塔均为240米，1984年、1994年各建成一座。未找到年份与东北/西南塔的可靠对应关系。",
-    "keyFeaturesVerified": [
-      "双塔均高240米，属原重庆发电厂保留结构。",
-      "照片确认圆形下粗上细的筒身及环向维护平台。承建方披露22、90、140、190、233米维护层实际灯具高度。",
-      "90米以上为超过90%透空率的 LED 格栅，低段投影。"
-    ],
-    "referenceSources": [
-      "https://www.cq.gov.cn/ywdt/zwhd/qxdt/202401/t20240124_12858006.html",
-      "https://sdj.alighting.com/Project/show/2641.html",
-      "https://www.openstreetmap.org/node/6636006602"
-    ],
-    "modelingNotes": "按 OSM 烟囱节点落位、DEM 地面估计定基座，半径和锥形剖面由实景照片比例估算。格栅用真实分离细杆和发光段，投影内容未复制。东北节点位于旧出渣房多边形中，厂房模型分段保留该外围低体量并为烟囱留空。西南节点由原 Overture 轮廓替换。"
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/power-chimney-northeast.glb",
@@ -114,6 +117,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T14:35:04Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

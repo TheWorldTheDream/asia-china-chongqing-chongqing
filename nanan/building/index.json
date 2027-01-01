@@ -4,16 +4,25 @@
   "adcode": "500108",
   "name": "重庆市南岸区（南滨路 · 龙门浩）",
   "nameEn": "Nan'an District, Chongqing (Nanbin Road · Longmenhao)",
-  "updatedAt": "2026-12-31T16:54:51Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 3,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 3,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 3,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 86
   },
   "landmarks": [
     {
       "buildingId": "cn-500108-dongshuimen-bridge",
       "slug": "dongshuimen-bridge",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "东水门长江大桥",
       "nameEn": "Dongshuimen Yangtze River Bridge",
       "lon": 106.5870195,
@@ -35,7 +44,8 @@
     {
       "buildingId": "cn-500108-baoen-pagoda",
       "slug": "baoen-pagoda",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "觉林寺报恩塔",
       "nameEn": "Juelin Temple Baoen Pagoda",
       "lon": 106.5950167,
@@ -57,7 +67,8 @@
     {
       "buildingId": "cn-500108-yangtze-cableway-south",
       "slug": "yangtze-cableway-south",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "长江索道南站",
       "nameEn": "Yangtze River Cableway South Station",
       "lon": 106.5898241,
